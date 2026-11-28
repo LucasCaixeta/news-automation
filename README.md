@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Your cookie banner says "Reject". Here's how to check if anything listens](https://dev.to/immsch/your-cookie-banner-says-reject-heres-how-to-check-if-anything-listens-f9b)
-- [Your On-Device AI Works Offline. Does Your Web App?](https://dev.to/gde/your-on-device-ai-works-offline-does-your-web-app-38kj)
-- [Parsing ZIP Playable Ads in Browser Memory with Native DecompressionStream & Validating 6 Mobile Ad Networks](https://dev.to/kaiyilu/parsing-zip-playable-ads-in-browser-memory-with-native-decompressionstream-validating-6-mobile-ad-27m4)
+- [What If Your Phone Could Solve Everyday Digital Problems Without Depending on AI?](https://dev.to/necoz/what-if-your-phone-could-solve-everyday-digital-problems-without-depending-on-ai-1m08)
+- [i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2](https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh)
+- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
 
 #### Dev.to React
 
-- [I built an AI resume builder for Indian freshers with Laravel + Inertia React. Here's what I learned](https://dev.to/deepak_upadhyay_f56d36567/i-built-an-ai-resume-builder-for-indian-freshers-with-laravel-inertia-react-heres-what-i-learned-3ff0)
-- [This Week In React #307 : Security, React Router, Next.js, TanStack Query, RTL, RTK | Reanimated, Worklets, Expo, Skia | TC39, Node.js, Parcel](https://dev.to/sebastienlorber/this-week-in-react-307-security-react-router-nextjs-tanstack-query-rtl-rtk-reanimated-523e)
-- [Rendering for enterprise apps: CSR, SSR or both?](https://dev.to/adilbenmoussa/rendering-for-enterprise-apps-csr-ssr-or-both-54fo)
+- [Native WebMCP or a Polyfill? Build a Comparison You Can Trust](https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n)
+- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
+- [How I Learned React useEffect and Component Lifecycles by Building a Weather App](https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "November 28, 2026",
     "news": [
       {
-        "title": "Your cookie banner says \"Reject\". Here's how to check if anything listens",
-        "link": "https://dev.to/immsch/your-cookie-banner-says-reject-heres-how-to-check-if-anything-listens-f9b",
+        "title": "What If Your Phone Could Solve Everyday Digital Problems Without Depending on AI?",
+        "link": "https://dev.to/necoz/what-if-your-phone-could-solve-everyday-digital-problems-without-depending-on-ai-1m08",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Your On-Device AI Works Offline. Does Your Web App?",
-        "link": "https://dev.to/gde/your-on-device-ai-works-offline-does-your-web-app-38kj",
+        "title": "i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2",
+        "link": "https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Parsing ZIP Playable Ads in Browser Memory with Native DecompressionStream & Validating 6 Mobile Ad Networks",
-        "link": "https://dev.to/kaiyilu/parsing-zip-playable-ads-in-browser-memory-with-native-decompressionstream-validating-6-mobile-ad-27m4",
+        "title": "Seven years of performance work on simpleParallax.js, up to v8",
+        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I built an AI resume builder for Indian freshers with Laravel + Inertia React. Here's what I learned",
-        "link": "https://dev.to/deepak_upadhyay_f56d36567/i-built-an-ai-resume-builder-for-indian-freshers-with-laravel-inertia-react-heres-what-i-learned-3ff0",
+        "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
+        "link": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
         "source": "Dev.to React"
       },
       {
-        "title": "This Week In React #307 : Security, React Router, Next.js, TanStack Query, RTL, RTK | Reanimated, Worklets, Expo, Skia | TC39, Node.js, Parcel",
-        "link": "https://dev.to/sebastienlorber/this-week-in-react-307-security-react-router-nextjs-tanstack-query-rtl-rtk-reanimated-523e",
+        "title": "Seven years of performance work on simpleParallax.js, up to v8",
+        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
         "source": "Dev.to React"
       },
       {
-        "title": "Rendering for enterprise apps: CSR, SSR or both?",
-        "link": "https://dev.to/adilbenmoussa/rendering-for-enterprise-apps-csr-ssr-or-both-54fo",
+        "title": "How I Learned React useEffect and Component Lifecycles by Building a Weather App",
+        "link": "https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el",
         "source": "Dev.to React"
       },
       {
