@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures)](https://dev.to/ai_198385be87cdac7d162/5-rounds-of-ruthless-vibe-coding-on-gemini-4-neon-a-104704-triangle-pure-webgl2-ink-wash-world-4nl3)
-- [Our $19 report has no database row. The whole purchase lives in the URL fragment.](https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj)
-- [How I Run a Speech Model in the Browser](https://dev.to/cleora/how-i-run-a-speech-model-in-the-browser-ald)
+- [Node can finally mask WebSocket frames without a native addon](https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef)
+- [10 Cool CodePen Demos (October 2026)](https://dev.to/alvaromontoro/10-cool-codepen-demos-october-2026-1i7)
+- [I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me](https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c)
 
 #### Dev.to React
 
-- [Native WebMCP or a Polyfill? Build a Comparison You Can Trust](https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n)
-- [Our $19 report has no database row. The whole purchase lives in the URL fragment.](https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj)
-- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
+- [Building Doppelgänger: A Privacy-First Hybrid AI Decision Simulator with Firebase AI Logic & Gemini Nano](https://dev.to/sandeep_chakravartty_219e/building-doppelganger-a-privacy-first-hybrid-ai-decision-simulator-with-firebase-ai-logic-gemini-5cm2)
+- [I built a pixel pet and a shooting star that hide on your website](https://dev.to/gaurav_pandey/i-built-a-pixel-pet-and-a-shooting-star-that-hide-on-your-website-1345)
+- [Yegna – Digital Community Management Platform](https://dev.to/lucky90/yegna-digital-community-management-platform-17j8)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "November 29, 2026",
     "news": [
       {
-        "title": "5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures)",
-        "link": "https://dev.to/ai_198385be87cdac7d162/5-rounds-of-ruthless-vibe-coding-on-gemini-4-neon-a-104704-triangle-pure-webgl2-ink-wash-world-4nl3",
+        "title": "Node can finally mask WebSocket frames without a native addon",
+        "link": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Our $19 report has no database row. The whole purchase lives in the URL fragment.",
-        "link": "https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj",
+        "title": "10 Cool CodePen Demos (October 2026)",
+        "link": "https://dev.to/alvaromontoro/10-cool-codepen-demos-october-2026-1i7",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "How I Run a Speech Model in the Browser",
-        "link": "https://dev.to/cleora/how-i-run-a-speech-model-in-the-browser-ald",
+        "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+        "link": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
-        "link": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
+        "title": "Building Doppelgänger: A Privacy-First Hybrid AI Decision Simulator with Firebase AI Logic & Gemini Nano",
+        "link": "https://dev.to/sandeep_chakravartty_219e/building-doppelganger-a-privacy-first-hybrid-ai-decision-simulator-with-firebase-ai-logic-gemini-5cm2",
         "source": "Dev.to React"
       },
       {
-        "title": "Our $19 report has no database row. The whole purchase lives in the URL fragment.",
-        "link": "https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj",
+        "title": "I built a pixel pet and a shooting star that hide on your website",
+        "link": "https://dev.to/gaurav_pandey/i-built-a-pixel-pet-and-a-shooting-star-that-hide-on-your-website-1345",
         "source": "Dev.to React"
       },
       {
-        "title": "Seven years of performance work on simpleParallax.js, up to v8",
-        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
+        "title": "Yegna – Digital Community Management Platform",
+        "link": "https://dev.to/lucky90/yegna-digital-community-management-platform-17j8",
         "source": "Dev.to React"
       },
       {
