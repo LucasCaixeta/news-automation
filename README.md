@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (November 28, 2026)
+### Today's Updates (November 29, 2026)
+
+#### Dev.to JavaScript
+
+- [5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures)](https://dev.to/ai_198385be87cdac7d162/5-rounds-of-ruthless-vibe-coding-on-gemini-4-neon-a-104704-triangle-pure-webgl2-ink-wash-world-4nl3)
+- [Our $19 report has no database row. The whole purchase lives in the URL fragment.](https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj)
+- [How I Run a Speech Model in the Browser](https://dev.to/cleora/how-i-run-a-speech-model-in-the-browser-ald)
+
+#### Dev.to React
+
+- [Native WebMCP or a Polyfill? Build a Comparison You Can Trust](https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n)
+- [Our $19 report has no database row. The whole purchase lives in the URL fragment.](https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj)
+- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (November 28, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (November 27, 2026)
+### 2 Days Ago (November 27, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [This Week In React #307 : Security, React Router, Next.js, TanStack Query, RTL, RTK | Reanimated, Worklets, Expo, Skia | TC39, Node.js, Parcel](https://dev.to/sebastienlorber/this-week-in-react-307-security-react-router-nextjs-tanstack-query-rtl-rtk-reanimated-523e)
 - [Next.js 16.3 error.js: retry vs reset Aren't Interchangeable](https://dev.to/parsajiravand/nextjs-163-errorjs-retry-vs-reset-arent-interchangeable-1d4c)
 - [Rewriting an Open Source Library: Awesome Reveal](https://dev.to/morellodev/rewriting-an-open-source-library-awesome-reveal-bgh)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (November 26, 2026)
-
-#### Dev.to JavaScript
-
-- [Show DEV: Beating the Browser Memory Ceiling — Streaming 50GB WebRTC Files Direct-to-Disk with OPFS (Part 3)](https://dev.to/quantumtechcoder/show-dev-beating-the-browser-memory-ceiling-streaming-50gb-webrtc-files-direct-to-disk-with-opfs-10bj)
-- [JavaScript told me to buy 8 bags of concrete. I needed 7.](https://dev.to/saurabh_sharma_7a9a61107d/javascript-told-me-to-buy-8-bags-of-concrete-i-needed-7-5oh)
-- [What I learned building real-time 8D audio in the browser with the Web Audio API](https://dev.to/harshmittal1750/what-i-learned-building-real-time-8d-audio-in-the-browser-with-the-web-audio-api-3e27)
-
-#### Dev.to React
-
-- [Remotion vs. CoAnimator When Your Product Demo Needs an Update](https://dev.to/ruixiao/remotion-vs-coanimator-when-your-product-demo-needs-an-update-3ikb)
-- [I built a fortune wheel that decides the winner before it starts spinning published: true](https://dev.to/usa_beam_13f4125e3530d8a6/i-built-a-fortune-wheel-that-decides-the-winner-before-it-starts-spinningpublished-true-3n2e)
-- [How I Found the 13 Customers Behind 19% of a Shop's Sales](https://dev.to/jayantbansal900/how-i-found-the-13-customers-behind-19-of-a-shops-sales-mme)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-11-29",
+    "formattedDate": "November 29, 2026",
+    "news": [
+      {
+        "title": "5 Rounds of Ruthless Vibe Coding on Gemini 4 Neon: A 104,704-Triangle Pure WebGL2 Ink-Wash World (No Three.js, No Textures)",
+        "link": "https://dev.to/ai_198385be87cdac7d162/5-rounds-of-ruthless-vibe-coding-on-gemini-4-neon-a-104704-triangle-pure-webgl2-ink-wash-world-4nl3",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Our $19 report has no database row. The whole purchase lives in the URL fragment.",
+        "link": "https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "How I Run a Speech Model in the Browser",
+        "link": "https://dev.to/cleora/how-i-run-a-speech-model-in-the-browser-ald",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
+        "link": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Our $19 report has no database row. The whole purchase lives in the URL fragment.",
+        "link": "https://dev.to/alondrilich/our-19-report-has-no-database-row-the-whole-purchase-lives-in-the-url-fragment-5coj",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Seven years of performance work on simpleParallax.js, up to v8",
+        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-11-28",
     "formattedDate": "November 28, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Rewriting an Open Source Library: Awesome Reveal",
         "link": "https://dev.to/morellodev/rewriting-an-open-source-library-awesome-reveal-bgh",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "formattedDate": "November 26, 2026",
-    "news": [
-      {
-        "title": "Show DEV: Beating the Browser Memory Ceiling — Streaming 50GB WebRTC Files Direct-to-Disk with OPFS (Part 3)",
-        "link": "https://dev.to/quantumtechcoder/show-dev-beating-the-browser-memory-ceiling-streaming-50gb-webrtc-files-direct-to-disk-with-opfs-10bj",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "JavaScript told me to buy 8 bags of concrete. I needed 7.",
-        "link": "https://dev.to/saurabh_sharma_7a9a61107d/javascript-told-me-to-buy-8-bags-of-concrete-i-needed-7-5oh",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "What I learned building real-time 8D audio in the browser with the Web Audio API",
-        "link": "https://dev.to/harshmittal1750/what-i-learned-building-real-time-8d-audio-in-the-browser-with-the-web-audio-api-3e27",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Remotion vs. CoAnimator When Your Product Demo Needs an Update",
-        "link": "https://dev.to/ruixiao/remotion-vs-coanimator-when-your-product-demo-needs-an-update-3ikb",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "I built a fortune wheel that decides the winner before it starts spinning published: true",
-        "link": "https://dev.to/usa_beam_13f4125e3530d8a6/i-built-a-fortune-wheel-that-decides-the-winner-before-it-starts-spinningpublished-true-3n2e",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I Found the 13 Customers Behind 19% of a Shop's Sales",
-        "link": "https://dev.to/jayantbansal900/how-i-found-the-13-customers-behind-19-of-a-shops-sales-mme",
         "source": "Dev.to React"
       },
       {
