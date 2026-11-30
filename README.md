@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (November 29, 2026)
+### Today's Updates (November 30, 2026)
+
+#### Dev.to JavaScript
+
+- [BeeLadybug: born from a daydream](https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7)
+- [Node can finally mask WebSocket frames without a native addon](https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef)
+- [Deduplicating execution traces in TypeScript: 6.7 MB down to 0.4 MB](https://dev.to/abdelrahman_ah1/deduplicating-execution-traces-in-typescript-67-mb-down-to-04-mb-4hca)
+
+#### Dev.to React
+
+- [How to limit which URLs prerender-node renders](https://dev.to/markus_delossantos_4f2ae/how-to-limit-which-urls-prerender-node-renders-14i1)
+- [How I Design React UI for LLM Features That Feel Fast and Honest - By Gopi Gugan](https://dev.to/gopigugan/how-i-design-react-ui-for-llm-features-that-feel-fast-and-honest-by-gopi-gugan-55i1)
+- [Figma to React + Tailwind CSS: A Complete Guide to Pixel-Perfect UI Engineering](https://dev.to/actocodes/figma-to-react-tailwind-css-a-complete-guide-to-pixel-perfect-ui-engineering-54af)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (November 29, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (November 28, 2026)
+### 2 Days Ago (November 28, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Native WebMCP or a Polyfill? Build a Comparison You Can Trust](https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n)
 - [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
 - [How I Learned React useEffect and Component Lifecycles by Building a Weather App](https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (November 27, 2026)
-
-#### Dev.to JavaScript
-
-- [An electricity bill isn't price times kWh: 81 JCP&L tariff revisions and a 3,000-case PHP/JS parity test](https://dev.to/jeremiah_say/an-electricity-bill-isnt-price-times-kwh-81-jcpl-tariff-revisions-and-a-3000-case-phpjs-parity-5c92)
-- [setCustomValidity() Explained: Native Form Error Messages](https://dev.to/parsajiravand/setcustomvalidity-explained-native-form-error-messages-fog)
-- [Your Framework's Decorators Still Need `experimentalDecorators`](https://dev.to/parsajiravand/your-frameworks-decorators-still-need-experimentaldecorators-56f9)
-
-#### Dev.to React
-
-- [This Week In React #307 : Security, React Router, Next.js, TanStack Query, RTL, RTK | Reanimated, Worklets, Expo, Skia | TC39, Node.js, Parcel](https://dev.to/sebastienlorber/this-week-in-react-307-security-react-router-nextjs-tanstack-query-rtl-rtk-reanimated-523e)
-- [Next.js 16.3 error.js: retry vs reset Aren't Interchangeable](https://dev.to/parsajiravand/nextjs-163-errorjs-retry-vs-reset-arent-interchangeable-1d4c)
-- [Rewriting an Open Source Library: Awesome Reveal](https://dev.to/morellodev/rewriting-an-open-source-library-awesome-reveal-bgh)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-11-30",
+    "formattedDate": "November 30, 2026",
+    "news": [
+      {
+        "title": "BeeLadybug: born from a daydream",
+        "link": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Node can finally mask WebSocket frames without a native addon",
+        "link": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Deduplicating execution traces in TypeScript: 6.7 MB down to 0.4 MB",
+        "link": "https://dev.to/abdelrahman_ah1/deduplicating-execution-traces-in-typescript-67-mb-down-to-04-mb-4hca",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "How to limit which URLs prerender-node renders",
+        "link": "https://dev.to/markus_delossantos_4f2ae/how-to-limit-which-urls-prerender-node-renders-14i1",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How I Design React UI for LLM Features That Feel Fast and Honest - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-design-react-ui-for-llm-features-that-feel-fast-and-honest-by-gopi-gugan-55i1",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Figma to React + Tailwind CSS: A Complete Guide to Pixel-Perfect UI Engineering",
+        "link": "https://dev.to/actocodes/figma-to-react-tailwind-css-a-complete-guide-to-pixel-perfect-ui-engineering-54af",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-11-29",
     "formattedDate": "November 29, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How I Learned React useEffect and Component Lifecycles by Building a Weather App",
         "link": "https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "formattedDate": "November 27, 2026",
-    "news": [
-      {
-        "title": "An electricity bill isn't price times kWh: 81 JCP&L tariff revisions and a 3,000-case PHP/JS parity test",
-        "link": "https://dev.to/jeremiah_say/an-electricity-bill-isnt-price-times-kwh-81-jcpl-tariff-revisions-and-a-3000-case-phpjs-parity-5c92",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "setCustomValidity() Explained: Native Form Error Messages",
-        "link": "https://dev.to/parsajiravand/setcustomvalidity-explained-native-form-error-messages-fog",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Your Framework's Decorators Still Need `experimentalDecorators`",
-        "link": "https://dev.to/parsajiravand/your-frameworks-decorators-still-need-experimentaldecorators-56f9",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "This Week In React #307 : Security, React Router, Next.js, TanStack Query, RTL, RTK | Reanimated, Worklets, Expo, Skia | TC39, Node.js, Parcel",
-        "link": "https://dev.to/sebastienlorber/this-week-in-react-307-security-react-router-nextjs-tanstack-query-rtl-rtk-reanimated-523e",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Next.js 16.3 error.js: retry vs reset Aren't Interchangeable",
-        "link": "https://dev.to/parsajiravand/nextjs-163-errorjs-retry-vs-reset-arent-interchangeable-1d4c",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Rewriting an Open Source Library: Awesome Reveal",
-        "link": "https://dev.to/morellodev/rewriting-an-open-source-library-awesome-reveal-bgh",
         "source": "Dev.to React"
       },
       {
