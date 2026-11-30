@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [BeeLadybug: born from a daydream](https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7)
-- [Node can finally mask WebSocket frames without a native addon](https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef)
-- [Deduplicating execution traces in TypeScript: 6.7 MB down to 0.4 MB](https://dev.to/abdelrahman_ah1/deduplicating-execution-traces-in-typescript-67-mb-down-to-04-mb-4hca)
+- [My tests passed. Drawing the app as state machines found 10 bugs anyway](https://dev.to/constantin_alex_05c9c24b7/my-tests-passed-drawing-the-app-as-state-machines-found-10-bugs-anyway-41fa)
+- [What I can learn about your web app in 15 minutes](https://dev.to/wyodeb/what-i-can-learn-about-your-web-app-in-15-minutes-3dgj)
+- [What I learned building ~200 WebMCP tools (and letting a real agent break them)](https://dev.to/craftquantities/what-i-learned-building-200-webmcp-tools-and-letting-a-real-agent-break-them-cco)
 
 #### Dev.to React
 
-- [How to limit which URLs prerender-node renders](https://dev.to/markus_delossantos_4f2ae/how-to-limit-which-urls-prerender-node-renders-14i1)
-- [How I Design React UI for LLM Features That Feel Fast and Honest - By Gopi Gugan](https://dev.to/gopigugan/how-i-design-react-ui-for-llm-features-that-feel-fast-and-honest-by-gopi-gugan-55i1)
-- [Figma to React + Tailwind CSS: A Complete Guide to Pixel-Perfect UI Engineering](https://dev.to/actocodes/figma-to-react-tailwind-css-a-complete-guide-to-pixel-perfect-ui-engineering-54af)
+- [React2STEAL: Hijacked GitHub Accounts Exploit React2Shell and Publish Stolen Secrets](https://dev.to/gitguardian/react2steal-hijacked-github-accounts-exploit-react2shell-and-publish-stolen-secrets-1lim)
+- [Keep your TanStack Table state in the URL](https://dev.to/amjadiqbal/keep-your-tanstack-table-state-in-the-url-jl2)
+- [Send someone the exact screen](https://dev.to/linb/send-someone-the-exact-screen-2l8h)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "November 30, 2026",
     "news": [
       {
-        "title": "BeeLadybug: born from a daydream",
-        "link": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+        "title": "My tests passed. Drawing the app as state machines found 10 bugs anyway",
+        "link": "https://dev.to/constantin_alex_05c9c24b7/my-tests-passed-drawing-the-app-as-state-machines-found-10-bugs-anyway-41fa",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Node can finally mask WebSocket frames without a native addon",
-        "link": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
+        "title": "What I can learn about your web app in 15 minutes",
+        "link": "https://dev.to/wyodeb/what-i-can-learn-about-your-web-app-in-15-minutes-3dgj",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Deduplicating execution traces in TypeScript: 6.7 MB down to 0.4 MB",
-        "link": "https://dev.to/abdelrahman_ah1/deduplicating-execution-traces-in-typescript-67-mb-down-to-04-mb-4hca",
+        "title": "What I learned building ~200 WebMCP tools (and letting a real agent break them)",
+        "link": "https://dev.to/craftquantities/what-i-learned-building-200-webmcp-tools-and-letting-a-real-agent-break-them-cco",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "How to limit which URLs prerender-node renders",
-        "link": "https://dev.to/markus_delossantos_4f2ae/how-to-limit-which-urls-prerender-node-renders-14i1",
+        "title": "React2STEAL: Hijacked GitHub Accounts Exploit React2Shell and Publish Stolen Secrets",
+        "link": "https://dev.to/gitguardian/react2steal-hijacked-github-accounts-exploit-react2shell-and-publish-stolen-secrets-1lim",
         "source": "Dev.to React"
       },
       {
-        "title": "How I Design React UI for LLM Features That Feel Fast and Honest - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-design-react-ui-for-llm-features-that-feel-fast-and-honest-by-gopi-gugan-55i1",
+        "title": "Keep your TanStack Table state in the URL",
+        "link": "https://dev.to/amjadiqbal/keep-your-tanstack-table-state-in-the-url-jl2",
         "source": "Dev.to React"
       },
       {
-        "title": "Figma to React + Tailwind CSS: A Complete Guide to Pixel-Perfect UI Engineering",
-        "link": "https://dev.to/actocodes/figma-to-react-tailwind-css-a-complete-guide-to-pixel-perfect-ui-engineering-54af",
+        "title": "Send someone the exact screen",
+        "link": "https://dev.to/linb/send-someone-the-exact-screen-2l8h",
         "source": "Dev.to React"
       },
       {
