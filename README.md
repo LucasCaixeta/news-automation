@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (November 30, 2026)
+### Today's Updates (December 1, 2026)
+
+#### Dev.to JavaScript
+
+- [Silent Failure #21: The Suite Passed Because Nine Files Never Loaded](https://dev.to/dafili/silent-failure-21-the-suite-passed-because-nine-files-never-loaded-f9c)
+- [Building a 100% Browser-Local Photo-to-Sticker Maker with ONNX Runtime Web, Polygon Nesting & 1:1 Print Calibration](https://dev.to/tao07/building-a-100-browser-local-photo-to-sticker-maker-with-onnx-runtime-web-polygon-nesting-11-2p05)
+- [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n)
+
+#### Dev.to React
+
+- [Rocket.new migration: what is inside your export, and how to run it anywhere](https://dev.to/buildwithbk/rocketnew-migration-what-is-inside-your-export-and-how-to-run-it-anywhere-361a)
+- [Live status checks on a static site, with no backend](https://dev.to/moohiit/live-status-checks-on-a-static-site-with-no-backend-3hhe)
+- [Frontend performance for enterprise apps: budgets, not heroics](https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (November 30, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (November 29, 2026)
+### 2 Days Ago (November 29, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Building Doppelgänger: A Privacy-First Hybrid AI Decision Simulator with Firebase AI Logic & Gemini Nano](https://dev.to/sandeep_chakravartty_219e/building-doppelganger-a-privacy-first-hybrid-ai-decision-simulator-with-firebase-ai-logic-gemini-5cm2)
 - [I built a pixel pet and a shooting star that hide on your website](https://dev.to/gaurav_pandey/i-built-a-pixel-pet-and-a-shooting-star-that-hide-on-your-website-1345)
 - [Yegna – Digital Community Management Platform](https://dev.to/lucky90/yegna-digital-community-management-platform-17j8)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (November 28, 2026)
-
-#### Dev.to JavaScript
-
-- [What If Your Phone Could Solve Everyday Digital Problems Without Depending on AI?](https://dev.to/necoz/what-if-your-phone-could-solve-everyday-digital-problems-without-depending-on-ai-1m08)
-- [i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2](https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh)
-- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
-
-#### Dev.to React
-
-- [Native WebMCP or a Polyfill? Build a Comparison You Can Trust](https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n)
-- [Seven years of performance work on simpleParallax.js, up to v8](https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459)
-- [How I Learned React useEffect and Component Lifecycles by Building a Weather App](https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-01",
+    "formattedDate": "December 1, 2026",
+    "news": [
+      {
+        "title": "Silent Failure #21: The Suite Passed Because Nine Files Never Loaded",
+        "link": "https://dev.to/dafili/silent-failure-21-the-suite-passed-because-nine-files-never-loaded-f9c",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Building a 100% Browser-Local Photo-to-Sticker Maker with ONNX Runtime Web, Polygon Nesting & 1:1 Print Calibration",
+        "link": "https://dev.to/tao07/building-a-100-browser-local-photo-to-sticker-maker-with-onnx-runtime-web-polygon-nesting-11-2p05",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach",
+        "link": "https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Rocket.new migration: what is inside your export, and how to run it anywhere",
+        "link": "https://dev.to/buildwithbk/rocketnew-migration-what-is-inside-your-export-and-how-to-run-it-anywhere-361a",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Live status checks on a static site, with no backend",
+        "link": "https://dev.to/moohiit/live-status-checks-on-a-static-site-with-no-backend-3hhe",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Frontend performance for enterprise apps: budgets, not heroics",
+        "link": "https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-11-30",
     "formattedDate": "November 30, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Yegna – Digital Community Management Platform",
         "link": "https://dev.to/lucky90/yegna-digital-community-management-platform-17j8",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "formattedDate": "November 28, 2026",
-    "news": [
-      {
-        "title": "What If Your Phone Could Solve Everyday Digital Problems Without Depending on AI?",
-        "link": "https://dev.to/necoz/what-if-your-phone-could-solve-everyday-digital-problems-without-depending-on-ai-1m08",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2",
-        "link": "https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Seven years of performance work on simpleParallax.js, up to v8",
-        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
-        "link": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Seven years of performance work on simpleParallax.js, up to v8",
-        "link": "https://dev.to/geosigno/seven-years-of-performance-work-on-simpleparallaxjs-up-to-v8-5459",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I Learned React useEffect and Component Lifecycles by Building a Weather App",
-        "link": "https://dev.to/1227_subash_e15da7b1e87f5/how-i-learned-react-useeffect-and-component-lifecycles-by-building-a-weather-app-3el",
         "source": "Dev.to React"
       },
       {
