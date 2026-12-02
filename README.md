@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Check every URL in your sitemap for noindex, bad canonicals and redirects with one Node script](https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f)
-- [Why Browser Metadata Strippers Break Portrait Photos and PDFs (and How We Built a Lossless Binary Engine in Pure JS)](https://dev.to/conan911/why-browser-metadata-strippers-break-portrait-photos-and-pdfs-and-how-we-built-a-lossless-binary-45ml)
-- [4 Tactile Multiplayer Web Patterns on Cloudflare D1: Scratch-Off Canvas, 400-Byte Vector Doodles & Zero-MP3 Audio](https://dev.to/lht916304584/4-tactile-multiplayer-web-patterns-on-cloudflare-d1-scratch-off-canvas-400-byte-vector-doodles--314)
+- [How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio](https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf)
+- [Understanding Race Conditions in React: When API Responses Arrive Out of Order](https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb)
+- [Compare any Solana token in the browser: authorities, Token-2022 extensions and a public-RPC fallback](https://dev.to/wen-cat/compare-any-solana-token-in-the-browser-authorities-token-2022-extensions-and-a-public-rpc-ico)
 
 #### Dev.to React
 
-- [🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖](https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3)
-- [How to point prerender-node at a different prerender service: the service URL and the token](https://dev.to/markus_delossantos_4f2ae/how-to-point-prerender-node-at-a-different-prerender-service-the-service-url-and-the-token-bgg)
-- [Prerender service down or timing out? Make prerender-node fall back to your own page](https://dev.to/markus_delossantos_4f2ae/prerender-service-down-or-timing-out-make-prerender-node-fall-back-to-your-own-page-11pp)
+- [Declarative WebMCP in React: Read the Form Before Updating State](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn)
+- [Understanding Race Conditions in React: When API Responses Arrive Out of Order](https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb)
+- [How to Connect a Lovable, Bolt or v0 Frontend to a Mock API](https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 2, 2026",
     "news": [
       {
-        "title": "Check every URL in your sitemap for noindex, bad canonicals and redirects with one Node script",
-        "link": "https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f",
+        "title": "How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio",
+        "link": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why Browser Metadata Strippers Break Portrait Photos and PDFs (and How We Built a Lossless Binary Engine in Pure JS)",
-        "link": "https://dev.to/conan911/why-browser-metadata-strippers-break-portrait-photos-and-pdfs-and-how-we-built-a-lossless-binary-45ml",
+        "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
+        "link": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "4 Tactile Multiplayer Web Patterns on Cloudflare D1: Scratch-Off Canvas, 400-Byte Vector Doodles & Zero-MP3 Audio",
-        "link": "https://dev.to/lht916304584/4-tactile-multiplayer-web-patterns-on-cloudflare-d1-scratch-off-canvas-400-byte-vector-doodles--314",
+        "title": "Compare any Solana token in the browser: authorities, Token-2022 extensions and a public-RPC fallback",
+        "link": "https://dev.to/wen-cat/compare-any-solana-token-in-the-browser-authorities-token-2022-extensions-and-a-public-rpc-ico",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
-        "link": "https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3",
+        "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+        "link": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
         "source": "Dev.to React"
       },
       {
-        "title": "How to point prerender-node at a different prerender service: the service URL and the token",
-        "link": "https://dev.to/markus_delossantos_4f2ae/how-to-point-prerender-node-at-a-different-prerender-service-the-service-url-and-the-token-bgg",
+        "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
+        "link": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
         "source": "Dev.to React"
       },
       {
-        "title": "Prerender service down or timing out? Make prerender-node fall back to your own page",
-        "link": "https://dev.to/markus_delossantos_4f2ae/prerender-service-down-or-timing-out-make-prerender-node-fall-back-to-your-own-page-11pp",
+        "title": "How to Connect a Lovable, Bolt or v0 Frontend to a Mock API",
+        "link": "https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6",
         "source": "Dev.to React"
       },
       {
