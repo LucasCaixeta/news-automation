@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 1, 2026)
+### Today's Updates (December 2, 2026)
+
+#### Dev.to JavaScript
+
+- [Check every URL in your sitemap for noindex, bad canonicals and redirects with one Node script](https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f)
+- [Why Browser Metadata Strippers Break Portrait Photos and PDFs (and How We Built a Lossless Binary Engine in Pure JS)](https://dev.to/conan911/why-browser-metadata-strippers-break-portrait-photos-and-pdfs-and-how-we-built-a-lossless-binary-45ml)
+- [4 Tactile Multiplayer Web Patterns on Cloudflare D1: Scratch-Off Canvas, 400-Byte Vector Doodles & Zero-MP3 Audio](https://dev.to/lht916304584/4-tactile-multiplayer-web-patterns-on-cloudflare-d1-scratch-off-canvas-400-byte-vector-doodles--314)
+
+#### Dev.to React
+
+- [🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖](https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3)
+- [How to point prerender-node at a different prerender service: the service URL and the token](https://dev.to/markus_delossantos_4f2ae/how-to-point-prerender-node-at-a-different-prerender-service-the-service-url-and-the-token-bgg)
+- [Prerender service down or timing out? Make prerender-node fall back to your own page](https://dev.to/markus_delossantos_4f2ae/prerender-service-down-or-timing-out-make-prerender-node-fall-back-to-your-own-page-11pp)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 1, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (November 30, 2026)
+### 2 Days Ago (November 30, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React2STEAL: Hijacked GitHub Accounts Exploit React2Shell and Publish Stolen Secrets](https://dev.to/gitguardian/react2steal-hijacked-github-accounts-exploit-react2shell-and-publish-stolen-secrets-1lim)
 - [Keep your TanStack Table state in the URL](https://dev.to/amjadiqbal/keep-your-tanstack-table-state-in-the-url-jl2)
 - [Send someone the exact screen](https://dev.to/linb/send-someone-the-exact-screen-2l8h)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (November 29, 2026)
-
-#### Dev.to JavaScript
-
-- [Node can finally mask WebSocket frames without a native addon](https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef)
-- [10 Cool CodePen Demos (October 2026)](https://dev.to/alvaromontoro/10-cool-codepen-demos-october-2026-1i7)
-- [I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me](https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c)
-
-#### Dev.to React
-
-- [Building Doppelgänger: A Privacy-First Hybrid AI Decision Simulator with Firebase AI Logic & Gemini Nano](https://dev.to/sandeep_chakravartty_219e/building-doppelganger-a-privacy-first-hybrid-ai-decision-simulator-with-firebase-ai-logic-gemini-5cm2)
-- [I built a pixel pet and a shooting star that hide on your website](https://dev.to/gaurav_pandey/i-built-a-pixel-pet-and-a-shooting-star-that-hide-on-your-website-1345)
-- [Yegna – Digital Community Management Platform](https://dev.to/lucky90/yegna-digital-community-management-platform-17j8)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-02",
+    "formattedDate": "December 2, 2026",
+    "news": [
+      {
+        "title": "Check every URL in your sitemap for noindex, bad canonicals and redirects with one Node script",
+        "link": "https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Why Browser Metadata Strippers Break Portrait Photos and PDFs (and How We Built a Lossless Binary Engine in Pure JS)",
+        "link": "https://dev.to/conan911/why-browser-metadata-strippers-break-portrait-photos-and-pdfs-and-how-we-built-a-lossless-binary-45ml",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "4 Tactile Multiplayer Web Patterns on Cloudflare D1: Scratch-Off Canvas, 400-Byte Vector Doodles & Zero-MP3 Audio",
+        "link": "https://dev.to/lht916304584/4-tactile-multiplayer-web-patterns-on-cloudflare-d1-scratch-off-canvas-400-byte-vector-doodles--314",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
+        "link": "https://dev.to/sroy8091/portfolio-revamp-powered-by-agents-steered-by-me-2pc3",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How to point prerender-node at a different prerender service: the service URL and the token",
+        "link": "https://dev.to/markus_delossantos_4f2ae/how-to-point-prerender-node-at-a-different-prerender-service-the-service-url-and-the-token-bgg",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Prerender service down or timing out? Make prerender-node fall back to your own page",
+        "link": "https://dev.to/markus_delossantos_4f2ae/prerender-service-down-or-timing-out-make-prerender-node-fall-back-to-your-own-page-11pp",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-01",
     "formattedDate": "December 1, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Send someone the exact screen",
         "link": "https://dev.to/linb/send-someone-the-exact-screen-2l8h",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "formattedDate": "November 29, 2026",
-    "news": [
-      {
-        "title": "Node can finally mask WebSocket frames without a native addon",
-        "link": "https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "10 Cool CodePen Demos (October 2026)",
-        "link": "https://dev.to/alvaromontoro/10-cool-codepen-demos-october-2026-1i7",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
-        "link": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Building Doppelgänger: A Privacy-First Hybrid AI Decision Simulator with Firebase AI Logic & Gemini Nano",
-        "link": "https://dev.to/sandeep_chakravartty_219e/building-doppelganger-a-privacy-first-hybrid-ai-decision-simulator-with-firebase-ai-logic-gemini-5cm2",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "I built a pixel pet and a shooting star that hide on your website",
-        "link": "https://dev.to/gaurav_pandey/i-built-a-pixel-pet-and-a-shooting-star-that-hide-on-your-website-1345",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Yegna – Digital Community Management Platform",
-        "link": "https://dev.to/lucky90/yegna-digital-community-management-platform-17j8",
         "source": "Dev.to React"
       },
       {
