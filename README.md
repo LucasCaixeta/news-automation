@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 2, 2026)
+### Today's Updates (December 3, 2026)
+
+#### Dev.to JavaScript
+
+- [How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio](https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf)
+- [I turned a 3,000-year-old book into open data and an MCP server](https://dev.to/manpo/i-turned-a-3000-year-old-book-into-open-data-and-an-mcp-server-4el7)
+- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3)
+
+#### Dev.to React
+
+- [Declarative WebMCP in React: Read the Form Before Updating State](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn)
+- [I built a React component library that speaks Hindi, Gujarati and Tamil. Here's what I learned.](https://dev.to/mehtaanmol/i-built-a-react-component-library-that-speaks-hindi-gujarati-and-tamil-heres-what-i-learned-24fa)
+- [Writing the rule before the fix: how Kiro shaped Haunted Tabs, a Chrome extension of tab ghosts (Kiroween 2026)](https://dev.to/skypto/writing-the-rule-before-the-fix-how-kiro-shaped-haunted-tabs-a-chrome-extension-of-tab-ghosts-31e0)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 2, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 1, 2026)
+### 2 Days Ago (December 1, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Rocket.new migration: what is inside your export, and how to run it anywhere](https://dev.to/buildwithbk/rocketnew-migration-what-is-inside-your-export-and-how-to-run-it-anywhere-361a)
 - [Live status checks on a static site, with no backend](https://dev.to/moohiit/live-status-checks-on-a-static-site-with-no-backend-3hhe)
 - [Frontend performance for enterprise apps: budgets, not heroics](https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (November 30, 2026)
-
-#### Dev.to JavaScript
-
-- [My tests passed. Drawing the app as state machines found 10 bugs anyway](https://dev.to/constantin_alex_05c9c24b7/my-tests-passed-drawing-the-app-as-state-machines-found-10-bugs-anyway-41fa)
-- [What I can learn about your web app in 15 minutes](https://dev.to/wyodeb/what-i-can-learn-about-your-web-app-in-15-minutes-3dgj)
-- [What I learned building ~200 WebMCP tools (and letting a real agent break them)](https://dev.to/craftquantities/what-i-learned-building-200-webmcp-tools-and-letting-a-real-agent-break-them-cco)
-
-#### Dev.to React
-
-- [React2STEAL: Hijacked GitHub Accounts Exploit React2Shell and Publish Stolen Secrets](https://dev.to/gitguardian/react2steal-hijacked-github-accounts-exploit-react2shell-and-publish-stolen-secrets-1lim)
-- [Keep your TanStack Table state in the URL](https://dev.to/amjadiqbal/keep-your-tanstack-table-state-in-the-url-jl2)
-- [Send someone the exact screen](https://dev.to/linb/send-someone-the-exact-screen-2l8h)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-03",
+    "formattedDate": "December 3, 2026",
+    "news": [
+      {
+        "title": "How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio",
+        "link": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I turned a 3,000-year-old book into open data and an MCP server",
+        "link": "https://dev.to/manpo/i-turned-a-3000-year-old-book-into-open-data-and-an-mcp-server-4el7",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Your Static Host Can Silently Break Import Attributes",
+        "link": "https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+        "link": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "I built a React component library that speaks Hindi, Gujarati and Tamil. Here's what I learned.",
+        "link": "https://dev.to/mehtaanmol/i-built-a-react-component-library-that-speaks-hindi-gujarati-and-tamil-heres-what-i-learned-24fa",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Writing the rule before the fix: how Kiro shaped Haunted Tabs, a Chrome extension of tab ghosts (Kiroween 2026)",
+        "link": "https://dev.to/skypto/writing-the-rule-before-the-fix-how-kiro-shaped-haunted-tabs-a-chrome-extension-of-tab-ghosts-31e0",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-02",
     "formattedDate": "December 2, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Frontend performance for enterprise apps: budgets, not heroics",
         "link": "https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "formattedDate": "November 30, 2026",
-    "news": [
-      {
-        "title": "My tests passed. Drawing the app as state machines found 10 bugs anyway",
-        "link": "https://dev.to/constantin_alex_05c9c24b7/my-tests-passed-drawing-the-app-as-state-machines-found-10-bugs-anyway-41fa",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "What I can learn about your web app in 15 minutes",
-        "link": "https://dev.to/wyodeb/what-i-can-learn-about-your-web-app-in-15-minutes-3dgj",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "What I learned building ~200 WebMCP tools (and letting a real agent break them)",
-        "link": "https://dev.to/craftquantities/what-i-learned-building-200-webmcp-tools-and-letting-a-real-agent-break-them-cco",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React2STEAL: Hijacked GitHub Accounts Exploit React2Shell and Publish Stolen Secrets",
-        "link": "https://dev.to/gitguardian/react2steal-hijacked-github-accounts-exploit-react2shell-and-publish-stolen-secrets-1lim",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Keep your TanStack Table state in the URL",
-        "link": "https://dev.to/amjadiqbal/keep-your-tanstack-table-state-in-the-url-jl2",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Send someone the exact screen",
-        "link": "https://dev.to/linb/send-someone-the-exact-screen-2l8h",
         "source": "Dev.to React"
       },
       {
