@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio](https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf)
-- [I turned a 3,000-year-old book into open data and an MCP server](https://dev.to/manpo/i-turned-a-3000-year-old-book-into-open-data-and-an-mcp-server-4el7)
-- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3)
+- [How to Show Buyers What Comes With a Secondhand NFT](https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje)
+- [SQLite for JavaScript bundles, plus a distributed version on Lambda](https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g)
+- [I built 20+ PDF tools that run entirely in the browser. Here's what that actually takes](https://dev.to/pdftoolshub/i-built-20-pdf-tools-that-run-entirely-in-the-browser-heres-what-that-actually-takes-4m1j)
 
 #### Dev.to React
 
-- [Declarative WebMCP in React: Read the Form Before Updating State](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn)
-- [I built a React component library that speaks Hindi, Gujarati and Tamil. Here's what I learned.](https://dev.to/mehtaanmol/i-built-a-react-component-library-that-speaks-hindi-gujarati-and-tamil-heres-what-i-learned-24fa)
-- [Writing the rule before the fix: how Kiro shaped Haunted Tabs, a Chrome extension of tab ghosts (Kiroween 2026)](https://dev.to/skypto/writing-the-rule-before-the-fix-how-kiro-shaped-haunted-tabs-a-chrome-extension-of-tab-ghosts-31e0)
+- [RUBBLE-X: Building a 3D Hexapod Rescue Robot Simulator with React Three Fiber](https://dev.to/lidiya_26_01/rubble-x-building-a-3d-hexapod-rescue-robot-simulator-with-react-three-fiber-1ldn)
+- [Three things that broke when I added voice dictation to a React app](https://dev.to/speakeazy/three-things-that-broke-when-i-added-voice-dictation-to-a-react-app-29ii)
+- [How I built a sneaker store for a client with Next.js and PostgreSQL](https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 3, 2026",
     "news": [
       {
-        "title": "How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio",
-        "link": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf",
+        "title": "How to Show Buyers What Comes With a Secondhand NFT",
+        "link": "https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I turned a 3,000-year-old book into open data and an MCP server",
-        "link": "https://dev.to/manpo/i-turned-a-3000-year-old-book-into-open-data-and-an-mcp-server-4el7",
+        "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+        "link": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Your Static Host Can Silently Break Import Attributes",
-        "link": "https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3",
+        "title": "I built 20+ PDF tools that run entirely in the browser. Here's what that actually takes",
+        "link": "https://dev.to/pdftoolshub/i-built-20-pdf-tools-that-run-entirely-in-the-browser-heres-what-that-actually-takes-4m1j",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-        "link": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
+        "title": "RUBBLE-X: Building a 3D Hexapod Rescue Robot Simulator with React Three Fiber",
+        "link": "https://dev.to/lidiya_26_01/rubble-x-building-a-3d-hexapod-rescue-robot-simulator-with-react-three-fiber-1ldn",
         "source": "Dev.to React"
       },
       {
-        "title": "I built a React component library that speaks Hindi, Gujarati and Tamil. Here's what I learned.",
-        "link": "https://dev.to/mehtaanmol/i-built-a-react-component-library-that-speaks-hindi-gujarati-and-tamil-heres-what-i-learned-24fa",
+        "title": "Three things that broke when I added voice dictation to a React app",
+        "link": "https://dev.to/speakeazy/three-things-that-broke-when-i-added-voice-dictation-to-a-react-app-29ii",
         "source": "Dev.to React"
       },
       {
-        "title": "Writing the rule before the fix: how Kiro shaped Haunted Tabs, a Chrome extension of tab ghosts (Kiroween 2026)",
-        "link": "https://dev.to/skypto/writing-the-rule-before-the-fix-how-kiro-shaped-haunted-tabs-a-chrome-extension-of-tab-ghosts-31e0",
+        "title": "How I built a sneaker store for a client with Next.js and PostgreSQL",
+        "link": "https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1",
         "source": "Dev.to React"
       },
       {
