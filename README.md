@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 3, 2026)
+### Today's Updates (December 4, 2026)
+
+#### Dev.to JavaScript
+
+- [Are We Still Building Software to Solve Problems, or Just to Add More Features?](https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m)
+- [I Support 12 Programming Runtimes Without a Single Config File. Here’s How the Inference Engine Works.](https://dev.to/koda2026/i-support-12-programming-runtimes-without-a-single-config-file-heres-how-the-inference-engine-1o7j)
+- [Rust Anything: port your app to Rust, and prove it still behaves the same](https://dev.to/erkamyaman/rust-anything-port-your-app-to-rust-and-prove-it-still-behaves-the-same-4f2f)
+
+#### Dev.to React
+
+- [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
+- [I built a real-time multiplayer piano for the browser - here's the stack](https://dev.to/mrttkan/i-built-a-real-time-multiplayer-piano-for-the-browser-heres-the-stack-1jan)
+- [My page looked ready after 2 seconds. It worked after 27.](https://dev.to/aliasgar_lokhandwala_e4ea/my-page-looked-ready-after-2-seconds-it-worked-after-27-56k)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 3, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 2, 2026)
+### 2 Days Ago (December 2, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Declarative WebMCP in React: Read the Form Before Updating State](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn)
 - [Understanding Race Conditions in React: When API Responses Arrive Out of Order](https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb)
 - [How to Connect a Lovable, Bolt or v0 Frontend to a Mock API](https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 1, 2026)
-
-#### Dev.to JavaScript
-
-- [Silent Failure #21: The Suite Passed Because Nine Files Never Loaded](https://dev.to/dafili/silent-failure-21-the-suite-passed-because-nine-files-never-loaded-f9c)
-- [Building a 100% Browser-Local Photo-to-Sticker Maker with ONNX Runtime Web, Polygon Nesting & 1:1 Print Calibration](https://dev.to/tao07/building-a-100-browser-local-photo-to-sticker-maker-with-onnx-runtime-web-polygon-nesting-11-2p05)
-- [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n)
-
-#### Dev.to React
-
-- [Rocket.new migration: what is inside your export, and how to run it anywhere](https://dev.to/buildwithbk/rocketnew-migration-what-is-inside-your-export-and-how-to-run-it-anywhere-361a)
-- [Live status checks on a static site, with no backend](https://dev.to/moohiit/live-status-checks-on-a-static-site-with-no-backend-3hhe)
-- [Frontend performance for enterprise apps: budgets, not heroics](https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-04",
+    "formattedDate": "December 4, 2026",
+    "news": [
+      {
+        "title": "Are We Still Building Software to Solve Problems, or Just to Add More Features?",
+        "link": "https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I Support 12 Programming Runtimes Without a Single Config File. Here’s How the Inference Engine Works.",
+        "link": "https://dev.to/koda2026/i-support-12-programming-runtimes-without-a-single-config-file-heres-how-the-inference-engine-1o7j",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Rust Anything: port your app to Rust, and prove it still behaves the same",
+        "link": "https://dev.to/erkamyaman/rust-anything-port-your-app-to-rust-and-prove-it-still-behaves-the-same-4f2f",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
+        "link": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "I built a real-time multiplayer piano for the browser - here's the stack",
+        "link": "https://dev.to/mrttkan/i-built-a-real-time-multiplayer-piano-for-the-browser-heres-the-stack-1jan",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "My page looked ready after 2 seconds. It worked after 27.",
+        "link": "https://dev.to/aliasgar_lokhandwala_e4ea/my-page-looked-ready-after-2-seconds-it-worked-after-27-56k",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-03",
     "formattedDate": "December 3, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How to Connect a Lovable, Bolt or v0 Frontend to a Mock API",
         "link": "https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "formattedDate": "December 1, 2026",
-    "news": [
-      {
-        "title": "Silent Failure #21: The Suite Passed Because Nine Files Never Loaded",
-        "link": "https://dev.to/dafili/silent-failure-21-the-suite-passed-because-nine-files-never-loaded-f9c",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Building a 100% Browser-Local Photo-to-Sticker Maker with ONNX Runtime Web, Polygon Nesting & 1:1 Print Calibration",
-        "link": "https://dev.to/tao07/building-a-100-browser-local-photo-to-sticker-maker-with-onnx-runtime-web-polygon-nesting-11-2p05",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach",
-        "link": "https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Rocket.new migration: what is inside your export, and how to run it anywhere",
-        "link": "https://dev.to/buildwithbk/rocketnew-migration-what-is-inside-your-export-and-how-to-run-it-anywhere-361a",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Live status checks on a static site, with no backend",
-        "link": "https://dev.to/moohiit/live-status-checks-on-a-static-site-with-no-backend-3hhe",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Frontend performance for enterprise apps: budgets, not heroics",
-        "link": "https://dev.to/adilbenmoussa/frontend-performance-for-enterprise-apps-budgets-not-heroics-4081",
         "source": "Dev.to React"
       },
       {
