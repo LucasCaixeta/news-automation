@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [I built eight Ugandan instruments into a 68 KB phone app — with Kiro and a cultural honesty system](https://dev.to/nsubuga_derrick_037f385af/i-built-eight-ugandan-instruments-into-a-68-kb-phone-app-with-kiro-and-a-cultural-honesty-system-2703)
-- [Finding every image on a page from a content script, and the lazy iframe that cost 8 seconds](https://dev.to/casper_tran_59c6a8b1e1f3d/finding-every-image-on-a-page-from-a-content-script-and-the-lazy-iframe-that-cost-8-seconds-1a96)
-- [Ten dominoes, one answer: how Reef Pairs proves every daily board is unique](https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25)
+- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
+- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
+- [10 Cool CodePen Demos (November 2026)](https://dev.to/alvaromontoro/10-cool-codepen-demos-november-2026-828)
 
 #### Dev.to React
 
-- [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
-- [Integrating CopilotKit into Tailwind + shadcn/ui: Generative UI Component Patterns](https://dev.to/chloe_chen/integrating-copilotkit-into-tailwind-shadcnui-generative-ui-component-patterns-4e8i)
-- [Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures](https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937)
+- [Running MSW v2 under Jest and JSDOM](https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p)
+- [Sharing a design system with Module Federation](https://dev.to/puritanic/sharing-a-design-system-with-module-federation-5ado)
+- [Why I Stopped Reaching for State Management Libraries](https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 5, 2026",
     "news": [
       {
-        "title": "I built eight Ugandan instruments into a 68 KB phone app — with Kiro and a cultural honesty system",
-        "link": "https://dev.to/nsubuga_derrick_037f385af/i-built-eight-ugandan-instruments-into-a-68-kb-phone-app-with-kiro-and-a-cultural-honesty-system-2703",
+        "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+        "link": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Finding every image on a page from a content script, and the lazy iframe that cost 8 seconds",
-        "link": "https://dev.to/casper_tran_59c6a8b1e1f3d/finding-every-image-on-a-page-from-a-content-script-and-the-lazy-iframe-that-cost-8-seconds-1a96",
+        "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+        "link": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Ten dominoes, one answer: how Reef Pairs proves every daily board is unique",
-        "link": "https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25",
+        "title": "10 Cool CodePen Demos (November 2026)",
+        "link": "https://dev.to/alvaromontoro/10-cool-codepen-demos-november-2026-828",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
-        "link": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+        "title": "Running MSW v2 under Jest and JSDOM",
+        "link": "https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p",
         "source": "Dev.to React"
       },
       {
-        "title": "Integrating CopilotKit into Tailwind + shadcn/ui: Generative UI Component Patterns",
-        "link": "https://dev.to/chloe_chen/integrating-copilotkit-into-tailwind-shadcnui-generative-ui-component-patterns-4e8i",
+        "title": "Sharing a design system with Module Federation",
+        "link": "https://dev.to/puritanic/sharing-a-design-system-with-module-federation-5ado",
         "source": "Dev.to React"
       },
       {
-        "title": "Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures",
-        "link": "https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937",
+        "title": "Why I Stopped Reaching for State Management Libraries",
+        "link": "https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb",
         "source": "Dev.to React"
       },
       {
