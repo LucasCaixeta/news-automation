@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 4, 2026)
+### Today's Updates (December 5, 2026)
+
+#### Dev.to JavaScript
+
+- [I built eight Ugandan instruments into a 68 KB phone app — with Kiro and a cultural honesty system](https://dev.to/nsubuga_derrick_037f385af/i-built-eight-ugandan-instruments-into-a-68-kb-phone-app-with-kiro-and-a-cultural-honesty-system-2703)
+- [Finding every image on a page from a content script, and the lazy iframe that cost 8 seconds](https://dev.to/casper_tran_59c6a8b1e1f3d/finding-every-image-on-a-page-from-a-content-script-and-the-lazy-iframe-that-cost-8-seconds-1a96)
+- [Ten dominoes, one answer: how Reef Pairs proves every daily board is unique](https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25)
+
+#### Dev.to React
+
+- [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
+- [Integrating CopilotKit into Tailwind + shadcn/ui: Generative UI Component Patterns](https://dev.to/chloe_chen/integrating-copilotkit-into-tailwind-shadcnui-generative-ui-component-patterns-4e8i)
+- [Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures](https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 4, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 3, 2026)
+### 2 Days Ago (December 3, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [RUBBLE-X: Building a 3D Hexapod Rescue Robot Simulator with React Three Fiber](https://dev.to/lidiya_26_01/rubble-x-building-a-3d-hexapod-rescue-robot-simulator-with-react-three-fiber-1ldn)
 - [Three things that broke when I added voice dictation to a React app](https://dev.to/speakeazy/three-things-that-broke-when-i-added-voice-dictation-to-a-react-app-29ii)
 - [How I built a sneaker store for a client with Next.js and PostgreSQL](https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 2, 2026)
-
-#### Dev.to JavaScript
-
-- [How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio](https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf)
-- [Understanding Race Conditions in React: When API Responses Arrive Out of Order](https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb)
-- [Compare any Solana token in the browser: authorities, Token-2022 extensions and a public-RPC fallback](https://dev.to/wen-cat/compare-any-solana-token-in-the-browser-authorities-token-2022-extensions-and-a-public-rpc-ico)
-
-#### Dev.to React
-
-- [Declarative WebMCP in React: Read the Form Before Updating State](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn)
-- [Understanding Race Conditions in React: When API Responses Arrive Out of Order](https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb)
-- [How to Connect a Lovable, Bolt or v0 Frontend to a Mock API](https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-05",
+    "formattedDate": "December 5, 2026",
+    "news": [
+      {
+        "title": "I built eight Ugandan instruments into a 68 KB phone app — with Kiro and a cultural honesty system",
+        "link": "https://dev.to/nsubuga_derrick_037f385af/i-built-eight-ugandan-instruments-into-a-68-kb-phone-app-with-kiro-and-a-cultural-honesty-system-2703",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Finding every image on a page from a content script, and the lazy iframe that cost 8 seconds",
+        "link": "https://dev.to/casper_tran_59c6a8b1e1f3d/finding-every-image-on-a-page-from-a-content-script-and-the-lazy-iframe-that-cost-8-seconds-1a96",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Ten dominoes, one answer: how Reef Pairs proves every daily board is unique",
+        "link": "https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
+        "link": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Integrating CopilotKit into Tailwind + shadcn/ui: Generative UI Component Patterns",
+        "link": "https://dev.to/chloe_chen/integrating-copilotkit-into-tailwind-shadcnui-generative-ui-component-patterns-4e8i",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures",
+        "link": "https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-04",
     "formattedDate": "December 4, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How I built a sneaker store for a client with Next.js and PostgreSQL",
         "link": "https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "formattedDate": "December 2, 2026",
-    "news": [
-      {
-        "title": "How to Build a Privacy-First Image Editor (No Uploads) – APIC Studio",
-        "link": "https://dev.to/akhourianmolkumar/how-to-build-a-privacy-first-image-editor-no-uploads-apic-studio-34kf",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
-        "link": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Compare any Solana token in the browser: authorities, Token-2022 extensions and a public-RPC fallback",
-        "link": "https://dev.to/wen-cat/compare-any-solana-token-in-the-browser-authorities-token-2022-extensions-and-a-public-rpc-ico",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-        "link": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
-        "link": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How to Connect a Lovable, Bolt or v0 Frontend to a Mock API",
-        "link": "https://dev.to/forgeapi/how-to-connect-a-lovable-bolt-or-v0-frontend-to-a-mock-api-4om6",
         "source": "Dev.to React"
       },
       {
