@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 5, 2026)
+### Today's Updates (December 6, 2026)
+
+#### Dev.to JavaScript
+
+- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
+- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
+- [Running only the Jest specs a commit can affect](https://dev.to/puritanic/running-only-the-jest-specs-a-commit-can-affect-3aac)
+
+#### Dev.to React
+
+- [Why I Stopped Reaching for State Management Libraries](https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb)
+- [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
+- [How to Stream LLM Responses in React Without Breaking SSE, UTF-8, or Scroll](https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 5, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 4, 2026)
+### 2 Days Ago (December 4, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
 - [I built a real-time multiplayer piano for the browser - here's the stack](https://dev.to/mrttkan/i-built-a-real-time-multiplayer-piano-for-the-browser-heres-the-stack-1jan)
 - [My page looked ready after 2 seconds. It worked after 27.](https://dev.to/aliasgar_lokhandwala_e4ea/my-page-looked-ready-after-2-seconds-it-worked-after-27-56k)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 3, 2026)
-
-#### Dev.to JavaScript
-
-- [How to Show Buyers What Comes With a Secondhand NFT](https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje)
-- [SQLite for JavaScript bundles, plus a distributed version on Lambda](https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g)
-- [I built 20+ PDF tools that run entirely in the browser. Here's what that actually takes](https://dev.to/pdftoolshub/i-built-20-pdf-tools-that-run-entirely-in-the-browser-heres-what-that-actually-takes-4m1j)
-
-#### Dev.to React
-
-- [RUBBLE-X: Building a 3D Hexapod Rescue Robot Simulator with React Three Fiber](https://dev.to/lidiya_26_01/rubble-x-building-a-3d-hexapod-rescue-robot-simulator-with-react-three-fiber-1ldn)
-- [Three things that broke when I added voice dictation to a React app](https://dev.to/speakeazy/three-things-that-broke-when-i-added-voice-dictation-to-a-react-app-29ii)
-- [How I built a sneaker store for a client with Next.js and PostgreSQL](https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-06",
+    "formattedDate": "December 6, 2026",
+    "news": [
+      {
+        "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+        "link": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+        "link": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Running only the Jest specs a commit can affect",
+        "link": "https://dev.to/puritanic/running-only-the-jest-specs-a-commit-can-affect-3aac",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Why I Stopped Reaching for State Management Libraries",
+        "link": "https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
+        "link": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How to Stream LLM Responses in React Without Breaking SSE, UTF-8, or Scroll",
+        "link": "https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-05",
     "formattedDate": "December 5, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "My page looked ready after 2 seconds. It worked after 27.",
         "link": "https://dev.to/aliasgar_lokhandwala_e4ea/my-page-looked-ready-after-2-seconds-it-worked-after-27-56k",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "formattedDate": "December 3, 2026",
-    "news": [
-      {
-        "title": "How to Show Buyers What Comes With a Secondhand NFT",
-        "link": "https://dev.to/azaleakuts/how-to-show-buyers-what-comes-with-a-secondhand-nft-1jje",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
-        "link": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I built 20+ PDF tools that run entirely in the browser. Here's what that actually takes",
-        "link": "https://dev.to/pdftoolshub/i-built-20-pdf-tools-that-run-entirely-in-the-browser-heres-what-that-actually-takes-4m1j",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "RUBBLE-X: Building a 3D Hexapod Rescue Robot Simulator with React Three Fiber",
-        "link": "https://dev.to/lidiya_26_01/rubble-x-building-a-3d-hexapod-rescue-robot-simulator-with-react-three-fiber-1ldn",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Three things that broke when I added voice dictation to a React app",
-        "link": "https://dev.to/speakeazy/three-things-that-broke-when-i-added-voice-dictation-to-a-react-app-29ii",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I built a sneaker store for a client with Next.js and PostgreSQL",
-        "link": "https://dev.to/farhanshafi/how-i-built-a-sneaker-store-for-a-client-with-nextjs-and-postgresql-2kd1",
         "source": "Dev.to React"
       },
       {
