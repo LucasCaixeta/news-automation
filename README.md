@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
-- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
-- [Running only the Jest specs a commit can affect](https://dev.to/puritanic/running-only-the-jest-specs-a-commit-can-affect-3aac)
+- [The 429 that waiting doesn't fix](https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9)
+- [Your Lockfile Is a Record, Not a Control](https://dev.to/aheadkit/your-lockfile-is-a-record-not-a-control-1930)
 
 #### Dev.to React
 
-- [Why I Stopped Reaching for State Management Libraries](https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb)
-- [Build and monitor native iOS app in React and TypeScript with NitroUI and Measure](https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch)
-- [How to Stream LLM Responses in React Without Breaking SSE, UTF-8, or Scroll](https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml)
+- [useRouteContext — A New Option in TanStack Router 🎉](https://dev.to/taqui_786/useroutecontext-a-new-option-in-tanstack-router-2526)
+- [browser() — A React API for Browser-Only UI 🎉](https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3)
+- [I built my portfolio as a walkable mountain village](https://dev.to/jaemo12/i-built-my-portfolio-as-a-walkable-mountain-village-353f)
 
 #### React Blog
 
@@ -94,28 +94,28 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
-        "link": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+        "title": "The 429 that waiting doesn't fix",
+        "link": "https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Running only the Jest specs a commit can affect",
-        "link": "https://dev.to/puritanic/running-only-the-jest-specs-a-commit-can-affect-3aac",
+        "title": "Your Lockfile Is a Record, Not a Control",
+        "link": "https://dev.to/aheadkit/your-lockfile-is-a-record-not-a-control-1930",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why I Stopped Reaching for State Management Libraries",
-        "link": "https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb",
+        "title": "useRouteContext — A New Option in TanStack Router 🎉",
+        "link": "https://dev.to/taqui_786/useroutecontext-a-new-option-in-tanstack-router-2526",
         "source": "Dev.to React"
       },
       {
-        "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
-        "link": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+        "title": "browser() — A React API for Browser-Only UI 🎉",
+        "link": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
         "source": "Dev.to React"
       },
       {
-        "title": "How to Stream LLM Responses in React Without Breaking SSE, UTF-8, or Scroll",
-        "link": "https://dev.to/rishsri/how-to-stream-llm-responses-in-react-without-breaking-sse-utf-8-or-scroll-5hml",
+        "title": "I built my portfolio as a walkable mountain village",
+        "link": "https://dev.to/jaemo12/i-built-my-portfolio-as-a-walkable-mountain-village-353f",
         "source": "Dev.to React"
       },
       {
