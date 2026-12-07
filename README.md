@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
-- [browser() — A React API for Browser-Only UI 🎉](https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3)
-- [The 429 that waiting doesn't fix](https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9)
+- [I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)](https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3)
+- [I Make Viral "In This Town" Videos With Code: Claude Code + three.js + Remotion](https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk)
+- [5 mistakes to avoid with presigned S3 uploads](https://dev.to/dimahkz/5-mistakes-to-avoid-with-presigned-s3-uploads-582d)
 
 #### Dev.to React
 
-- [browser() — A React API for Browser-Only UI 🎉](https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3)
-- [useRouteContext — A New Option in TanStack Router 🎉](https://dev.to/taqui_786/useroutecontext-a-new-option-in-tanstack-router-2526)
-- [Map Teardown Order in SPAs — the Bug That Crashed Our Pricing Page](https://dev.to/worldeye_app/map-teardown-order-in-spas-the-bug-that-crashed-our-pricing-page-3lp7)
+- [I Make Viral "In This Town" Videos With Code: Claude Code + three.js + Remotion](https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk)
+- [Building a Remote Work Dashboard with React and Real Job Data](https://dev.to/alex-kos-443/building-a-remote-work-dashboard-with-react-and-real-job-data-3k0o)
+- [RAG for Frontend Engineers: Latency Budgets, Citation Mapping, and Why Sources Lie](https://dev.to/rishsri/rag-for-frontend-engineers-latency-budgets-citation-mapping-and-why-sources-lie-28pa)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 7, 2026",
     "news": [
       {
-        "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-        "link": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+        "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+        "link": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "browser() — A React API for Browser-Only UI 🎉",
-        "link": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+        "title": "I Make Viral \"In This Town\" Videos With Code: Claude Code + three.js + Remotion",
+        "link": "https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "The 429 that waiting doesn't fix",
-        "link": "https://dev.to/apiceilings/the-429-that-waiting-doesnt-fix-oa9",
+        "title": "5 mistakes to avoid with presigned S3 uploads",
+        "link": "https://dev.to/dimahkz/5-mistakes-to-avoid-with-presigned-s3-uploads-582d",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "browser() — A React API for Browser-Only UI 🎉",
-        "link": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+        "title": "I Make Viral \"In This Town\" Videos With Code: Claude Code + three.js + Remotion",
+        "link": "https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk",
         "source": "Dev.to React"
       },
       {
-        "title": "useRouteContext — A New Option in TanStack Router 🎉",
-        "link": "https://dev.to/taqui_786/useroutecontext-a-new-option-in-tanstack-router-2526",
+        "title": "Building a Remote Work Dashboard with React and Real Job Data",
+        "link": "https://dev.to/alex-kos-443/building-a-remote-work-dashboard-with-react-and-real-job-data-3k0o",
         "source": "Dev.to React"
       },
       {
-        "title": "Map Teardown Order in SPAs — the Bug That Crashed Our Pricing Page",
-        "link": "https://dev.to/worldeye_app/map-teardown-order-in-spas-the-bug-that-crashed-our-pricing-page-3lp7",
+        "title": "RAG for Frontend Engineers: Latency Budgets, Citation Mapping, and Why Sources Lie",
+        "link": "https://dev.to/rishsri/rag-for-frontend-engineers-latency-budgets-citation-mapping-and-why-sources-lie-28pa",
         "source": "Dev.to React"
       },
       {
