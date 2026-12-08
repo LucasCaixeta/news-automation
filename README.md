@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Rebuilding Amplify for a World Where Everybody Builds](https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806)
-- [Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination](https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4)
-- [Fifty-one finished pages I refuse to ship: the paycheck-by-state problem](https://dev.to/mobeenahmedgondal/fifty-one-finished-pages-i-refuse-to-ship-the-paycheck-by-state-problem-3e0m)
+- [Are You a JavaScript Developer or an Image Processing Expert? 9 Engineering Tests I Faced Building an AI Photo Editor](https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa)
+- [Your wallet still shows 100 silver tokens. How many ounces is that?](https://dev.to/azaleakuts/your-wallet-still-shows-100-silver-tokens-how-many-ounces-is-that-5h5l)
+- [BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞](https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4)
 
 #### Dev.to React
 
-- [Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination](https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4)
-- [Microfrontends con Module Federation y contratos ejecutables](https://dev.to/frontendarch/microfrontends-con-module-federation-y-contratos-ejecutables-4o31)
-- [Using a Single Typed Config File to Manage Routes, SEO & Feature Launches in React](https://dev.to/sugata_patra/using-a-single-typed-config-file-to-manage-routes-seo-feature-launches-in-react-4613)
+- [Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥](https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck)
+- [Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd)
+- [Why I built RustJX: I wanted to write React and deploy one Rust binary](https://dev.to/redoh/why-i-built-rustjx-i-wanted-to-write-react-and-deploy-one-rust-binary-29j5)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 8, 2026",
     "news": [
       {
-        "title": "Rebuilding Amplify for a World Where Everybody Builds",
-        "link": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
+        "title": "Are You a JavaScript Developer or an Image Processing Expert? 9 Engineering Tests I Faced Building an AI Photo Editor",
+        "link": "https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination",
-        "link": "https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4",
+        "title": "Your wallet still shows 100 silver tokens. How many ounces is that?",
+        "link": "https://dev.to/azaleakuts/your-wallet-still-shows-100-silver-tokens-how-many-ounces-is-that-5h5l",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Fifty-one finished pages I refuse to ship: the paycheck-by-state problem",
-        "link": "https://dev.to/mobeenahmedgondal/fifty-one-finished-pages-i-refuse-to-ship-the-paycheck-by-state-problem-3e0m",
+        "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+        "link": "https://dev.to/necoz/beeengine-beeladybug-now-speak-english-got-a-new-look-and-are-looking-for-contributors-1ck4",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination",
-        "link": "https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4",
+        "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+        "link": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
         "source": "Dev.to React"
       },
       {
-        "title": "Microfrontends con Module Federation y contratos ejecutables",
-        "link": "https://dev.to/frontendarch/microfrontends-con-module-federation-y-contratos-ejecutables-4o31",
+        "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
+        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd",
         "source": "Dev.to React"
       },
       {
-        "title": "Using a Single Typed Config File to Manage Routes, SEO & Feature Launches in React",
-        "link": "https://dev.to/sugata_patra/using-a-single-typed-config-file-to-manage-routes-seo-feature-launches-in-react-4613",
+        "title": "Why I built RustJX: I wanted to write React and deploy one Rust binary",
+        "link": "https://dev.to/redoh/why-i-built-rustjx-i-wanted-to-write-react-and-deploy-one-rust-binary-29j5",
         "source": "Dev.to React"
       },
       {
