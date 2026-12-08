@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 7, 2026)
+### Today's Updates (December 8, 2026)
+
+#### Dev.to JavaScript
+
+- [Rebuilding Amplify for a World Where Everybody Builds](https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806)
+- [Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination](https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4)
+- [Fifty-one finished pages I refuse to ship: the paycheck-by-state problem](https://dev.to/mobeenahmedgondal/fifty-one-finished-pages-i-refuse-to-ship-the-paycheck-by-state-problem-3e0m)
+
+#### Dev.to React
+
+- [Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination](https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4)
+- [Microfrontends con Module Federation y contratos ejecutables](https://dev.to/frontendarch/microfrontends-con-module-federation-y-contratos-ejecutables-4o31)
+- [Using a Single Typed Config File to Manage Routes, SEO & Feature Launches in React](https://dev.to/sugata_patra/using-a-single-typed-config-file-to-manage-routes-seo-feature-launches-in-react-4613)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 7, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 6, 2026)
+### 2 Days Ago (December 6, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [useRouteContext — A New Option in TanStack Router 🎉](https://dev.to/taqui_786/useroutecontext-a-new-option-in-tanstack-router-2526)
 - [browser() — A React API for Browser-Only UI 🎉](https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3)
 - [I built my portfolio as a walkable mountain village](https://dev.to/jaemo12/i-built-my-portfolio-as-a-walkable-mountain-village-353f)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 5, 2026)
-
-#### Dev.to JavaScript
-
-- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
-- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
-- [10 Cool CodePen Demos (November 2026)](https://dev.to/alvaromontoro/10-cool-codepen-demos-november-2026-828)
-
-#### Dev.to React
-
-- [Running MSW v2 under Jest and JSDOM](https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p)
-- [Sharing a design system with Module Federation](https://dev.to/puritanic/sharing-a-design-system-with-module-federation-5ado)
-- [Why I Stopped Reaching for State Management Libraries](https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-08",
+    "formattedDate": "December 8, 2026",
+    "news": [
+      {
+        "title": "Rebuilding Amplify for a World Where Everybody Builds",
+        "link": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination",
+        "link": "https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Fifty-one finished pages I refuse to ship: the paycheck-by-state problem",
+        "link": "https://dev.to/mobeenahmedgondal/fifty-one-finished-pages-i-refuse-to-ship-the-paycheck-by-state-problem-3e0m",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Claude Code `WebFetch` and `WebSearch` Tools in 2026: Grounding Agents in Live Documentation Without Hallucination",
+        "link": "https://dev.to/jsmanifest/claude-code-webfetch-and-websearch-tools-in-2026-grounding-agents-in-live-documentation-mm4",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Microfrontends con Module Federation y contratos ejecutables",
+        "link": "https://dev.to/frontendarch/microfrontends-con-module-federation-y-contratos-ejecutables-4o31",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Using a Single Typed Config File to Manage Routes, SEO & Feature Launches in React",
+        "link": "https://dev.to/sugata_patra/using-a-single-typed-config-file-to-manage-routes-seo-feature-launches-in-react-4613",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-07",
     "formattedDate": "December 7, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "I built my portfolio as a walkable mountain village",
         "link": "https://dev.to/jaemo12/i-built-my-portfolio-as-a-walkable-mountain-village-353f",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "formattedDate": "December 5, 2026",
-    "news": [
-      {
-        "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-        "link": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
-        "link": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "10 Cool CodePen Demos (November 2026)",
-        "link": "https://dev.to/alvaromontoro/10-cool-codepen-demos-november-2026-828",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Running MSW v2 under Jest and JSDOM",
-        "link": "https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Sharing a design system with Module Federation",
-        "link": "https://dev.to/puritanic/sharing-a-design-system-with-module-federation-5ado",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Why I Stopped Reaching for State Management Libraries",
-        "link": "https://dev.to/puritanic/why-i-stopped-reaching-for-state-management-libraries-17jb",
         "source": "Dev.to React"
       },
       {
