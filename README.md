@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Are You a JavaScript Developer or an Image Processing Expert? 9 Engineering Tests I Faced Building an AI Photo Editor](https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa)
-- [Why Our Free Tier Had Zero Conversions (and Building an Offline Fuse-Bead Engine with CIEDE2000 + pdf-lib)](https://dev.to/yifeiyan/why-our-free-tier-had-zero-conversions-and-building-an-offline-fuse-bead-engine-with-ciede2000--3cj3)
-- [What 8 real sites taught me about building a 32-point AI visibility (GEO) checker without an LLM](https://dev.to/enekfl0820/what-8-real-sites-taught-me-about-building-a-32-point-ai-visibility-geo-checker-without-an-llm-2nb7)
+- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
+- [One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines](https://dev.to/cx858888prog/one-colour-per-bag-adding-a-ball-sorting-mode-to-a-browser-vacuum-game-in-53-lines-jke)
+- [I tagged 775 new crypto tokens in their first minutes. 302 of the 306 rugs were Red before they happened.](https://dev.to/codeswithroh/i-tagged-775-new-crypto-tokens-in-their-first-minutes-302-of-the-306-rugs-were-red-before-they-pj4)
 
 #### Dev.to React
 
-- [Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥](https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck)
-- [Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd)
-- [How to test that your prerender setup works: fetch the page as a crawler and read the HTML](https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3)
+- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
+- [Rendering liquid-metal UI controls with one WebGL2 shader](https://dev.to/sheikh566/rendering-liquid-metal-ui-controls-with-one-webgl2-shader-55me)
+- [Running Telegram MTProto in the Browser with Zero Node Polyfills (GramJS to teleproto)](https://dev.to/zsnowww/running-telegram-mtproto-in-the-browser-with-zero-node-polyfills-gramjs-to-teleproto-198a)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 9, 2026",
     "news": [
       {
-        "title": "Are You a JavaScript Developer or an Image Processing Expert? 9 Engineering Tests I Faced Building an AI Photo Editor",
-        "link": "https://dev.to/akhourianmolkumar/are-you-a-javascript-developer-or-an-image-processing-expert-9-engineering-tests-i-faced-building-3pfa",
+        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why Our Free Tier Had Zero Conversions (and Building an Offline Fuse-Bead Engine with CIEDE2000 + pdf-lib)",
-        "link": "https://dev.to/yifeiyan/why-our-free-tier-had-zero-conversions-and-building-an-offline-fuse-bead-engine-with-ciede2000--3cj3",
+        "title": "One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines",
+        "link": "https://dev.to/cx858888prog/one-colour-per-bag-adding-a-ball-sorting-mode-to-a-browser-vacuum-game-in-53-lines-jke",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "What 8 real sites taught me about building a 32-point AI visibility (GEO) checker without an LLM",
-        "link": "https://dev.to/enekfl0820/what-8-real-sites-taught-me-about-building-a-32-point-ai-visibility-geo-checker-without-an-llm-2nb7",
+        "title": "I tagged 775 new crypto tokens in their first minutes. 302 of the 306 rugs were Red before they happened.",
+        "link": "https://dev.to/codeswithroh/i-tagged-775-new-crypto-tokens-in-their-first-minutes-302-of-the-306-rugs-were-red-before-they-pj4",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
-        "link": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
         "source": "Dev.to React"
       },
       {
-        "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
-        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd",
+        "title": "Rendering liquid-metal UI controls with one WebGL2 shader",
+        "link": "https://dev.to/sheikh566/rendering-liquid-metal-ui-controls-with-one-webgl2-shader-55me",
         "source": "Dev.to React"
       },
       {
-        "title": "How to test that your prerender setup works: fetch the page as a crawler and read the HTML",
-        "link": "https://dev.to/markus_delossantos_4f2ae/how-to-test-that-your-prerender-setup-works-fetch-the-page-as-a-crawler-and-read-the-html-4e3",
+        "title": "Running Telegram MTProto in the Browser with Zero Node Polyfills (GramJS to teleproto)",
+        "link": "https://dev.to/zsnowww/running-telegram-mtproto-in-the-browser-with-zero-node-polyfills-gramjs-to-teleproto-198a",
         "source": "Dev.to React"
       },
       {
