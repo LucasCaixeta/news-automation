@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
 - [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [I Built a $0/mo Real-Time Co-op Raid Boss on Cloudflare D1 — And Players Exploited It on Night One](https://dev.to/ai_app_mint69/i-built-a-0mo-real-time-co-op-raid-boss-on-cloudflare-d1-and-players-exploited-it-on-night-one-286b)
-- [A vault with no backend: Web Crypto, a 6-digit PIN, and Google Drive's appdata folder](https://dev.to/codewithfigo/a-vault-with-no-backend-web-crypto-a-6-digit-pin-and-google-drives-appdata-folder-4jn1)
+- [5 Sneaky JavaScript Bugs That Break Real-World Calculators (And How to Fix Them)](https://dev.to/raj-lakkad/5-sneaky-javascript-bugs-that-break-real-world-calculators-and-how-to-fix-them-41lb)
 
 #### Dev.to React
 
 - [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [Lazy routes broke our SSR hydration: LCP went from 4.7s to 9.3s, then 1.1s](https://dev.to/qrflows/lazy-routes-broke-our-ssr-hydration-lcp-47s-93s-11s-45jk)
-- [Building a Moroccan Darija Translator with Java, Gemini AI, and React Native](https://dev.to/firdaouss_bekour_22/building-a-moroccan-darija-translator-with-java-gemini-ai-and-react-native-56m0)
+- [Connect Reactotron MCP to Claude Code & Any AI IDE in 5 Minutes](https://dev.to/ajmal_hasan/connect-reactotron-mcp-to-claude-code-any-ai-ide-in-5-minutes-5d5k)
+- [React Email Tests Need a Small State Machine](https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph)
 
 #### React Blog
 
@@ -89,18 +89,18 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 11, 2026",
     "news": [
       {
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "source": "Dev.to JavaScript"
+      },
+      {
         "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
         "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I Built a $0/mo Real-Time Co-op Raid Boss on Cloudflare D1 — And Players Exploited It on Night One",
-        "link": "https://dev.to/ai_app_mint69/i-built-a-0mo-real-time-co-op-raid-boss-on-cloudflare-d1-and-players-exploited-it-on-night-one-286b",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "A vault with no backend: Web Crypto, a 6-digit PIN, and Google Drive's appdata folder",
-        "link": "https://dev.to/codewithfigo/a-vault-with-no-backend-web-crypto-a-6-digit-pin-and-google-drives-appdata-folder-4jn1",
+        "title": "5 Sneaky JavaScript Bugs That Break Real-World Calculators (And How to Fix Them)",
+        "link": "https://dev.to/raj-lakkad/5-sneaky-javascript-bugs-that-break-real-world-calculators-and-how-to-fix-them-41lb",
         "source": "Dev.to JavaScript"
       },
       {
@@ -109,13 +109,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "Lazy routes broke our SSR hydration: LCP went from 4.7s to 9.3s, then 1.1s",
-        "link": "https://dev.to/qrflows/lazy-routes-broke-our-ssr-hydration-lcp-47s-93s-11s-45jk",
+        "title": "Connect Reactotron MCP to Claude Code & Any AI IDE in 5 Minutes",
+        "link": "https://dev.to/ajmal_hasan/connect-reactotron-mcp-to-claude-code-any-ai-ide-in-5-minutes-5d5k",
         "source": "Dev.to React"
       },
       {
-        "title": "Building a Moroccan Darija Translator with Java, Gemini AI, and React Native",
-        "link": "https://dev.to/firdaouss_bekour_22/building-a-moroccan-darija-translator-with-java-gemini-ai-and-react-native-56m0",
+        "title": "React Email Tests Need a Small State Machine",
+        "link": "https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph",
         "source": "Dev.to React"
       },
       {
