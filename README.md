@@ -16,9 +16,9 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to React
 
-- [Two Banks Failed at Once. Neither Said a Word.](https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe)
-- [Profile pictures and logos on a public S3 bucket](https://dev.to/dimahkz/profile-pictures-and-logos-on-a-public-s3-bucket-4679)
-- [Integrating Agent-Built Web Slides Without Layout Thrash or Lost Focus](https://dev.to/chloe_chen/integrating-agent-built-web-slides-without-layout-thrash-or-lost-focus-4p88)
+- [JavaScript `Promise.try()` Is Now Baseline 2026: Replacing the Async IIFE Pattern for Good](https://dev.to/jsmanifest/javascript-promisetry-is-now-baseline-2026-replacing-the-async-iife-pattern-for-good-133)
+- [Job search](https://dev.to/ashwini_anand_0583de1928c/job-search-2h73)
+- [A Field Service Landing Page That Follows One Water Heater Job (React + Motion)](https://dev.to/deliverui/a-field-service-landing-page-that-follows-one-water-heater-job-react-motion-3nl9)
 
 #### React Blog
 
@@ -104,18 +104,18 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Two Banks Failed at Once. Neither Said a Word.",
-        "link": "https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe",
+        "title": "JavaScript `Promise.try()` Is Now Baseline 2026: Replacing the Async IIFE Pattern for Good",
+        "link": "https://dev.to/jsmanifest/javascript-promisetry-is-now-baseline-2026-replacing-the-async-iife-pattern-for-good-133",
         "source": "Dev.to React"
       },
       {
-        "title": "Profile pictures and logos on a public S3 bucket",
-        "link": "https://dev.to/dimahkz/profile-pictures-and-logos-on-a-public-s3-bucket-4679",
+        "title": "Job search",
+        "link": "https://dev.to/ashwini_anand_0583de1928c/job-search-2h73",
         "source": "Dev.to React"
       },
       {
-        "title": "Integrating Agent-Built Web Slides Without Layout Thrash or Lost Focus",
-        "link": "https://dev.to/chloe_chen/integrating-agent-built-web-slides-without-layout-thrash-or-lost-focus-4p88",
+        "title": "A Field Service Landing Page That Follows One Water Heater Job (React + Motion)",
+        "link": "https://dev.to/deliverui/a-field-service-landing-page-that-follows-one-water-heater-job-react-motion-3nl9",
         "source": "Dev.to React"
       },
       {
