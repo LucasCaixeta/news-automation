@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 11, 2026)
+### Today's Updates (December 12, 2026)
+
+#### Dev.to JavaScript
+
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
+- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
+- [Littlewick: the pixel town that lives behind my windows](https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp)
+
+#### Dev.to React
+
+- [Two Banks Failed at Once. Neither Said a Word.](https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe)
+- [Profile pictures and logos on a public S3 bucket](https://dev.to/dimahkz/profile-pictures-and-logos-on-a-public-s3-bucket-4679)
+- [Integrating Agent-Built Web Slides Without Layout Thrash or Lost Focus](https://dev.to/chloe_chen/integrating-agent-built-web-slides-without-layout-thrash-or-lost-focus-4p88)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 11, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 10, 2026)
+### 2 Days Ago (December 10, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
 - [Before App Store Submission I Switched the UI to English — Screen Four Was Still Chinese](https://dev.to/xyvayuangui/before-app-store-submission-i-switched-the-ui-to-english-screen-four-was-still-chinese-5aoc)
 - [I built Zentauri UI for the parts of React apps that take longer than they look](https://dev.to/shubhamtiwari909/i-built-zentauri-ui-for-the-parts-of-react-apps-that-take-longer-than-they-look-42j4)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 9, 2026)
-
-#### Dev.to JavaScript
-
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines](https://dev.to/cx858888prog/one-colour-per-bag-adding-a-ball-sorting-mode-to-a-browser-vacuum-game-in-53-lines-jke)
-- [I tagged 775 new crypto tokens in their first minutes. 302 of the 306 rugs were Red before they happened.](https://dev.to/codeswithroh/i-tagged-775-new-crypto-tokens-in-their-first-minutes-302-of-the-306-rugs-were-red-before-they-pj4)
-
-#### Dev.to React
-
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [Rendering liquid-metal UI controls with one WebGL2 shader](https://dev.to/sheikh566/rendering-liquid-metal-ui-controls-with-one-webgl2-shader-55me)
-- [Running Telegram MTProto in the Browser with Zero Node Polyfills (GramJS to teleproto)](https://dev.to/zsnowww/running-telegram-mtproto-in-the-browser-with-zero-node-polyfills-gramjs-to-teleproto-198a)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-12",
+    "formattedDate": "December 12, 2026",
+    "news": [
+      {
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Littlewick: the pixel town that lives behind my windows",
+        "link": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Two Banks Failed at Once. Neither Said a Word.",
+        "link": "https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Profile pictures and logos on a public S3 bucket",
+        "link": "https://dev.to/dimahkz/profile-pictures-and-logos-on-a-public-s3-bucket-4679",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Integrating Agent-Built Web Slides Without Layout Thrash or Lost Focus",
+        "link": "https://dev.to/chloe_chen/integrating-agent-built-web-slides-without-layout-thrash-or-lost-focus-4p88",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-11",
     "formattedDate": "December 11, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "I built Zentauri UI for the parts of React apps that take longer than they look",
         "link": "https://dev.to/shubhamtiwari909/i-built-zentauri-ui-for-the-parts-of-react-apps-that-take-longer-than-they-look-42j4",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "formattedDate": "December 9, 2026",
-    "news": [
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "One colour per bag: adding a ball-sorting mode to a browser vacuum game in 53 lines",
-        "link": "https://dev.to/cx858888prog/one-colour-per-bag-adding-a-ball-sorting-mode-to-a-browser-vacuum-game-in-53-lines-jke",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I tagged 775 new crypto tokens in their first minutes. 302 of the 306 rugs were Red before they happened.",
-        "link": "https://dev.to/codeswithroh/i-tagged-775-new-crypto-tokens-in-their-first-minutes-302-of-the-306-rugs-were-red-before-they-pj4",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Rendering liquid-metal UI controls with one WebGL2 shader",
-        "link": "https://dev.to/sheikh566/rendering-liquid-metal-ui-controls-with-one-webgl2-shader-55me",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Running Telegram MTProto in the Browser with Zero Node Polyfills (GramJS to teleproto)",
-        "link": "https://dev.to/zsnowww/running-telegram-mtproto-in-the-browser-with-zero-node-polyfills-gramjs-to-teleproto-198a",
         "source": "Dev.to React"
       },
       {
