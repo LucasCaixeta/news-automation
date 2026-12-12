@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
 - [Littlewick: the pixel town that lives behind my windows](https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp)
+- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
 
 #### Dev.to React
 
-- [JavaScript `Promise.try()` Is Now Baseline 2026: Replacing the Async IIFE Pattern for Good](https://dev.to/jsmanifest/javascript-promisetry-is-now-baseline-2026-replacing-the-async-iife-pattern-for-good-133)
-- [Job search](https://dev.to/ashwini_anand_0583de1928c/job-search-2h73)
-- [A Field Service Landing Page That Follows One Water Heater Job (React + Motion)](https://dev.to/deliverui/a-field-service-landing-page-that-follows-one-water-heater-job-react-motion-3nl9)
+- [Paid means final: building a stablecoin checkout that waits for the chain](https://dev.to/wallacemyem/paid-means-final-building-a-stablecoin-checkout-that-waits-for-the-chain-44dj)
+- [My React SPA was telling Google that every URL existed. Prerendering a Vite app without Next.js](https://dev.to/fermin_arriazavazquez_20/my-react-spa-was-telling-google-that-every-url-existed-prerendering-a-vite-app-without-nextjs-51fi)
+- [How I Stream LLM Responses with FastAPI and React - By Gopi Gugan](https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7)
 
 #### React Blog
 
@@ -94,28 +94,28 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
-        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
-        "source": "Dev.to JavaScript"
-      },
-      {
         "title": "Littlewick: the pixel town that lives behind my windows",
         "link": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "JavaScript `Promise.try()` Is Now Baseline 2026: Replacing the Async IIFE Pattern for Good",
-        "link": "https://dev.to/jsmanifest/javascript-promisetry-is-now-baseline-2026-replacing-the-async-iife-pattern-for-good-133",
+        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Paid means final: building a stablecoin checkout that waits for the chain",
+        "link": "https://dev.to/wallacemyem/paid-means-final-building-a-stablecoin-checkout-that-waits-for-the-chain-44dj",
         "source": "Dev.to React"
       },
       {
-        "title": "Job search",
-        "link": "https://dev.to/ashwini_anand_0583de1928c/job-search-2h73",
+        "title": "My React SPA was telling Google that every URL existed. Prerendering a Vite app without Next.js",
+        "link": "https://dev.to/fermin_arriazavazquez_20/my-react-spa-was-telling-google-that-every-url-existed-prerendering-a-vite-app-without-nextjs-51fi",
         "source": "Dev.to React"
       },
       {
-        "title": "A Field Service Landing Page That Follows One Water Heater Job (React + Motion)",
-        "link": "https://dev.to/deliverui/a-field-service-landing-page-that-follows-one-water-heater-job-react-motion-3nl9",
+        "title": "How I Stream LLM Responses with FastAPI and React - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7",
         "source": "Dev.to React"
       },
       {
