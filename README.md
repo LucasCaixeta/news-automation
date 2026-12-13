@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 12, 2026)
+### Today's Updates (December 13, 2026)
+
+#### Dev.to JavaScript
+
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
+- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
+- [How I Built 40+ Free Garden Calculators That Run Entirely in the Browser](https://dev.to/sebastiannmorgan/how-i-built-40-free-garden-calculators-that-run-entirely-in-the-browser-4a74)
+
+#### Dev.to React
+
+- [A Product Launch Hero Where the Photo Melts Into the Page (React + Motion)](https://dev.to/deliverui/a-product-launch-hero-where-the-photo-melts-into-the-page-react-motion-5937)
+- [WordPress-style hooks in Laravel: building a BoholwebCMS extension in one file](https://dev.to/boholweb/wordpress-style-hooks-in-laravel-building-a-boholwebcms-extension-in-one-file-1jg2)
+- [Next.js 16.5: Faster Turbopack, Cross-Deploy Caching and Go Route Handlers](https://dev.to/gaurav-sid/nextjs-165-faster-turbopack-cross-deploy-caching-and-go-route-handlers-3f8e)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 12, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 11, 2026)
+### 2 Days Ago (December 11, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
 - [Connect Reactotron MCP to Claude Code & Any AI IDE in 5 Minutes](https://dev.to/ajmal_hasan/connect-reactotron-mcp-to-claude-code-any-ai-ide-in-5-minutes-5d5k)
 - [React Email Tests Need a Small State Machine](https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 10, 2026)
-
-#### Dev.to JavaScript
-
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [The free tier does not go down — it runs out](https://dev.to/metaburger/the-free-tier-does-not-go-down-it-runs-out-5cjc)
-- [Modeling Hardware Compatibility & Multi-Threshold Pity Math with Static JSON](https://dev.to/silverpalacelab/modeling-hardware-compatibility-multi-threshold-pity-math-with-static-json-3aaf)
-
-#### Dev.to React
-
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [Before App Store Submission I Switched the UI to English — Screen Four Was Still Chinese](https://dev.to/xyvayuangui/before-app-store-submission-i-switched-the-ui-to-english-screen-four-was-still-chinese-5aoc)
-- [I built Zentauri UI for the parts of React apps that take longer than they look](https://dev.to/shubhamtiwari909/i-built-zentauri-ui-for-the-parts-of-react-apps-that-take-longer-than-they-look-42j4)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-13",
+    "formattedDate": "December 13, 2026",
+    "news": [
+      {
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "How I Built 40+ Free Garden Calculators That Run Entirely in the Browser",
+        "link": "https://dev.to/sebastiannmorgan/how-i-built-40-free-garden-calculators-that-run-entirely-in-the-browser-4a74",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "A Product Launch Hero Where the Photo Melts Into the Page (React + Motion)",
+        "link": "https://dev.to/deliverui/a-product-launch-hero-where-the-photo-melts-into-the-page-react-motion-5937",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "WordPress-style hooks in Laravel: building a BoholwebCMS extension in one file",
+        "link": "https://dev.to/boholweb/wordpress-style-hooks-in-laravel-building-a-boholwebcms-extension-in-one-file-1jg2",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Next.js 16.5: Faster Turbopack, Cross-Deploy Caching and Go Route Handlers",
+        "link": "https://dev.to/gaurav-sid/nextjs-165-faster-turbopack-cross-deploy-caching-and-go-route-handlers-3f8e",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-12",
     "formattedDate": "December 12, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "React Email Tests Need a Small State Machine",
         "link": "https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "formattedDate": "December 10, 2026",
-    "news": [
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "The free tier does not go down — it runs out",
-        "link": "https://dev.to/metaburger/the-free-tier-does-not-go-down-it-runs-out-5cjc",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Modeling Hardware Compatibility & Multi-Threshold Pity Math with Static JSON",
-        "link": "https://dev.to/silverpalacelab/modeling-hardware-compatibility-multi-threshold-pity-math-with-static-json-3aaf",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Before App Store Submission I Switched the UI to English — Screen Four Was Still Chinese",
-        "link": "https://dev.to/xyvayuangui/before-app-store-submission-i-switched-the-ui-to-english-screen-four-was-still-chinese-5aoc",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "I built Zentauri UI for the parts of React apps that take longer than they look",
-        "link": "https://dev.to/shubhamtiwari909/i-built-zentauri-ui-for-the-parts-of-react-apps-that-take-longer-than-they-look-42j4",
         "source": "Dev.to React"
       },
       {
