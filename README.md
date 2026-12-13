@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
-- [How I Built 40+ Free Garden Calculators That Run Entirely in the Browser](https://dev.to/sebastiannmorgan/how-i-built-40-free-garden-calculators-that-run-entirely-in-the-browser-4a74)
+- [In pursuit of memory efficient xlsx generation library in Javascript](https://dev.to/rizqyep/in-pursuit-of-memory-efficient-xlsx-generation-library-in-javascript-he7)
+- [Is par really the minimum? Brute-forcing a Christmas-tree wire puzzle](https://dev.to/cx858888prog/is-par-really-the-minimum-brute-forcing-a-christmas-tree-wire-puzzle-f3i)
 
 #### Dev.to React
 
-- [A Product Launch Hero Where the Photo Melts Into the Page (React + Motion)](https://dev.to/deliverui/a-product-launch-hero-where-the-photo-melts-into-the-page-react-motion-5937)
-- [WordPress-style hooks in Laravel: building a BoholwebCMS extension in one file](https://dev.to/boholweb/wordpress-style-hooks-in-laravel-building-a-boholwebcms-extension-in-one-file-1jg2)
-- [Next.js 16.5: Faster Turbopack, Cross-Deploy Caching and Go Route Handlers](https://dev.to/gaurav-sid/nextjs-165-faster-turbopack-cross-deploy-caching-and-go-route-handlers-3f8e)
+- [All my tests passed. Then QA found 51 problems.](https://dev.to/dunna_avinash/all-my-tests-passed-then-qa-found-51-problems-4994)
+- [Building a typing test that scores like India's government exams](https://dev.to/bijasa/building-a-typing-test-that-scores-like-indias-government-exams-162m)
+- [Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting](https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98)
 
 #### React Blog
 
@@ -94,28 +94,28 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
-        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
+        "title": "In pursuit of memory efficient xlsx generation library in Javascript",
+        "link": "https://dev.to/rizqyep/in-pursuit-of-memory-efficient-xlsx-generation-library-in-javascript-he7",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "How I Built 40+ Free Garden Calculators That Run Entirely in the Browser",
-        "link": "https://dev.to/sebastiannmorgan/how-i-built-40-free-garden-calculators-that-run-entirely-in-the-browser-4a74",
+        "title": "Is par really the minimum? Brute-forcing a Christmas-tree wire puzzle",
+        "link": "https://dev.to/cx858888prog/is-par-really-the-minimum-brute-forcing-a-christmas-tree-wire-puzzle-f3i",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "A Product Launch Hero Where the Photo Melts Into the Page (React + Motion)",
-        "link": "https://dev.to/deliverui/a-product-launch-hero-where-the-photo-melts-into-the-page-react-motion-5937",
+        "title": "All my tests passed. Then QA found 51 problems.",
+        "link": "https://dev.to/dunna_avinash/all-my-tests-passed-then-qa-found-51-problems-4994",
         "source": "Dev.to React"
       },
       {
-        "title": "WordPress-style hooks in Laravel: building a BoholwebCMS extension in one file",
-        "link": "https://dev.to/boholweb/wordpress-style-hooks-in-laravel-building-a-boholwebcms-extension-in-one-file-1jg2",
+        "title": "Building a typing test that scores like India's government exams",
+        "link": "https://dev.to/bijasa/building-a-typing-test-that-scores-like-indias-government-exams-162m",
         "source": "Dev.to React"
       },
       {
-        "title": "Next.js 16.5: Faster Turbopack, Cross-Deploy Caching and Go Route Handlers",
-        "link": "https://dev.to/gaurav-sid/nextjs-165-faster-turbopack-cross-deploy-caching-and-go-route-handlers-3f8e",
+        "title": "Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting",
+        "link": "https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98",
         "source": "Dev.to React"
       },
       {
