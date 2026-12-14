@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 13, 2026)
+### Today's Updates (December 14, 2026)
+
+#### Dev.to JavaScript
+
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
+- [AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.](https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6)
+- [A repeating weekly schedule with no backend](https://dev.to/elsaeed_hmd/a-repeating-weekly-schedule-with-no-backend-4ci)
+
+#### Dev.to React
+
+- [React Query Patterns That Cut My API Calls (Query Keys, Caching, Optimistic Updates)](https://dev.to/syedahmedx3/react-query-patterns-that-cut-my-api-calls-query-keys-caching-optimistic-updates-3ol7)
+- [Shopify Hydrogen Now Works with Next.js - Build a Headless Store](https://dev.to/leoneloliver/shopify-hydrogen-now-works-with-nextjs-build-a-headless-store-2lal)
+- [Sun School. Как родители выбирают занятия на сайте](https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 13, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 12, 2026)
+### 2 Days Ago (December 12, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Paid means final: building a stablecoin checkout that waits for the chain](https://dev.to/wallacemyem/paid-means-final-building-a-stablecoin-checkout-that-waits-for-the-chain-44dj)
 - [My React SPA was telling Google that every URL existed. Prerendering a Vite app without Next.js](https://dev.to/fermin_arriazavazquez_20/my-react-spa-was-telling-google-that-every-url-existed-prerendering-a-vite-app-without-nextjs-51fi)
 - [How I Stream LLM Responses with FastAPI and React - By Gopi Gugan](https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 11, 2026)
-
-#### Dev.to JavaScript
-
-- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [5 Sneaky JavaScript Bugs That Break Real-World Calculators (And How to Fix Them)](https://dev.to/raj-lakkad/5-sneaky-javascript-bugs-that-break-real-world-calculators-and-how-to-fix-them-41lb)
-
-#### Dev.to React
-
-- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1)
-- [Connect Reactotron MCP to Claude Code & Any AI IDE in 5 Minutes](https://dev.to/ajmal_hasan/connect-reactotron-mcp-to-claude-code-any-ai-ide-in-5-minutes-5d5k)
-- [React Email Tests Need a Small State Machine](https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-14",
+    "formattedDate": "December 14, 2026",
+    "news": [
+      {
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.",
+        "link": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "A repeating weekly schedule with no backend",
+        "link": "https://dev.to/elsaeed_hmd/a-repeating-weekly-schedule-with-no-backend-4ci",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React Query Patterns That Cut My API Calls (Query Keys, Caching, Optimistic Updates)",
+        "link": "https://dev.to/syedahmedx3/react-query-patterns-that-cut-my-api-calls-query-keys-caching-optimistic-updates-3ol7",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Shopify Hydrogen Now Works with Next.js - Build a Headless Store",
+        "link": "https://dev.to/leoneloliver/shopify-hydrogen-now-works-with-nextjs-build-a-headless-store-2lal",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Sun School. Как родители выбирают занятия на сайте",
+        "link": "https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-13",
     "formattedDate": "December 13, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How I Stream LLM Responses with FastAPI and React - By Gopi Gugan",
         "link": "https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "formattedDate": "December 11, 2026",
-    "news": [
-      {
-        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "5 Sneaky JavaScript Bugs That Break Real-World Calculators (And How to Fix Them)",
-        "link": "https://dev.to/raj-lakkad/5-sneaky-javascript-bugs-that-break-real-world-calculators-and-how-to-fix-them-41lb",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-        "link": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Connect Reactotron MCP to Claude Code & Any AI IDE in 5 Minutes",
-        "link": "https://dev.to/ajmal_hasan/connect-reactotron-mcp-to-claude-code-any-ai-ide-in-5-minutes-5d5k",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "React Email Tests Need a Small State Machine",
-        "link": "https://dev.to/ryanlee91/react-email-tests-need-a-small-state-machine-55ph",
         "source": "Dev.to React"
       },
       {
