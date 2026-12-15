@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [I built Spotify Wrapped for Ghost blogs (and then had to rename it)](https://dev.to/eayurt/i-built-spotify-wrapped-for-ghost-blogs-and-then-had-to-rename-it-55jj)
-- [TradingView's free plan gives you 2 indicators. So I built a free chart with unlimited ones.](https://dev.to/ljh5494/tradingviews-free-plan-gives-you-2-indicators-so-i-built-a-free-chart-with-unlimited-ones-1283)
+- [Docusign charges $10/mo for 5 envelopes — so I built a free browser-only contract signer](https://dev.to/virabuilds/docusign-charges-10mo-for-5-envelopes-so-i-built-a-free-browser-only-contract-signer-n9j)
+- [Exploring Chrome’s Decisions API with a Game of Guess Who?](https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7)
+- [Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥](https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae)
 
 #### Dev.to React
 
-- [Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥](https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d)
-- [Is dynamic rendering still OK for SEO? What Google says now about prerender services](https://dev.to/markus_delossantos_4f2ae/is-dynamic-rendering-still-ok-for-seo-what-google-says-now-about-prerender-services-5hh1)
-- [Stop waiting on the backend: build create and edit flows against a stateful mock](https://dev.to/iammrverma/stop-waiting-on-the-backend-build-create-and-edit-flows-against-a-stateful-mock-2kmj)
+- [Consent Mode by region without a paid consent platform](https://dev.to/anujdev/consent-mode-by-region-without-a-paid-consent-platform-3ebl)
+- [Library comparisons and benchmarks](https://dev.to/uixmat/library-comparisons-and-benchmarks-cje)
+- [Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density](https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 15, 2026",
     "news": [
       {
-        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "title": "Docusign charges $10/mo for 5 envelopes — so I built a free browser-only contract signer",
+        "link": "https://dev.to/virabuilds/docusign-charges-10mo-for-5-envelopes-so-i-built-a-free-browser-only-contract-signer-n9j",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I built Spotify Wrapped for Ghost blogs (and then had to rename it)",
-        "link": "https://dev.to/eayurt/i-built-spotify-wrapped-for-ghost-blogs-and-then-had-to-rename-it-55jj",
+        "title": "Exploring Chrome’s Decisions API with a Game of Guess Who?",
+        "link": "https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "TradingView's free plan gives you 2 indicators. So I built a free chart with unlimited ones.",
-        "link": "https://dev.to/ljh5494/tradingviews-free-plan-gives-you-2-indicators-so-i-built-a-free-chart-with-unlimited-ones-1283",
+        "title": "Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥",
+        "link": "https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥",
-        "link": "https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d",
+        "title": "Consent Mode by region without a paid consent platform",
+        "link": "https://dev.to/anujdev/consent-mode-by-region-without-a-paid-consent-platform-3ebl",
         "source": "Dev.to React"
       },
       {
-        "title": "Is dynamic rendering still OK for SEO? What Google says now about prerender services",
-        "link": "https://dev.to/markus_delossantos_4f2ae/is-dynamic-rendering-still-ok-for-seo-what-google-says-now-about-prerender-services-5hh1",
+        "title": "Library comparisons and benchmarks",
+        "link": "https://dev.to/uixmat/library-comparisons-and-benchmarks-cje",
         "source": "Dev.to React"
       },
       {
-        "title": "Stop waiting on the backend: build create and edit flows against a stateful mock",
-        "link": "https://dev.to/iammrverma/stop-waiting-on-the-backend-build-create-and-edit-flows-against-a-stateful-mock-2kmj",
+        "title": "Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density",
+        "link": "https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k",
         "source": "Dev.to React"
       },
       {
