@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 14, 2026)
+### Today's Updates (December 15, 2026)
+
+#### Dev.to JavaScript
+
+- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
+- [I built Spotify Wrapped for Ghost blogs (and then had to rename it)](https://dev.to/eayurt/i-built-spotify-wrapped-for-ghost-blogs-and-then-had-to-rename-it-55jj)
+- [TradingView's free plan gives you 2 indicators. So I built a free chart with unlimited ones.](https://dev.to/ljh5494/tradingviews-free-plan-gives-you-2-indicators-so-i-built-a-free-chart-with-unlimited-ones-1283)
+
+#### Dev.to React
+
+- [Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥](https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d)
+- [Is dynamic rendering still OK for SEO? What Google says now about prerender services](https://dev.to/markus_delossantos_4f2ae/is-dynamic-rendering-still-ok-for-seo-what-google-says-now-about-prerender-services-5hh1)
+- [Stop waiting on the backend: build create and edit flows against a stateful mock](https://dev.to/iammrverma/stop-waiting-on-the-backend-build-create-and-edit-flows-against-a-stateful-mock-2kmj)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 14, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 13, 2026)
+### 2 Days Ago (December 13, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [All my tests passed. Then QA found 51 problems.](https://dev.to/dunna_avinash/all-my-tests-passed-then-qa-found-51-problems-4994)
 - [Building a typing test that scores like India's government exams](https://dev.to/bijasa/building-a-typing-test-that-scores-like-indias-government-exams-162m)
 - [Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting](https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 12, 2026)
-
-#### Dev.to JavaScript
-
-- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [Littlewick: the pixel town that lives behind my windows](https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp)
-- [The Café's Happy Hour Happened Twice. Then It Didn't Happen at All](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12)
-
-#### Dev.to React
-
-- [Paid means final: building a stablecoin checkout that waits for the chain](https://dev.to/wallacemyem/paid-means-final-building-a-stablecoin-checkout-that-waits-for-the-chain-44dj)
-- [My React SPA was telling Google that every URL existed. Prerendering a Vite app without Next.js](https://dev.to/fermin_arriazavazquez_20/my-react-spa-was-telling-google-that-every-url-existed-prerendering-a-vite-app-without-nextjs-51fi)
-- [How I Stream LLM Responses with FastAPI and React - By Gopi Gugan](https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-15",
+    "formattedDate": "December 15, 2026",
+    "news": [
+      {
+        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I built Spotify Wrapped for Ghost blogs (and then had to rename it)",
+        "link": "https://dev.to/eayurt/i-built-spotify-wrapped-for-ghost-blogs-and-then-had-to-rename-it-55jj",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "TradingView's free plan gives you 2 indicators. So I built a free chart with unlimited ones.",
+        "link": "https://dev.to/ljh5494/tradingviews-free-plan-gives-you-2-indicators-so-i-built-a-free-chart-with-unlimited-ones-1283",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥",
+        "link": "https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Is dynamic rendering still OK for SEO? What Google says now about prerender services",
+        "link": "https://dev.to/markus_delossantos_4f2ae/is-dynamic-rendering-still-ok-for-seo-what-google-says-now-about-prerender-services-5hh1",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Stop waiting on the backend: build create and edit flows against a stateful mock",
+        "link": "https://dev.to/iammrverma/stop-waiting-on-the-backend-build-create-and-edit-flows-against-a-stateful-mock-2kmj",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-14",
     "formattedDate": "December 14, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting",
         "link": "https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "formattedDate": "December 12, 2026",
-    "news": [
-      {
-        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Littlewick: the pixel town that lives behind my windows",
-        "link": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
-        "link": "https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Paid means final: building a stablecoin checkout that waits for the chain",
-        "link": "https://dev.to/wallacemyem/paid-means-final-building-a-stablecoin-checkout-that-waits-for-the-chain-44dj",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "My React SPA was telling Google that every URL existed. Prerendering a Vite app without Next.js",
-        "link": "https://dev.to/fermin_arriazavazquez_20/my-react-spa-was-telling-google-that-every-url-existed-prerendering-a-vite-app-without-nextjs-51fi",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I Stream LLM Responses with FastAPI and React - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-stream-llm-responses-with-fastapi-and-react-by-gopi-gugan-4ka7",
         "source": "Dev.to React"
       },
       {
