@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [5 JavaScript, TypeScript and effects questions I ask senior React Native candidates (2026, part 2)](https://dev.to/rinavrishan/5-javascript-typescript-and-effects-questions-i-ask-senior-react-native-candidates-2026-part-2-28p)
-- [Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥](https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae)
+- [Currying in JavaScript: Can I call a function before I have all its arguments?](https://dev.to/hyyan/currying-in-javascript-can-i-call-a-function-before-i-have-all-its-arguments-4mpb)
+- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
 
 #### Dev.to React
 
 - [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)](https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79)
 - [Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step](https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8)
+- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
 
 #### React Blog
 
@@ -94,13 +94,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "5 JavaScript, TypeScript and effects questions I ask senior React Native candidates (2026, part 2)",
-        "link": "https://dev.to/rinavrishan/5-javascript-typescript-and-effects-questions-i-ask-senior-react-native-candidates-2026-part-2-28p",
+        "title": "Currying in JavaScript: Can I call a function before I have all its arguments?",
+        "link": "https://dev.to/hyyan/currying-in-javascript-can-i-call-a-function-before-i-have-all-its-arguments-4mpb",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥",
-        "link": "https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae",
+        "title": "TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles",
+        "link": "https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7",
         "source": "Dev.to JavaScript"
       },
       {
@@ -109,13 +109,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)",
-        "link": "https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79",
+        "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
+        "link": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
         "source": "Dev.to React"
       },
       {
-        "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
-        "link": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
+        "title": "TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles",
+        "link": "https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7",
         "source": "Dev.to React"
       },
       {
