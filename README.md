@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [Currying in JavaScript: Can I call a function before I have all its arguments?](https://dev.to/hyyan/currying-in-javascript-can-i-call-a-function-before-i-have-all-its-arguments-4mpb)
-- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [Four live candlestick panes on one screen: syncing crosshairs and view ranges without feedback loops](https://dev.to/ljh5494/four-live-candlestick-panes-on-one-screen-syncing-crosshairs-and-view-ranges-without-feedback-loops-kdo)
 
 #### Dev.to React
 
 - [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step](https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8)
-- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
 
 #### React Blog
 
@@ -94,13 +94,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Currying in JavaScript: Can I call a function before I have all its arguments?",
-        "link": "https://dev.to/hyyan/currying-in-javascript-can-i-call-a-function-before-i-have-all-its-arguments-4mpb",
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles",
-        "link": "https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7",
+        "title": "Four live candlestick panes on one screen: syncing crosshairs and view ranges without feedback loops",
+        "link": "https://dev.to/ljh5494/four-live-candlestick-panes-on-one-screen-syncing-crosshairs-and-view-ranges-without-feedback-loops-kdo",
         "source": "Dev.to JavaScript"
       },
       {
@@ -109,13 +109,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
-        "link": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
         "source": "Dev.to React"
       },
       {
-        "title": "TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles",
-        "link": "https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7",
+        "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+        "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
         "source": "Dev.to React"
       },
       {
