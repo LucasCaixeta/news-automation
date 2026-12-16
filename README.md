@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 15, 2026)
+### Today's Updates (December 16, 2026)
+
+#### Dev.to JavaScript
+
+- [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
+- [5 JavaScript, TypeScript and effects questions I ask senior React Native candidates (2026, part 2)](https://dev.to/rinavrishan/5-javascript-typescript-and-effects-questions-i-ask-senior-react-native-candidates-2026-part-2-28p)
+- [Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥](https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae)
+
+#### Dev.to React
+
+- [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
+- [Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)](https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79)
+- [Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step](https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 15, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 14, 2026)
+### 2 Days Ago (December 14, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React Query Patterns That Cut My API Calls (Query Keys, Caching, Optimistic Updates)](https://dev.to/syedahmedx3/react-query-patterns-that-cut-my-api-calls-query-keys-caching-optimistic-updates-3ol7)
 - [Shopify Hydrogen Now Works with Next.js - Build a Headless Store](https://dev.to/leoneloliver/shopify-hydrogen-now-works-with-nextjs-build-a-headless-store-2lal)
 - [Sun School. Как родители выбирают занятия на сайте](https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 13, 2026)
-
-#### Dev.to JavaScript
-
-- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [In pursuit of memory efficient xlsx generation library in Javascript](https://dev.to/rizqyep/in-pursuit-of-memory-efficient-xlsx-generation-library-in-javascript-he7)
-- [Is par really the minimum? Brute-forcing a Christmas-tree wire puzzle](https://dev.to/cx858888prog/is-par-really-the-minimum-brute-forcing-a-christmas-tree-wire-puzzle-f3i)
-
-#### Dev.to React
-
-- [All my tests passed. Then QA found 51 problems.](https://dev.to/dunna_avinash/all-my-tests-passed-then-qa-found-51-problems-4994)
-- [Building a typing test that scores like India's government exams](https://dev.to/bijasa/building-a-typing-test-that-scores-like-indias-government-exams-162m)
-- [Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting](https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-16",
+    "formattedDate": "December 16, 2026",
+    "news": [
+      {
+        "title": "Your React Compiler Is Opting Out and Not Telling You",
+        "link": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "5 JavaScript, TypeScript and effects questions I ask senior React Native candidates (2026, part 2)",
+        "link": "https://dev.to/rinavrishan/5-javascript-typescript-and-effects-questions-i-ask-senior-react-native-candidates-2026-part-2-28p",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥",
+        "link": "https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Your React Compiler Is Opting Out and Not Telling You",
+        "link": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)",
+        "link": "https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Build Your First Next.js App Router Project: Routes, Layouts, and Dynamic Pages Step by Step",
+        "link": "https://dev.to/jaypateldev/build-your-first-nextjs-app-router-project-routes-layouts-and-dynamic-pages-step-by-step-5fn8",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-15",
     "formattedDate": "December 15, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Sun School. Как родители выбирают занятия на сайте",
         "link": "https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "formattedDate": "December 13, 2026",
-    "news": [
-      {
-        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "In pursuit of memory efficient xlsx generation library in Javascript",
-        "link": "https://dev.to/rizqyep/in-pursuit-of-memory-efficient-xlsx-generation-library-in-javascript-he7",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Is par really the minimum? Brute-forcing a Christmas-tree wire puzzle",
-        "link": "https://dev.to/cx858888prog/is-par-really-the-minimum-brute-forcing-a-christmas-tree-wire-puzzle-f3i",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "All my tests passed. Then QA found 51 problems.",
-        "link": "https://dev.to/dunna_avinash/all-my-tests-passed-then-qa-found-51-problems-4994",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Building a typing test that scores like India's government exams",
-        "link": "https://dev.to/bijasa/building-a-typing-test-that-scores-like-indias-government-exams-162m",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Shipping 130 Pre-Rendered Garden Calculators: Schema.org HowTo, C:N Dataset & Bundle Splitting",
-        "link": "https://dev.to/mybackyardkit/shipping-130-pre-rendered-garden-calculators-schemaorg-howto-cn-dataset-bundle-splitting-j98",
         "source": "Dev.to React"
       },
       {
