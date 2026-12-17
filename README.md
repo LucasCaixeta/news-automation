@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [A rental underwriting engine in one 98 KB HTML file — and how I cross-checked every IRR and DSCR formula](https://dev.to/plainwork_studio/a-rental-underwriting-engine-in-one-98-kb-html-file-and-how-i-cross-checked-every-irr-and-dscr-38jd)
-- [The ICC Profile Your Resizer Stripped: Why Jadeite Green Shifts After Upload](https://dev.to/jadeitenotes/the-icc-profile-your-resizer-stripped-why-jadeite-green-shifts-after-upload-1ich)
+- [Minecraft 64x64 Skin Rendering in the Browser: UV Offsets, Alpha Leaks, and .mcpack Packaging](https://dev.to/gabriellaandrews/minecraft-64x64-skin-rendering-in-the-browser-uv-offsets-alpha-leaks-and-mcpack-packaging-4nk4)
+- [One flat map as a physics plate: five open data feeds, one Web Mercator canvas, no globe](https://dev.to/biyikgokhan/one-flat-map-as-a-physics-plate-five-open-data-feeds-one-web-mercator-canvas-no-globe-3hil)
 
 #### Dev.to React
 
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
 - [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
-- [I built file converters that never upload your files (React, Vite, static hosting)](https://dev.to/sanjar_yusupjonov/i-built-file-converters-that-never-upload-your-files-react-vite-static-hosting-1k0a)
+- [Add a bug-report widget to a Next.js app with one script tag](https://dev.to/ankit-builds/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag-46jl)
 
 #### React Blog
 
@@ -94,13 +94,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "A rental underwriting engine in one 98 KB HTML file — and how I cross-checked every IRR and DSCR formula",
-        "link": "https://dev.to/plainwork_studio/a-rental-underwriting-engine-in-one-98-kb-html-file-and-how-i-cross-checked-every-irr-and-dscr-38jd",
+        "title": "Minecraft 64x64 Skin Rendering in the Browser: UV Offsets, Alpha Leaks, and .mcpack Packaging",
+        "link": "https://dev.to/gabriellaandrews/minecraft-64x64-skin-rendering-in-the-browser-uv-offsets-alpha-leaks-and-mcpack-packaging-4nk4",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "The ICC Profile Your Resizer Stripped: Why Jadeite Green Shifts After Upload",
-        "link": "https://dev.to/jadeitenotes/the-icc-profile-your-resizer-stripped-why-jadeite-green-shifts-after-upload-1ich",
+        "title": "One flat map as a physics plate: five open data feeds, one Web Mercator canvas, no globe",
+        "link": "https://dev.to/biyikgokhan/one-flat-map-as-a-physics-plate-five-open-data-feeds-one-web-mercator-canvas-no-globe-3hil",
         "source": "Dev.to JavaScript"
       },
       {
@@ -114,8 +114,8 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "I built file converters that never upload your files (React, Vite, static hosting)",
-        "link": "https://dev.to/sanjar_yusupjonov/i-built-file-converters-that-never-upload-your-files-react-vite-static-hosting-1k0a",
+        "title": "Add a bug-report widget to a Next.js app with one script tag",
+        "link": "https://dev.to/ankit-builds/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag-46jl",
         "source": "Dev.to React"
       },
       {
