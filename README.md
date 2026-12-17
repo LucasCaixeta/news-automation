@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [4 things I learned building a free privacy checker for India's DPDP Act](https://dev.to/rahuldevrio/4-things-i-learned-building-a-free-privacy-checker-for-indias-dpdp-act-i27)
-- [Building a Zero-Backend Developer Workbench: JSON Diff, Cron, Regex, SQL DDL and Config Conversion in Single HTML Files](https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h)
+- [A rental underwriting engine in one 98 KB HTML file — and how I cross-checked every IRR and DSCR formula](https://dev.to/plainwork_studio/a-rental-underwriting-engine-in-one-98-kb-html-file-and-how-i-cross-checked-every-irr-and-dscr-38jd)
+- [The ICC Profile Your Resizer Stripped: Why Jadeite Green Shifts After Upload](https://dev.to/jadeitenotes/the-icc-profile-your-resizer-stripped-why-jadeite-green-shifts-after-upload-1ich)
 
 #### Dev.to React
 
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8)
 - [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
+- [I built file converters that never upload your files (React, Vite, static hosting)](https://dev.to/sanjar_yusupjonov/i-built-file-converters-that-never-upload-your-files-react-vite-static-hosting-1k0a)
 
 #### React Blog
 
@@ -94,13 +94,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "4 things I learned building a free privacy checker for India's DPDP Act",
-        "link": "https://dev.to/rahuldevrio/4-things-i-learned-building-a-free-privacy-checker-for-indias-dpdp-act-i27",
+        "title": "A rental underwriting engine in one 98 KB HTML file — and how I cross-checked every IRR and DSCR formula",
+        "link": "https://dev.to/plainwork_studio/a-rental-underwriting-engine-in-one-98-kb-html-file-and-how-i-cross-checked-every-irr-and-dscr-38jd",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Building a Zero-Backend Developer Workbench: JSON Diff, Cron, Regex, SQL DDL and Config Conversion in Single HTML Files",
-        "link": "https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h",
+        "title": "The ICC Profile Your Resizer Stripped: Why Jadeite Green Shifts After Upload",
+        "link": "https://dev.to/jadeitenotes/the-icc-profile-your-resizer-stripped-why-jadeite-green-shifts-after-upload-1ich",
         "source": "Dev.to JavaScript"
       },
       {
@@ -109,13 +109,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
-        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+        "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+        "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
         "source": "Dev.to React"
       },
       {
-        "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
-        "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+        "title": "I built file converters that never upload your files (React, Vite, static hosting)",
+        "link": "https://dev.to/sanjar_yusupjonov/i-built-file-converters-that-never-upload-your-files-react-vite-static-hosting-1k0a",
         "source": "Dev.to React"
       },
       {
