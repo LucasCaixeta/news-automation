@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 16, 2026)
+### Today's Updates (December 17, 2026)
+
+#### Dev.to JavaScript
+
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [4 things I learned building a free privacy checker for India's DPDP Act](https://dev.to/rahuldevrio/4-things-i-learned-building-a-free-privacy-checker-for-indias-dpdp-act-i27)
+- [Building a Zero-Backend Developer Workbench: JSON Diff, Cron, Regex, SQL DDL and Config Conversion in Single HTML Files](https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h)
+
+#### Dev.to React
+
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8)
+- [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 16, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 15, 2026)
+### 2 Days Ago (December 15, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Consent Mode by region without a paid consent platform](https://dev.to/anujdev/consent-mode-by-region-without-a-paid-consent-platform-3ebl)
 - [Library comparisons and benchmarks](https://dev.to/uixmat/library-comparisons-and-benchmarks-cje)
 - [Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density](https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 14, 2026)
-
-#### Dev.to JavaScript
-
-- [TypeScript Is Not Your Friend: The Illusion of Safety](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58)
-- [AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.](https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6)
-- [A repeating weekly schedule with no backend](https://dev.to/elsaeed_hmd/a-repeating-weekly-schedule-with-no-backend-4ci)
-
-#### Dev.to React
-
-- [React Query Patterns That Cut My API Calls (Query Keys, Caching, Optimistic Updates)](https://dev.to/syedahmedx3/react-query-patterns-that-cut-my-api-calls-query-keys-caching-optimistic-updates-3ol7)
-- [Shopify Hydrogen Now Works with Next.js - Build a Headless Store](https://dev.to/leoneloliver/shopify-hydrogen-now-works-with-nextjs-build-a-headless-store-2lal)
-- [Sun School. Как родители выбирают занятия на сайте](https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-17",
+    "formattedDate": "December 17, 2026",
+    "news": [
+      {
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "4 things I learned building a free privacy checker for India's DPDP Act",
+        "link": "https://dev.to/rahuldevrio/4-things-i-learned-building-a-free-privacy-checker-for-indias-dpdp-act-i27",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Building a Zero-Backend Developer Workbench: JSON Diff, Cron, Regex, SQL DDL and Config Conversion in Single HTML Files",
+        "link": "https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+        "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-16",
     "formattedDate": "December 16, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density",
         "link": "https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "formattedDate": "December 14, 2026",
-    "news": [
-      {
-        "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-        "link": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.",
-        "link": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "A repeating weekly schedule with no backend",
-        "link": "https://dev.to/elsaeed_hmd/a-repeating-weekly-schedule-with-no-backend-4ci",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React Query Patterns That Cut My API Calls (Query Keys, Caching, Optimistic Updates)",
-        "link": "https://dev.to/syedahmedx3/react-query-patterns-that-cut-my-api-calls-query-keys-caching-optimistic-updates-3ol7",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Shopify Hydrogen Now Works with Next.js - Build a Headless Store",
-        "link": "https://dev.to/leoneloliver/shopify-hydrogen-now-works-with-nextjs-build-a-headless-store-2lal",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Sun School. Как родители выбирают занятия на сайте",
-        "link": "https://dev.to/fubon/sun-school-kak-roditieli-vybiraiut-zaniatiia-na-saitie-1720",
         "source": "Dev.to React"
       },
       {
