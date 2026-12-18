@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 17, 2026)
+### Today's Updates (December 18, 2026)
+
+#### Dev.to JavaScript
+
+- [Frontend JavaScript: Hello World](https://dev.to/steve45/frontend-javascript-hello-world-53m5)
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [The tool said "evidence incomplete". My agent answered anyway.](https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b)
+
+#### Dev.to React
+
+- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
+- [Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits](https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29)
+- [Error handling in Next.js 16: retry() replaced reset(), a 404 that starts as 200, and 6 more traps I tested](https://dev.to/nandot12/error-handling-in-nextjs-16-retry-replaced-reset-a-404-that-starts-as-200-and-6-more-traps-55c2)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 17, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 16, 2026)
+### 2 Days Ago (December 16, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
 - [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 15, 2026)
-
-#### Dev.to JavaScript
-
-- [Docusign charges $10/mo for 5 envelopes — so I built a free browser-only contract signer](https://dev.to/virabuilds/docusign-charges-10mo-for-5-envelopes-so-i-built-a-free-browser-only-contract-signer-n9j)
-- [Exploring Chrome’s Decisions API with a Game of Guess Who?](https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7)
-- [Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥](https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae)
-
-#### Dev.to React
-
-- [Consent Mode by region without a paid consent platform](https://dev.to/anujdev/consent-mode-by-region-without-a-paid-consent-platform-3ebl)
-- [Library comparisons and benchmarks](https://dev.to/uixmat/library-comparisons-and-benchmarks-cje)
-- [Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density](https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-18",
+    "formattedDate": "December 18, 2026",
+    "news": [
+      {
+        "title": "Frontend JavaScript: Hello World",
+        "link": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+        "link": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits",
+        "link": "https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Error handling in Next.js 16: retry() replaced reset(), a 404 that starts as 200, and 6 more traps I tested",
+        "link": "https://dev.to/nandot12/error-handling-in-nextjs-16-retry-replaced-reset-a-404-that-starts-as-200-and-6-more-traps-55c2",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-17",
     "formattedDate": "December 17, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
         "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "formattedDate": "December 15, 2026",
-    "news": [
-      {
-        "title": "Docusign charges $10/mo for 5 envelopes — so I built a free browser-only contract signer",
-        "link": "https://dev.to/virabuilds/docusign-charges-10mo-for-5-envelopes-so-i-built-a-free-browser-only-contract-signer-n9j",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Exploring Chrome’s Decisions API with a Game of Guess Who?",
-        "link": "https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Show DEV: Part 2 — Live OTP Loops, Plaintext Password Emails & Y2K Sliders Are Here! 📧💥",
-        "link": "https://dev.to/necoz/show-dev-part-2-live-otp-loops-plaintext-password-emails-y2k-sliders-are-here-3bae",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Consent Mode by region without a paid consent platform",
-        "link": "https://dev.to/anujdev/consent-mode-by-region-without-a-paid-consent-platform-3ebl",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Library comparisons and benchmarks",
-        "link": "https://dev.to/uixmat/library-comparisons-and-benchmarks-cje",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Boodoo v1.2.6: Pure DOM React Component Kit, Scoped CSS (@layer boodoo), and Compact Density",
-        "link": "https://dev.to/prashmaybe/boodoo-v126-pure-dom-react-component-kit-scoped-css-layer-boodoo-and-compact-density-4h2k",
         "source": "Dev.to React"
       },
       {
