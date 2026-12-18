@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Frontend JavaScript: Hello World](https://dev.to/steve45/frontend-javascript-hello-world-53m5)
-- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
 - [The tool said "evidence incomplete". My agent answered anyway.](https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b)
+- [Streaming graphemes](https://dev.to/puritanic/streaming-graphemes-2o6n)
+- [Building a Browser-Side Bazi Calculator in TypeScript: True Solar Time, Solar Term Boundaries, Hidden Stems, and Ten Gods](https://dev.to/jay_bazichartlab/building-a-browser-side-bazi-calculator-in-typescript-true-solar-time-solar-term-boundaries-1c6n)
 
 #### Dev.to React
 
-- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits](https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29)
-- [Error handling in Next.js 16: retry() replaced reset(), a 404 that starts as 200, and 6 more traps I tested](https://dev.to/nandot12/error-handling-in-nextjs-16-retry-replaced-reset-a-404-that-starts-as-200-and-6-more-traps-55c2)
+- [I Built My Own Project Inquiry Page as a MERN Developer. Here's What I Learned](https://dev.to/dixit-123/i-built-my-own-project-inquiry-page-as-a-mern-developer-heres-what-i-learned-12cg)
+- [The same RCE, three dates: what watching React and Next.js advisories actually takes](https://dev.to/axel_michel_1e86c3b3aa48a/the-same-rce-three-dates-what-watching-react-and-nextjs-advisories-actually-takes-1525)
+- [My guest library syncs across tabs — until you clear it: the other tab keeps all 50 history items and writes them back](https://dev.to/krish_verma_77e28d3fd63ca/my-guest-library-syncs-across-tabs-until-you-clear-it-the-other-tab-keeps-all-50-history-items-4j2m)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 18, 2026",
     "news": [
       {
-        "title": "Frontend JavaScript: Hello World",
-        "link": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
-        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
-        "source": "Dev.to JavaScript"
-      },
-      {
         "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
         "link": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
-        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+        "title": "Streaming graphemes",
+        "link": "https://dev.to/puritanic/streaming-graphemes-2o6n",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Building a Browser-Side Bazi Calculator in TypeScript: True Solar Time, Solar Term Boundaries, Hidden Stems, and Ten Gods",
+        "link": "https://dev.to/jay_bazichartlab/building-a-browser-side-bazi-calculator-in-typescript-true-solar-time-solar-term-boundaries-1c6n",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I Built My Own Project Inquiry Page as a MERN Developer. Here's What I Learned",
+        "link": "https://dev.to/dixit-123/i-built-my-own-project-inquiry-page-as-a-mern-developer-heres-what-i-learned-12cg",
         "source": "Dev.to React"
       },
       {
-        "title": "Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits",
-        "link": "https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29",
+        "title": "The same RCE, three dates: what watching React and Next.js advisories actually takes",
+        "link": "https://dev.to/axel_michel_1e86c3b3aa48a/the-same-rce-three-dates-what-watching-react-and-nextjs-advisories-actually-takes-1525",
         "source": "Dev.to React"
       },
       {
-        "title": "Error handling in Next.js 16: retry() replaced reset(), a 404 that starts as 200, and 6 more traps I tested",
-        "link": "https://dev.to/nandot12/error-handling-in-nextjs-16-retry-replaced-reset-a-404-that-starts-as-200-and-6-more-traps-55c2",
+        "title": "My guest library syncs across tabs — until you clear it: the other tab keeps all 50 history items and writes them back",
+        "link": "https://dev.to/krish_verma_77e28d3fd63ca/my-guest-library-syncs-across-tabs-until-you-clear-it-the-other-tab-keeps-all-50-history-items-4j2m",
         "source": "Dev.to React"
       },
       {
