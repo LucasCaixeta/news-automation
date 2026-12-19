@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [Billy Debug: a game born from a typo](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc)
+- [I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict](https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m)
 - [Red light, green light but it's a statue heist :)](https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8)
-- [Build a Code Quality Pipeline with Bun](https://dev.to/robertobutti/build-a-code-quality-pipeline-with-bun-4gb4)
 
 #### Dev.to React
 
-- [React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins](https://dev.to/jsmanifest/react-children-api-is-deprecated-in-2026-what-replaces-reactchildrenmap-and-why-composition-14no)
-- [How Naitik Agarwal built Submaster AI](https://dev.to/hinaitikdev/how-i-built-submaster-ai-for-a-hackathon-smart-teacher-substitution-scheduling-with-react-19--lm8)
-- [How Naitik Agarwal build Luminae](https://dev.to/hinaitikdev/how-i-built-luminae-for-a-hackathon-an-ai-powered-bridal-beauty-salon-booking-prototype-2n95)
+- [Hindsight Let My Sales Agent Remember Rahul Across Five Visits.](https://dev.to/sanjjanakoyalkarcmd/hindsight-let-my-sales-agent-remember-rahul-across-five-visits-343f)
+- [WordPress vs MERN for a Business Website in Bangladesh: A Developer's Decision Checklist](https://dev.to/mdomarmakki/wordpress-vs-mern-for-a-business-website-in-bangladesh-a-developers-decision-checklist-1c12)
+- [How We Built an AI Agent That Survives 2G Networks Using Hindsight](https://dev.to/sriram37/how-we-built-an-ai-agent-that-survives-2g-networks-using-hindsight-1bnn)
 
 #### React Blog
 
@@ -94,28 +94,28 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
+        "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+        "link": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+        "source": "Dev.to JavaScript"
+      },
+      {
         "title": "Red light, green light but it's a statue heist :)",
         "link": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Build a Code Quality Pipeline with Bun",
-        "link": "https://dev.to/robertobutti/build-a-code-quality-pipeline-with-bun-4gb4",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins",
-        "link": "https://dev.to/jsmanifest/react-children-api-is-deprecated-in-2026-what-replaces-reactchildrenmap-and-why-composition-14no",
+        "title": "Hindsight Let My Sales Agent Remember Rahul Across Five Visits.",
+        "link": "https://dev.to/sanjjanakoyalkarcmd/hindsight-let-my-sales-agent-remember-rahul-across-five-visits-343f",
         "source": "Dev.to React"
       },
       {
-        "title": "How Naitik Agarwal built Submaster AI",
-        "link": "https://dev.to/hinaitikdev/how-i-built-submaster-ai-for-a-hackathon-smart-teacher-substitution-scheduling-with-react-19--lm8",
+        "title": "WordPress vs MERN for a Business Website in Bangladesh: A Developer's Decision Checklist",
+        "link": "https://dev.to/mdomarmakki/wordpress-vs-mern-for-a-business-website-in-bangladesh-a-developers-decision-checklist-1c12",
         "source": "Dev.to React"
       },
       {
-        "title": "How Naitik Agarwal build Luminae",
-        "link": "https://dev.to/hinaitikdev/how-i-built-luminae-for-a-hackathon-an-ai-powered-bridal-beauty-salon-booking-prototype-2n95",
+        "title": "How We Built an AI Agent That Survives 2G Networks Using Hindsight",
+        "link": "https://dev.to/sriram37/how-we-built-an-ai-agent-that-survives-2g-networks-using-hindsight-1bnn",
         "source": "Dev.to React"
       },
       {
