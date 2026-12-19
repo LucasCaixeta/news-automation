@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 18, 2026)
+### Today's Updates (December 19, 2026)
+
+#### Dev.to JavaScript
+
+- [Billy Debug: a game born from a typo](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc)
+- [Red light, green light but it's a statue heist :)](https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8)
+- [Build a Code Quality Pipeline with Bun](https://dev.to/robertobutti/build-a-code-quality-pipeline-with-bun-4gb4)
+
+#### Dev.to React
+
+- [React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins](https://dev.to/jsmanifest/react-children-api-is-deprecated-in-2026-what-replaces-reactchildrenmap-and-why-composition-14no)
+- [How Naitik Agarwal built Submaster AI](https://dev.to/hinaitikdev/how-i-built-submaster-ai-for-a-hackathon-smart-teacher-substitution-scheduling-with-react-19--lm8)
+- [How Naitik Agarwal build Luminae](https://dev.to/hinaitikdev/how-i-built-luminae-for-a-hackathon-an-ai-powered-bridal-beauty-salon-booking-prototype-2n95)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 18, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 17, 2026)
+### 2 Days Ago (December 17, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
 - [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
 - [Add a bug-report widget to a Next.js app with one script tag](https://dev.to/ankit-builds/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag-46jl)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 16, 2026)
-
-#### Dev.to JavaScript
-
-- [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [Four live candlestick panes on one screen: syncing crosshairs and view ranges without feedback loops](https://dev.to/ljh5494/four-live-candlestick-panes-on-one-screen-syncing-crosshairs-and-view-ranges-without-feedback-loops-kdo)
-
-#### Dev.to React
-
-- [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl)
-- [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip)
-- [SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!](https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-19",
+    "formattedDate": "December 19, 2026",
+    "news": [
+      {
+        "title": "Billy Debug: a game born from a typo",
+        "link": "https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Red light, green light but it's a statue heist :)",
+        "link": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Build a Code Quality Pipeline with Bun",
+        "link": "https://dev.to/robertobutti/build-a-code-quality-pipeline-with-bun-4gb4",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React `Children` API Is Deprecated in 2026: What Replaces `React.Children.map` and Why Composition Wins",
+        "link": "https://dev.to/jsmanifest/react-children-api-is-deprecated-in-2026-what-replaces-reactchildrenmap-and-why-composition-14no",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How Naitik Agarwal built Submaster AI",
+        "link": "https://dev.to/hinaitikdev/how-i-built-submaster-ai-for-a-hackathon-smart-teacher-substitution-scheduling-with-react-19--lm8",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How Naitik Agarwal build Luminae",
+        "link": "https://dev.to/hinaitikdev/how-i-built-luminae-for-a-hackathon-an-ai-powered-bridal-beauty-salon-booking-prototype-2n95",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-18",
     "formattedDate": "December 18, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Add a bug-report widget to a Next.js app with one script tag",
         "link": "https://dev.to/ankit-builds/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag-46jl",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "formattedDate": "December 16, 2026",
-    "news": [
-      {
-        "title": "Your React Compiler Is Opting Out and Not Telling You",
-        "link": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
-        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Four live candlestick panes on one screen: syncing crosshairs and view ranges without feedback loops",
-        "link": "https://dev.to/ljh5494/four-live-candlestick-panes-on-one-screen-syncing-crosshairs-and-view-ranges-without-feedback-loops-kdo",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Your React Compiler Is Opting Out and Not Telling You",
-        "link": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
-        "link": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
-        "link": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
         "source": "Dev.to React"
       },
       {
