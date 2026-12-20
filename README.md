@@ -12,13 +12,13 @@ This repository contains an automated newsletter that updates daily with the lat
 
 - [I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict](https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m)
 - [Billy Debug: a game born from a typo](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc)
-- [JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like](https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m)
+- [My browser game films, edits and uploads its own YouTube Shorts](https://dev.to/ppolydoras/my-browser-game-films-edits-and-uploads-its-own-youtube-shorts-1l2c)
 
 #### Dev.to React
 
-- [JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like](https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m)
-- [Streaming Markdown Without Flicker: Handling Partial Code Fences, Tables, and XSS](https://dev.to/rishsri/streaming-markdown-without-flicker-handling-partial-code-fences-tables-and-xss-5e1p)
-- [Our 3D preview sways on a triangle wave, and the 4 frames it never shows are 20.5 per cent of its 660 KB](https://dev.to/daniel_pertu/our-3d-preview-sways-on-a-triangle-wave-and-the-4-frames-it-never-shows-are-205-per-cent-of-its-1mhd)
+- [How We Built FrostGuard: Crop-Aware Frost Alerts for Farmers Using React, Spring Boot & AWS](https://dev.to/lidiya_26_01/how-we-built-frostguard-crop-aware-frost-alerts-for-farmers-using-react-spring-boot-aws-4elg)
+- [How I Built Lunare’s Video Editor with React and Remotion](https://dev.to/fibyoaezravarell/how-i-built-lunares-video-editor-with-react-and-remotion-5aa7)
+- [Moving a PeerJS call from peer-to-peer to an SFU](https://dev.to/hshimada/moving-a-peerjs-call-from-peer-to-peer-to-an-sfu-2923)
 
 #### React Blog
 
@@ -99,23 +99,23 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like",
-        "link": "https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m",
+        "title": "My browser game films, edits and uploads its own YouTube Shorts",
+        "link": "https://dev.to/ppolydoras/my-browser-game-films-edits-and-uploads-its-own-youtube-shorts-1l2c",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like",
-        "link": "https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m",
+        "title": "How We Built FrostGuard: Crop-Aware Frost Alerts for Farmers Using React, Spring Boot & AWS",
+        "link": "https://dev.to/lidiya_26_01/how-we-built-frostguard-crop-aware-frost-alerts-for-farmers-using-react-spring-boot-aws-4elg",
         "source": "Dev.to React"
       },
       {
-        "title": "Streaming Markdown Without Flicker: Handling Partial Code Fences, Tables, and XSS",
-        "link": "https://dev.to/rishsri/streaming-markdown-without-flicker-handling-partial-code-fences-tables-and-xss-5e1p",
+        "title": "How I Built Lunare’s Video Editor with React and Remotion",
+        "link": "https://dev.to/fibyoaezravarell/how-i-built-lunares-video-editor-with-react-and-remotion-5aa7",
         "source": "Dev.to React"
       },
       {
-        "title": "Our 3D preview sways on a triangle wave, and the 4 frames it never shows are 20.5 per cent of its 660 KB",
-        "link": "https://dev.to/daniel_pertu/our-3d-preview-sways-on-a-triangle-wave-and-the-4-frames-it-never-shows-are-205-per-cent-of-its-1mhd",
+        "title": "Moving a PeerJS call from peer-to-peer to an SFU",
+        "link": "https://dev.to/hshimada/moving-a-peerjs-call-from-peer-to-peer-to-an-sfu-2923",
         "source": "Dev.to React"
       },
       {
