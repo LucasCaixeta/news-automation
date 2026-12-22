@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Five Libraries for Hand-Drawn Video in Remotion and HyperFrames](https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do)
-- [🧫 I created an cinematic data-driven artwork from ocean pollution w. Three.js](https://dev.to/adriens/i-created-an-cinematic-data-driven-artwork-from-ocean-pollution-w-threejs-3882)
-- [My Own App Got My IP Blocked by My Own Firewall](https://dev.to/elliot_brenya/my-own-app-got-my-ip-blocked-by-my-own-firewall-47ef)
+- [Can a Policy Rewrite Keep Every Number and Still Change Who May Book?](https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2)
+- [What's one thing you're figuring out this week? #02](https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej)
+- [Nerve: a composure game that reads your pulse with a camera](https://dev.to/harshitshrivastav/nerve-a-composure-game-that-reads-your-pulse-with-a-camera-1n80)
 
 #### Dev.to React
 
-- [Three credential values I refuse to mix up anymore](https://dev.to/openset321/three-credential-values-i-refuse-to-mix-up-anymore-4g8i)
-- [rxarch 0.2.1: Cleaner CLI Output with Tree Views](https://dev.to/nuno_f/rxarch-021-cleaner-cli-output-with-tree-views-5h7j)
-- [Spar: A Weekend Challenge](https://dev.to/jstephensdev/spar-a-weekend-challenge-1ipj)
+- [I removed React from 26 static Next.js pages after the build: 135 KB of JavaScript became 1 KB](https://dev.to/priyajit_d2139a537ca32979/i-removed-react-from-26-static-nextjs-pages-after-the-build-135-kb-of-javascript-became-1-kb-2oi8)
+- [When AI Writes the Code, Do You Still Need a Framework?](https://dev.to/gabor_heizer/when-ai-writes-the-code-do-you-still-need-a-framework-1khn)
+- [Testing your back and front end with NodeJS without the spaghetti](https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 22, 2026",
     "news": [
       {
-        "title": "Five Libraries for Hand-Drawn Video in Remotion and HyperFrames",
-        "link": "https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do",
+        "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
+        "link": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "🧫 I created an cinematic data-driven artwork from ocean pollution w. Three.js",
-        "link": "https://dev.to/adriens/i-created-an-cinematic-data-driven-artwork-from-ocean-pollution-w-threejs-3882",
+        "title": "What's one thing you're figuring out this week? #02",
+        "link": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "My Own App Got My IP Blocked by My Own Firewall",
-        "link": "https://dev.to/elliot_brenya/my-own-app-got-my-ip-blocked-by-my-own-firewall-47ef",
+        "title": "Nerve: a composure game that reads your pulse with a camera",
+        "link": "https://dev.to/harshitshrivastav/nerve-a-composure-game-that-reads-your-pulse-with-a-camera-1n80",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Three credential values I refuse to mix up anymore",
-        "link": "https://dev.to/openset321/three-credential-values-i-refuse-to-mix-up-anymore-4g8i",
+        "title": "I removed React from 26 static Next.js pages after the build: 135 KB of JavaScript became 1 KB",
+        "link": "https://dev.to/priyajit_d2139a537ca32979/i-removed-react-from-26-static-nextjs-pages-after-the-build-135-kb-of-javascript-became-1-kb-2oi8",
         "source": "Dev.to React"
       },
       {
-        "title": "rxarch 0.2.1: Cleaner CLI Output with Tree Views",
-        "link": "https://dev.to/nuno_f/rxarch-021-cleaner-cli-output-with-tree-views-5h7j",
+        "title": "When AI Writes the Code, Do You Still Need a Framework?",
+        "link": "https://dev.to/gabor_heizer/when-ai-writes-the-code-do-you-still-need-a-framework-1khn",
         "source": "Dev.to React"
       },
       {
-        "title": "Spar: A Weekend Challenge",
-        "link": "https://dev.to/jstephensdev/spar-a-weekend-challenge-1ipj",
+        "title": "Testing your back and front end with NodeJS without the spaghetti",
+        "link": "https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb",
         "source": "Dev.to React"
       },
       {
