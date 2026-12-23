@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Can a Policy Rewrite Keep Every Number and Still Change Who May Book?](https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2)
 - [Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool](https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e)
+- [How to Tell If an Online Dev Tool Is Uploading Your Data (and Why I Built Ones That Don't)](https://dev.to/pulkitgovrani/how-to-tell-if-an-online-dev-tool-is-uploading-your-data-and-why-i-built-ones-that-dont-5d88)
 
 #### Dev.to React
 
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [JavaScript `RegExp.escape()` Lands in V8: Finally Sanitizing Dynamic Patterns Without a Utility Function](https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah)
-- [Will AI Kill Form Libraries? Let's Find Out](https://dev.to/oluwawunmiadesewa/will-ai-kill-form-libraries-lets-find-out-2g10)
+- [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn)
+- [I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.](https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82)
 
 #### React Blog
 
@@ -94,13 +94,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
-        "link": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2",
+        "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
+        "link": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
-        "link": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
+        "title": "How to Tell If an Online Dev Tool Is Uploading Your Data (and Why I Built Ones That Don't)",
+        "link": "https://dev.to/pulkitgovrani/how-to-tell-if-an-online-dev-tool-is-uploading-your-data-and-why-i-built-ones-that-dont-5d88",
         "source": "Dev.to JavaScript"
       },
       {
@@ -109,13 +109,13 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "JavaScript `RegExp.escape()` Lands in V8: Finally Sanitizing Dynamic Patterns Without a Utility Function",
-        "link": "https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah",
+        "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
+        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
         "source": "Dev.to React"
       },
       {
-        "title": "Will AI Kill Form Libraries? Let's Find Out",
-        "link": "https://dev.to/oluwawunmiadesewa/will-ai-kill-form-libraries-lets-find-out-2g10",
+        "title": "I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.",
+        "link": "https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82",
         "source": "Dev.to React"
       },
       {
