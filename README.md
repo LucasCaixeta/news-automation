@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - [Can a Policy Rewrite Keep Every Number and Still Change Who May Book?](https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2)
-- [My repair agent confirmed one appointment and booked two](https://dev.to/ibitechnologies/my-repair-agent-confirmed-one-appointment-and-booked-two-599n)
-- [Building an Offline-First POS System for Real-World Retail (Lessons from SellFast)](https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99)
+- [Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool](https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e)
 
 #### Dev.to React
 
-- [React Calendar with Drag & Drop: A Lightweight Open-Source Alternative](https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j)
-- [Why We Build Egyptian Business Websites & E-Commerce Stores with Next.js App Router](https://dev.to/magixatech/why-we-build-egyptian-business-websites-e-commerce-stores-with-nextjs-app-router-plk)
-- [I built a support centre with an AI assistant (GuideDesk AI)](https://dev.to/omoakin1devburn/i-built-a-support-centre-with-an-ai-assistant-guidedesk-ai-1djc)
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- [JavaScript `RegExp.escape()` Lands in V8: Finally Sanitizing Dynamic Patterns Without a Utility Function](https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah)
+- [Will AI Kill Form Libraries? Let's Find Out](https://dev.to/oluwawunmiadesewa/will-ai-kill-form-libraries-lets-find-out-2g10)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 23, 2026",
     "news": [
       {
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "source": "Dev.to JavaScript"
+      },
+      {
         "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
         "link": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "My repair agent confirmed one appointment and booked two",
-        "link": "https://dev.to/ibitechnologies/my-repair-agent-confirmed-one-appointment-and-booked-two-599n",
+        "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
+        "link": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Building an Offline-First POS System for Real-World Retail (Lessons from SellFast)",
-        "link": "https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React Calendar with Drag & Drop: A Lightweight Open-Source Alternative",
-        "link": "https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j",
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
         "source": "Dev.to React"
       },
       {
-        "title": "Why We Build Egyptian Business Websites & E-Commerce Stores with Next.js App Router",
-        "link": "https://dev.to/magixatech/why-we-build-egyptian-business-websites-e-commerce-stores-with-nextjs-app-router-plk",
+        "title": "JavaScript `RegExp.escape()` Lands in V8: Finally Sanitizing Dynamic Patterns Without a Utility Function",
+        "link": "https://dev.to/jsmanifest/javascript-regexpescape-lands-in-v8-finally-sanitizing-dynamic-patterns-without-a-utility-15ah",
         "source": "Dev.to React"
       },
       {
-        "title": "I built a support centre with an AI assistant (GuideDesk AI)",
-        "link": "https://dev.to/omoakin1devburn/i-built-a-support-centre-with-an-ai-assistant-guidedesk-ai-1djc",
+        "title": "Will AI Kill Form Libraries? Let's Find Out",
+        "link": "https://dev.to/oluwawunmiadesewa/will-ai-kill-form-libraries-lets-find-out-2g10",
         "source": "Dev.to React"
       },
       {
