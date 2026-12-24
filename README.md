@@ -12,13 +12,13 @@ This repository contains an automated newsletter that updates daily with the lat
 
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
-- [Turning a LinkedIn profile link into an API @mention takes a company Page](https://dev.to/publora/turning-a-linkedin-profile-link-into-an-api-mention-takes-a-company-page-1jb4)
+- [Why I Built a Deterministic Path of Exile 2 MCP Server (Zero Runtime Deps)](https://dev.to/grayswandir/why-i-built-a-deterministic-path-of-exile-2-mcp-server-zero-runtime-deps-4nd8)
 
 #### Dev.to React
 
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
-- [Claude Code Markdown Rendering in Agentic Pipelines in 2026: When Formatted Output Breaks Downstream Parsing](https://dev.to/jsmanifest/claude-code-markdown-rendering-in-agentic-pipelines-in-2026-when-formatted-output-breaks-1j4n)
+- [3 glowing UI pieces for your next website 🔥](https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk)
 
 #### React Blog
 
@@ -99,8 +99,8 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Turning a LinkedIn profile link into an API @mention takes a company Page",
-        "link": "https://dev.to/publora/turning-a-linkedin-profile-link-into-an-api-mention-takes-a-company-page-1jb4",
+        "title": "Why I Built a Deterministic Path of Exile 2 MCP Server (Zero Runtime Deps)",
+        "link": "https://dev.to/grayswandir/why-i-built-a-deterministic-path-of-exile-2-mcp-server-zero-runtime-deps-4nd8",
         "source": "Dev.to JavaScript"
       },
       {
@@ -114,8 +114,8 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to React"
       },
       {
-        "title": "Claude Code Markdown Rendering in Agentic Pipelines in 2026: When Formatted Output Breaks Downstream Parsing",
-        "link": "https://dev.to/jsmanifest/claude-code-markdown-rendering-in-agentic-pipelines-in-2026-when-formatted-output-breaks-1j4n",
+        "title": "3 glowing UI pieces for your next website 🔥",
+        "link": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
         "source": "Dev.to React"
       },
       {
