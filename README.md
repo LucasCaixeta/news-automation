@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 23, 2026)
+### Today's Updates (December 24, 2026)
+
+#### Dev.to JavaScript
+
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
+- [Turning a LinkedIn profile link into an API @mention takes a company Page](https://dev.to/publora/turning-a-linkedin-profile-link-into-an-api-mention-takes-a-company-page-1jb4)
+
+#### Dev.to React
+
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
+- [Claude Code Markdown Rendering in Agentic Pipelines in 2026: When Formatted Output Breaks Downstream Parsing](https://dev.to/jsmanifest/claude-code-markdown-rendering-in-agentic-pipelines-in-2026-when-formatted-output-breaks-1j4n)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 23, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 22, 2026)
+### 2 Days Ago (December 22, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [I removed React from 26 static Next.js pages after the build: 135 KB of JavaScript became 1 KB](https://dev.to/priyajit_d2139a537ca32979/i-removed-react-from-26-static-nextjs-pages-after-the-build-135-kb-of-javascript-became-1-kb-2oi8)
 - [When AI Writes the Code, Do You Still Need a Framework?](https://dev.to/gabor_heizer/when-ai-writes-the-code-do-you-still-need-a-framework-1khn)
 - [Testing your back and front end with NodeJS without the spaghetti](https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 21, 2026)
-
-#### Dev.to JavaScript
-
-- [Can an AI Agent Beat You at a Semantic Word Game?](https://dev.to/playfulprogramming/can-an-ai-agent-beat-you-at-a-semantic-word-game-2mee)
-- [How ChatGPT built Intelligent UI](https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h)
-- [Claude Code `.claude` Directory in 2026: What Every File and Folder Actually Controls in Your Project](https://dev.to/jsmanifest/claude-code-claude-directory-in-2026-what-every-file-and-folder-actually-controls-in-your-4a8o)
-
-#### Dev.to React
-
-- [How ChatGPT built Intelligent UI](https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h)
-- [How I statically prerendered 46 bilingual e-commerce routes on a Vite SPA without adding SSR](https://dev.to/hatimmakki/how-i-statically-prerendered-46-bilingual-e-commerce-routes-on-a-vite-spa-without-adding-ssr-1cf8)
-- [Four reasons the browser says "does not provide an export named"](https://dev.to/linb/four-reasons-the-browser-says-does-not-provide-an-export-named-5e1g)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-24",
+    "formattedDate": "December 24, 2026",
+    "news": [
+      {
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+        "link": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Turning a LinkedIn profile link into an API @mention takes a company Page",
+        "link": "https://dev.to/publora/turning-a-linkedin-profile-link-into-an-api-mention-takes-a-company-page-1jb4",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+        "link": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Claude Code Markdown Rendering in Agentic Pipelines in 2026: When Formatted Output Breaks Downstream Parsing",
+        "link": "https://dev.to/jsmanifest/claude-code-markdown-rendering-in-agentic-pipelines-in-2026-when-formatted-output-breaks-1j4n",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-23",
     "formattedDate": "December 23, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Testing your back and front end with NodeJS without the spaghetti",
         "link": "https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "formattedDate": "December 21, 2026",
-    "news": [
-      {
-        "title": "Can an AI Agent Beat You at a Semantic Word Game?",
-        "link": "https://dev.to/playfulprogramming/can-an-ai-agent-beat-you-at-a-semantic-word-game-2mee",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How ChatGPT built Intelligent UI",
-        "link": "https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Claude Code `.claude` Directory in 2026: What Every File and Folder Actually Controls in Your Project",
-        "link": "https://dev.to/jsmanifest/claude-code-claude-directory-in-2026-what-every-file-and-folder-actually-controls-in-your-4a8o",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How ChatGPT built Intelligent UI",
-        "link": "https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I statically prerendered 46 bilingual e-commerce routes on a Vite SPA without adding SSR",
-        "link": "https://dev.to/hatimmakki/how-i-statically-prerendered-46-bilingual-e-commerce-routes-on-a-vite-spa-without-adding-ssr-1cf8",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Four reasons the browser says \"does not provide an export named\"",
-        "link": "https://dev.to/linb/four-reasons-the-browser-says-does-not-provide-an-export-named-5e1g",
         "source": "Dev.to React"
       },
       {
