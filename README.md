@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 24, 2026)
+### Today's Updates (December 25, 2026)
+
+#### Dev.to JavaScript
+
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- [The Payment Webhook Arrived Twice. Did You Credit the User Twice?](https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f)
+- [Your WebMCP Tool List Is Empty. Is It Too Early to Look?](https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h)
+
+#### Dev.to React
+
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- [Museum of Me: OpenClaw curates a walkable 3D museum of your year](https://dev.to/amitksh/museum-of-me-openclaw-curates-a-walkable-3d-museum-of-your-year-4eph)
+- [Building a Teleprompter With Camera Recording: What the Ten-Line MediaRecorder Demo Leaves Out](https://dev.to/jay_promptercue/building-a-teleprompter-with-camera-recording-what-the-ten-line-mediarecorder-demo-leaves-out-28dd)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 24, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 23, 2026)
+### 2 Days Ago (December 23, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn)
 - [I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.](https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 22, 2026)
-
-#### Dev.to JavaScript
-
-- [Can a Policy Rewrite Keep Every Number and Still Change Who May Book?](https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2)
-- [What's one thing you're figuring out this week? #02](https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej)
-- [Nerve: a composure game that reads your pulse with a camera](https://dev.to/harshitshrivastav/nerve-a-composure-game-that-reads-your-pulse-with-a-camera-1n80)
-
-#### Dev.to React
-
-- [I removed React from 26 static Next.js pages after the build: 135 KB of JavaScript became 1 KB](https://dev.to/priyajit_d2139a537ca32979/i-removed-react-from-26-static-nextjs-pages-after-the-build-135-kb-of-javascript-became-1-kb-2oi8)
-- [When AI Writes the Code, Do You Still Need a Framework?](https://dev.to/gabor_heizer/when-ai-writes-the-code-do-you-still-need-a-framework-1khn)
-- [Testing your back and front end with NodeJS without the spaghetti](https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-25",
+    "formattedDate": "December 25, 2026",
+    "news": [
+      {
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "The Payment Webhook Arrived Twice. Did You Credit the User Twice?",
+        "link": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
+        "link": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "React ref is null but the element is in the DOM?",
+        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Museum of Me: OpenClaw curates a walkable 3D museum of your year",
+        "link": "https://dev.to/amitksh/museum-of-me-openclaw-curates-a-walkable-3d-museum-of-your-year-4eph",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Building a Teleprompter With Camera Recording: What the Ten-Line MediaRecorder Demo Leaves Out",
+        "link": "https://dev.to/jay_promptercue/building-a-teleprompter-with-camera-recording-what-the-ten-line-mediarecorder-demo-leaves-out-28dd",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-24",
     "formattedDate": "December 24, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.",
         "link": "https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "formattedDate": "December 22, 2026",
-    "news": [
-      {
-        "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
-        "link": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "What's one thing you're figuring out this week? #02",
-        "link": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Nerve: a composure game that reads your pulse with a camera",
-        "link": "https://dev.to/harshitshrivastav/nerve-a-composure-game-that-reads-your-pulse-with-a-camera-1n80",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I removed React from 26 static Next.js pages after the build: 135 KB of JavaScript became 1 KB",
-        "link": "https://dev.to/priyajit_d2139a537ca32979/i-removed-react-from-26-static-nextjs-pages-after-the-build-135-kb-of-javascript-became-1-kb-2oi8",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "When AI Writes the Code, Do You Still Need a Framework?",
-        "link": "https://dev.to/gabor_heizer/when-ai-writes-the-code-do-you-still-need-a-framework-1khn",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Testing your back and front end with NodeJS without the spaghetti",
-        "link": "https://dev.to/lucastonelli/testing-your-back-and-front-end-with-nodejs-without-the-spaghetti-4pnb",
         "source": "Dev.to React"
       },
       {
