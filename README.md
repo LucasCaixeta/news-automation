@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [The Payment Webhook Arrived Twice. Did You Credit the User Twice?](https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f)
 - [Your WebMCP Tool List Is Empty. Is It Too Early to Look?](https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h)
+- [How Sentry Agent Tracing Exposed a 99.5% Token Leak in My Dependency Triage Agent](https://dev.to/llarkss/how-sentry-agent-tracing-exposed-a-995-token-leak-in-my-dependency-triage-agent-39bk)
+- [Stop Guessing LLM Sampling Parameters: Inspect Next-Token Probabilities with Token Inspector](https://dev.to/marcobblk/stop-guessing-llm-sampling-parameters-inspect-next-token-probabilities-with-token-inspector-3dfl)
 
 #### Dev.to React
 
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Museum of Me: OpenClaw curates a walkable 3D museum of your year](https://dev.to/amitksh/museum-of-me-openclaw-curates-a-walkable-3d-museum-of-your-year-4eph)
-- [Building a Teleprompter With Camera Recording: What the Ten-Line MediaRecorder Demo Leaves Out](https://dev.to/jay_promptercue/building-a-teleprompter-with-camera-recording-what-the-ten-line-mediarecorder-demo-leaves-out-28dd)
+- [I tried agency-agents on a Tailwind v4 component library and hit two snags](https://dev.to/chloe_chen/i-tried-agency-agents-on-a-tailwind-v4-component-library-and-hit-two-snags-2f17)
+- [Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)](https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc)
+- [When My Client Dashboard Fails to Load, It Says Zero Calls](https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 25, 2026",
     "news": [
       {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "The Payment Webhook Arrived Twice. Did You Credit the User Twice?",
-        "link": "https://dev.to/azaleakuts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice-3p6f",
-        "source": "Dev.to JavaScript"
-      },
-      {
         "title": "Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
         "link": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+        "title": "How Sentry Agent Tracing Exposed a 99.5% Token Leak in My Dependency Triage Agent",
+        "link": "https://dev.to/llarkss/how-sentry-agent-tracing-exposed-a-995-token-leak-in-my-dependency-triage-agent-39bk",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Stop Guessing LLM Sampling Parameters: Inspect Next-Token Probabilities with Token Inspector",
+        "link": "https://dev.to/marcobblk/stop-guessing-llm-sampling-parameters-inspect-next-token-probabilities-with-token-inspector-3dfl",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I tried agency-agents on a Tailwind v4 component library and hit two snags",
+        "link": "https://dev.to/chloe_chen/i-tried-agency-agents-on-a-tailwind-v4-component-library-and-hit-two-snags-2f17",
         "source": "Dev.to React"
       },
       {
-        "title": "Museum of Me: OpenClaw curates a walkable 3D museum of your year",
-        "link": "https://dev.to/amitksh/museum-of-me-openclaw-curates-a-walkable-3d-museum-of-your-year-4eph",
+        "title": "Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)",
+        "link": "https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc",
         "source": "Dev.to React"
       },
       {
-        "title": "Building a Teleprompter With Camera Recording: What the Ten-Line MediaRecorder Demo Leaves Out",
-        "link": "https://dev.to/jay_promptercue/building-a-teleprompter-with-camera-recording-what-the-ten-line-mediarecorder-demo-leaves-out-28dd",
+        "title": "When My Client Dashboard Fails to Load, It Says Zero Calls",
+        "link": "https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge",
         "source": "Dev.to React"
       },
       {
