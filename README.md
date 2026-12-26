@@ -12,13 +12,13 @@ This repository contains an automated newsletter that updates daily with the lat
 
 - [I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6)
 - [If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?](https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl)
-- [Sentry caught a silent limit=100 bug behind a 6.6x speedup](https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf)
+- [My Browser Tool Accepted 0%. The Preview Stayed at 75%.](https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil)
 
 #### Dev.to React
 
-- [I built the same error framework twice](https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819)
-- [Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups](https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8)
-- [Why Our AI Writer Is Not Allowed to Type a Clock Time](https://dev.to/ismarketup/why-our-ai-writer-is-not-allowed-to-type-a-clock-time-3ni0)
+- [How I Rate-Limit LLM Endpoints So One User Can't Drain My Budget - By Gopi Gugan](https://dev.to/gopigugan/how-i-rate-limit-llm-endpoints-so-one-user-cant-drain-my-budget-by-gopi-gugan-17m5)
+- [Screenshots that wait: capturing 50 live websites properly](https://dev.to/kareem_mohamed_46318e7916/screenshots-that-wait-capturing-50-live-websites-properly-4c1c)
+- [Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas](https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57)
 
 #### React Blog
 
@@ -99,23 +99,23 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Sentry caught a silent limit=100 bug behind a 6.6x speedup",
-        "link": "https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf",
+        "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
+        "link": "https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I built the same error framework twice",
-        "link": "https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819",
+        "title": "How I Rate-Limit LLM Endpoints So One User Can't Drain My Budget - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-rate-limit-llm-endpoints-so-one-user-cant-drain-my-budget-by-gopi-gugan-17m5",
         "source": "Dev.to React"
       },
       {
-        "title": "Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups",
-        "link": "https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8",
+        "title": "Screenshots that wait: capturing 50 live websites properly",
+        "link": "https://dev.to/kareem_mohamed_46318e7916/screenshots-that-wait-capturing-50-live-websites-properly-4c1c",
         "source": "Dev.to React"
       },
       {
-        "title": "Why Our AI Writer Is Not Allowed to Type a Clock Time",
-        "link": "https://dev.to/ismarketup/why-our-ai-writer-is-not-allowed-to-type-a-clock-time-3ni0",
+        "title": "Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas",
+        "link": "https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57",
         "source": "Dev.to React"
       },
       {
