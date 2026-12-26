@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 25, 2026)
+### Today's Updates (December 26, 2026)
+
+#### Dev.to JavaScript
+
+- [I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6)
+- [If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?](https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl)
+- [Sentry caught a silent limit=100 bug behind a 6.6x speedup](https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf)
+
+#### Dev.to React
+
+- [I built the same error framework twice](https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819)
+- [Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups](https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8)
+- [Why Our AI Writer Is Not Allowed to Type a Clock Time](https://dev.to/ismarketup/why-our-ai-writer-is-not-allowed-to-type-a-clock-time-3ni0)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 25, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 24, 2026)
+### 2 Days Ago (December 24, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
 - [3 glowing UI pieces for your next website 🔥](https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 23, 2026)
-
-#### Dev.to JavaScript
-
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool](https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e)
-- [How to Tell If an Online Dev Tool Is Uploading Your Data (and Why I Built Ones That Don't)](https://dev.to/pulkitgovrani/how-to-tell-if-an-online-dev-tool-is-uploading-your-data-and-why-i-built-ones-that-dont-5d88)
-
-#### Dev.to React
-
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn)
-- [I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.](https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-26",
+    "formattedDate": "December 26, 2026",
+    "news": [
+      {
+        "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+        "link": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+        "link": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Sentry caught a silent limit=100 bug behind a 6.6x speedup",
+        "link": "https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I built the same error framework twice",
+        "link": "https://dev.to/anmshpndy/i-built-the-same-error-framework-twice-4819",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Lint rules, CLIs and Claude plugins built from 235 frontend bug write-ups",
+        "link": "https://dev.to/anmshpndy/lint-rules-clis-and-claude-plugins-built-from-235-frontend-bug-write-ups-3kl8",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Why Our AI Writer Is Not Allowed to Type a Clock Time",
+        "link": "https://dev.to/ismarketup/why-our-ai-writer-is-not-allowed-to-type-a-clock-time-3ni0",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-25",
     "formattedDate": "December 25, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "3 glowing UI pieces for your next website 🔥",
         "link": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "formattedDate": "December 23, 2026",
-    "news": [
-      {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
-        "link": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How to Tell If an Online Dev Tool Is Uploading Your Data (and Why I Built Ones That Don't)",
-        "link": "https://dev.to/pulkitgovrani/how-to-tell-if-an-online-dev-tool-is-uploading-your-data-and-why-i-built-ones-that-dont-5d88",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
-        "link": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "I found a bug in LinkedIn's 'Seems like AI Slop' button and fixed it.",
-        "link": "https://dev.to/oswwwaldo/i-found-a-bug-in-linkedins-seems-like-ai-slop-button-and-fixed-it-4m82",
         "source": "Dev.to React"
       },
       {
