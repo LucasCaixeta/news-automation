@@ -16,9 +16,9 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to React
 
-- [Next.js Draft Mode: Previewing Unpublished CMS Content on Static Routes](https://dev.to/jsmanifest/nextjs-draft-mode-previewing-unpublished-cms-content-on-static-routes-29d)
-- [Moving a Lovable app to Next.js: what changes](https://dev.to/growvatech/moving-a-lovable-app-to-nextjs-what-changes-43ce)
-- [Vite Blank Page After Deploy: MIME Type text/html Error](https://dev.to/try_relia/vite-blank-page-after-deploy-mime-type-texthtml-error-4mij)
+- [My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.](https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh)
+- [I made a multiplayer version of Swarm Simulator](https://dev.to/endogen/i-made-a-multiplayer-version-of-swarm-simulator-33b4)
+- [How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering](https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf)
 
 #### React Blog
 
@@ -104,18 +104,18 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Next.js Draft Mode: Previewing Unpublished CMS Content on Static Routes",
-        "link": "https://dev.to/jsmanifest/nextjs-draft-mode-previewing-unpublished-cms-content-on-static-routes-29d",
+        "title": "My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.",
+        "link": "https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh",
         "source": "Dev.to React"
       },
       {
-        "title": "Moving a Lovable app to Next.js: what changes",
-        "link": "https://dev.to/growvatech/moving-a-lovable-app-to-nextjs-what-changes-43ce",
+        "title": "I made a multiplayer version of Swarm Simulator",
+        "link": "https://dev.to/endogen/i-made-a-multiplayer-version-of-swarm-simulator-33b4",
         "source": "Dev.to React"
       },
       {
-        "title": "Vite Blank Page After Deploy: MIME Type text/html Error",
-        "link": "https://dev.to/try_relia/vite-blank-page-after-deploy-mime-type-texthtml-error-4mij",
+        "title": "How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering",
+        "link": "https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf",
         "source": "Dev.to React"
       },
       {
