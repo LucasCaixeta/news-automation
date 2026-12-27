@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 26, 2026)
+### Today's Updates (December 27, 2026)
+
+#### Dev.to JavaScript
+
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6)
+- [Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective](https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d)
+
+#### Dev.to React
+
+- [Next.js Draft Mode: Previewing Unpublished CMS Content on Static Routes](https://dev.to/jsmanifest/nextjs-draft-mode-previewing-unpublished-cms-content-on-static-routes-29d)
+- [Moving a Lovable app to Next.js: what changes](https://dev.to/growvatech/moving-a-lovable-app-to-nextjs-what-changes-43ce)
+- [Vite Blank Page After Deploy: MIME Type text/html Error](https://dev.to/try_relia/vite-blank-page-after-deploy-mime-type-texthtml-error-4mij)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 26, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 25, 2026)
+### 2 Days Ago (December 25, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [I tried agency-agents on a Tailwind v4 component library and hit two snags](https://dev.to/chloe_chen/i-tried-agency-agents-on-a-tailwind-v4-component-library-and-hit-two-snags-2f17)
 - [Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)](https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc)
 - [When My Client Dashboard Fails to Load, It Says Zero Calls](https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 24, 2026)
-
-#### Dev.to JavaScript
-
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
-- [Why I Built a Deterministic Path of Exile 2 MCP Server (Zero Runtime Deps)](https://dev.to/grayswandir/why-i-built-a-deterministic-path-of-exile-2-mcp-server-zero-runtime-deps-4nd8)
-
-#### Dev.to React
-
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
-- [Revision 0 Is Not an Address: A React Race in Browser Tools](https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f)
-- [3 glowing UI pieces for your next website 🔥](https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-27",
+    "formattedDate": "December 27, 2026",
+    "news": [
+      {
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+        "link": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective",
+        "link": "https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Next.js Draft Mode: Previewing Unpublished CMS Content on Static Routes",
+        "link": "https://dev.to/jsmanifest/nextjs-draft-mode-previewing-unpublished-cms-content-on-static-routes-29d",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Moving a Lovable app to Next.js: what changes",
+        "link": "https://dev.to/growvatech/moving-a-lovable-app-to-nextjs-what-changes-43ce",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Vite Blank Page After Deploy: MIME Type text/html Error",
+        "link": "https://dev.to/try_relia/vite-blank-page-after-deploy-mime-type-texthtml-error-4mij",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-26",
     "formattedDate": "December 26, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "When My Client Dashboard Fails to Load, It Says Zero Calls",
         "link": "https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "formattedDate": "December 24, 2026",
-    "news": [
-      {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
-        "link": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Why I Built a Deterministic Path of Exile 2 MCP Server (Zero Runtime Deps)",
-        "link": "https://dev.to/grayswandir/why-i-built-a-deterministic-path-of-exile-2-mcp-server-zero-runtime-deps-4nd8",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "React ref is null but the element is in the DOM?",
-        "link": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
-        "link": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "3 glowing UI pieces for your next website 🔥",
-        "link": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
         "source": "Dev.to React"
       },
       {
