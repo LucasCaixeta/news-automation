@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 27, 2026)
+### Today's Updates (December 28, 2026)
+
+#### Dev.to JavaScript
+
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [Billy Debug needs testers: will you play it with me?](https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6)
+- [“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome](https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7)
+
+#### Dev.to React
+
+- [Why do my tables collapse into one column? Strict CSP vs inline styles in React](https://dev.to/sunpietro/why-do-my-tables-collapse-into-one-column-strict-csp-vs-inline-styles-in-react-1d6o)
+- [Twelve tokens hidden in a page that has to work without them: a hunt layer that can't break its own guide](https://dev.to/noterbrew/twelve-tokens-hidden-in-a-page-that-has-to-work-without-them-a-hunt-layer-that-cant-break-its-own-156a)
+- [From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)](https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 27, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 26, 2026)
+### 2 Days Ago (December 26, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [How I Rate-Limit LLM Endpoints So One User Can't Drain My Budget - By Gopi Gugan](https://dev.to/gopigugan/how-i-rate-limit-llm-endpoints-so-one-user-cant-drain-my-budget-by-gopi-gugan-17m5)
 - [Screenshots that wait: capturing 50 live websites properly](https://dev.to/kareem_mohamed_46318e7916/screenshots-that-wait-capturing-50-live-websites-properly-4c1c)
 - [Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas](https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 25, 2026)
-
-#### Dev.to JavaScript
-
-- [Your WebMCP Tool List Is Empty. Is It Too Early to Look?](https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h)
-- [How Sentry Agent Tracing Exposed a 99.5% Token Leak in My Dependency Triage Agent](https://dev.to/llarkss/how-sentry-agent-tracing-exposed-a-995-token-leak-in-my-dependency-triage-agent-39bk)
-- [Stop Guessing LLM Sampling Parameters: Inspect Next-Token Probabilities with Token Inspector](https://dev.to/marcobblk/stop-guessing-llm-sampling-parameters-inspect-next-token-probabilities-with-token-inspector-3dfl)
-
-#### Dev.to React
-
-- [I tried agency-agents on a Tailwind v4 component library and hit two snags](https://dev.to/chloe_chen/i-tried-agency-agents-on-a-tailwind-v4-component-library-and-hit-two-snags-2f17)
-- [Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)](https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc)
-- [When My Client Dashboard Fails to Load, It Says Zero Calls](https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-28",
+    "formattedDate": "December 28, 2026",
+    "news": [
+      {
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Billy Debug needs testers: will you play it with me?",
+        "link": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
+        "link": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Why do my tables collapse into one column? Strict CSP vs inline styles in React",
+        "link": "https://dev.to/sunpietro/why-do-my-tables-collapse-into-one-column-strict-csp-vs-inline-styles-in-react-1d6o",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Twelve tokens hidden in a page that has to work without them: a hunt layer that can't break its own guide",
+        "link": "https://dev.to/noterbrew/twelve-tokens-hidden-in-a-page-that-has-to-work-without-them-a-hunt-layer-that-cant-break-its-own-156a",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)",
+        "link": "https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-27",
     "formattedDate": "December 27, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas",
         "link": "https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "formattedDate": "December 25, 2026",
-    "news": [
-      {
-        "title": "Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
-        "link": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How Sentry Agent Tracing Exposed a 99.5% Token Leak in My Dependency Triage Agent",
-        "link": "https://dev.to/llarkss/how-sentry-agent-tracing-exposed-a-995-token-leak-in-my-dependency-triage-agent-39bk",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Stop Guessing LLM Sampling Parameters: Inspect Next-Token Probabilities with Token Inspector",
-        "link": "https://dev.to/marcobblk/stop-guessing-llm-sampling-parameters-inspect-next-token-probabilities-with-token-inspector-3dfl",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I tried agency-agents on a Tailwind v4 component library and hit two snags",
-        "link": "https://dev.to/chloe_chen/i-tried-agency-agents-on-a-tailwind-v4-component-library-and-hit-two-snags-2f17",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Building BrickPop: A Lazy-Loaded Three.js Brick Studio with .ldr/.io Exports (Part 2)",
-        "link": "https://dev.to/nadinev/building-brickpop-a-lazy-loaded-threejs-brick-studio-with-ldrio-exports-part-2-7oc",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "When My Client Dashboard Fails to Load, It Says Zero Calls",
-        "link": "https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge",
         "source": "Dev.to React"
       },
       {
