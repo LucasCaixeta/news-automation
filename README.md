@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 28, 2026)
+### Today's Updates (December 29, 2026)
+
+#### Dev.to JavaScript
+
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome](https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7)
+- [Why Naive Silence Removal Makes Speakers Sound Robotic (And How We Fixed It in the Browser)](https://dev.to/ethan11/why-naive-silence-removal-makes-speakers-sound-robotic-and-how-we-fixed-it-in-the-browser-1k6c)
+
+#### Dev.to React
+
+- [Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3)
+- [A Hero Where the Product Stands on the Ground: Rising Window, Drifting Fog and Live Numbers in React](https://dev.to/deliverwebsite/a-hero-where-the-product-stands-on-the-ground-rising-window-drifting-fog-and-live-numbers-in-react-41fh)
+- [Hydration failed because the server rendered HTML didn't match the client](https://dev.to/brawnychick/hydration-failed-because-the-server-rendered-html-didnt-match-the-client-3od7)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 28, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 27, 2026)
+### 2 Days Ago (December 27, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.](https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh)
 - [I made a multiplayer version of Swarm Simulator](https://dev.to/endogen/i-made-a-multiplayer-version-of-swarm-simulator-33b4)
 - [How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering](https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 26, 2026)
-
-#### Dev.to JavaScript
-
-- [I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6)
-- [If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?](https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl)
-- [My Browser Tool Accepted 0%. The Preview Stayed at 75%.](https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil)
-
-#### Dev.to React
-
-- [How I Rate-Limit LLM Endpoints So One User Can't Drain My Budget - By Gopi Gugan](https://dev.to/gopigugan/how-i-rate-limit-llm-endpoints-so-one-user-cant-drain-my-budget-by-gopi-gugan-17m5)
-- [Screenshots that wait: capturing 50 live websites properly](https://dev.to/kareem_mohamed_46318e7916/screenshots-that-wait-capturing-50-live-websites-properly-4c1c)
-- [Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas](https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-29",
+    "formattedDate": "December 29, 2026",
+    "news": [
+      {
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
+        "link": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Why Naive Silence Removal Makes Speakers Sound Robotic (And How We Fixed It in the Browser)",
+        "link": "https://dev.to/ethan11/why-naive-silence-removal-makes-speakers-sound-robotic-and-how-we-fixed-it-in-the-browser-1k6c",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+        "link": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "A Hero Where the Product Stands on the Ground: Rising Window, Drifting Fog and Live Numbers in React",
+        "link": "https://dev.to/deliverwebsite/a-hero-where-the-product-stands-on-the-ground-rising-window-drifting-fog-and-live-numbers-in-react-41fh",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Hydration failed because the server rendered HTML didn't match the client",
+        "link": "https://dev.to/brawnychick/hydration-failed-because-the-server-rendered-html-didnt-match-the-client-3od7",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-28",
     "formattedDate": "December 28, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering",
         "link": "https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "formattedDate": "December 26, 2026",
-    "news": [
-      {
-        "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
-        "link": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
-        "link": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
-        "link": "https://dev.to/gde/my-browser-tool-accepted-0-the-preview-stayed-at-75-4eil",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How I Rate-Limit LLM Endpoints So One User Can't Drain My Budget - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-rate-limit-llm-endpoints-so-one-user-cant-drain-my-budget-by-gopi-gugan-17m5",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Screenshots that wait: capturing 50 live websites properly",
-        "link": "https://dev.to/kareem_mohamed_46318e7916/screenshots-that-wait-capturing-50-live-websites-properly-4c1c",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas",
-        "link": "https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57",
         "source": "Dev.to React"
       },
       {
