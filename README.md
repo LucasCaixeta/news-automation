@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
+- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
 - [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome](https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7)
-- [Why Naive Silence Removal Makes Speakers Sound Robotic (And How We Fixed It in the Browser)](https://dev.to/ethan11/why-naive-silence-removal-makes-speakers-sound-robotic-and-how-we-fixed-it-in-the-browser-1k6c)
+- [Where is my bus, and do I need to hurry?](https://dev.to/remdore/where-is-my-bus-and-do-i-need-to-hurry-1oh4)
 
 #### Dev.to React
 
-- [Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3)
-- [A Hero Where the Product Stands on the Ground: Rising Window, Drifting Fog and Live Numbers in React](https://dev.to/deliverwebsite/a-hero-where-the-product-stands-on-the-ground-rising-window-drifting-fog-and-live-numbers-in-react-41fh)
-- [Hydration failed because the server rendered HTML didn't match the client](https://dev.to/brawnychick/hydration-failed-because-the-server-rendered-html-didnt-match-the-client-3od7)
+- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
+- [TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day](https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh)
+- [TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation](https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 29, 2026",
     "news": [
       {
+        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "source": "Dev.to JavaScript"
+      },
+      {
         "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
         "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
-        "link": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+        "title": "Where is my bus, and do I need to hurry?",
+        "link": "https://dev.to/remdore/where-is-my-bus-and-do-i-need-to-hurry-1oh4",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why Naive Silence Removal Makes Speakers Sound Robotic (And How We Fixed It in the Browser)",
-        "link": "https://dev.to/ethan11/why-naive-silence-removal-makes-speakers-sound-robotic-and-how-we-fixed-it-in-the-browser-1k6c",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
-        "link": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+        "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+        "link": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
         "source": "Dev.to React"
       },
       {
-        "title": "A Hero Where the Product Stands on the Ground: Rising Window, Drifting Fog and Live Numbers in React",
-        "link": "https://dev.to/deliverwebsite/a-hero-where-the-product-stands-on-the-ground-rising-window-drifting-fog-and-live-numbers-in-react-41fh",
+        "title": "TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day",
+        "link": "https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh",
         "source": "Dev.to React"
       },
       {
-        "title": "Hydration failed because the server rendered HTML didn't match the client",
-        "link": "https://dev.to/brawnychick/hydration-failed-because-the-server-rendered-html-didnt-match-the-client-3od7",
+        "title": "TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation",
+        "link": "https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56",
         "source": "Dev.to React"
       },
       {
