@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 29, 2026)
+### Today's Updates (December 30, 2026)
+
+#### Dev.to JavaScript
+
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
+- [Why Is Cloudflare Slow in India? My Site Came From France](https://dev.to/vikrantsingh/why-is-cloudflare-slow-in-india-my-site-came-from-france-3m69)
+
+#### Dev.to React
+
+- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
+- [Why Client-Side React SPAs Are Invisible to OAI-SearchBot and PerplexityBot (SSR Fix)](https://dev.to/riaj53/why-client-side-react-spas-are-invisible-to-oai-searchbot-and-perplexitybot-ssr-fix-2hee)
+- [How I Stop Duplicate LLM Requests From Double-Charging Users - By Gopi Gugan](https://dev.to/gopigugan/how-i-stop-duplicate-llm-requests-from-double-charging-users-by-gopi-gugan-ik3)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 29, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 28, 2026)
+### 2 Days Ago (December 28, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Why do my tables collapse into one column? Strict CSP vs inline styles in React](https://dev.to/sunpietro/why-do-my-tables-collapse-into-one-column-strict-csp-vs-inline-styles-in-react-1d6o)
 - [Twelve tokens hidden in a page that has to work without them: a hunt layer that can't break its own guide](https://dev.to/noterbrew/twelve-tokens-hidden-in-a-page-that-has-to-work-without-them-a-hunt-layer-that-cant-break-its-own-156a)
 - [From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)](https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 27, 2026)
-
-#### Dev.to JavaScript
-
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6)
-- [Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective](https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d)
-
-#### Dev.to React
-
-- [My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.](https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh)
-- [I made a multiplayer version of Swarm Simulator](https://dev.to/endogen/i-made-a-multiplayer-version-of-swarm-simulator-33b4)
-- [How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering](https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-30",
+    "formattedDate": "December 30, 2026",
+    "news": [
+      {
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Why Is Cloudflare Slow in India? My Site Came From France",
+        "link": "https://dev.to/vikrantsingh/why-is-cloudflare-slow-in-india-my-site-came-from-france-3m69",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+        "link": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Why Client-Side React SPAs Are Invisible to OAI-SearchBot and PerplexityBot (SSR Fix)",
+        "link": "https://dev.to/riaj53/why-client-side-react-spas-are-invisible-to-oai-searchbot-and-perplexitybot-ssr-fix-2hee",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How I Stop Duplicate LLM Requests From Double-Charging Users - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-stop-duplicate-llm-requests-from-double-charging-users-by-gopi-gugan-ik3",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-29",
     "formattedDate": "December 29, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)",
         "link": "https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-27",
-    "formattedDate": "December 27, 2026",
-    "news": [
-      {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
-        "link": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective",
-        "link": "https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.",
-        "link": "https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "I made a multiplayer version of Swarm Simulator",
-        "link": "https://dev.to/endogen/i-made-a-multiplayer-version-of-swarm-simulator-33b4",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "How I Built a Fast 3D Urban Safety Map for 22 Brazilian Cities with React, MapLibre GL & Static Pre-Rendering",
-        "link": "https://dev.to/bresiltour/how-i-built-a-fast-3d-urban-safety-map-for-22-brazilian-cities-with-react-maplibre-gl-static-4jkf",
         "source": "Dev.to React"
       },
       {
