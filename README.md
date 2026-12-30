@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
 - [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
-- [Why Is Cloudflare Slow in India? My Site Came From France](https://dev.to/vikrantsingh/why-is-cloudflare-slow-in-india-my-site-came-from-france-3m69)
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)](https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o)
 
 #### Dev.to React
 
-- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
-- [Why Client-Side React SPAs Are Invisible to OAI-SearchBot and PerplexityBot (SSR Fix)](https://dev.to/riaj53/why-client-side-react-spas-are-invisible-to-oai-searchbot-and-perplexitybot-ssr-fix-2hee)
-- [How I Stop Duplicate LLM Requests From Double-Charging Users - By Gopi Gugan](https://dev.to/gopigugan/how-i-stop-duplicate-llm-requests-from-double-charging-users-by-gopi-gugan-ik3)
+- [Make the agent use the existing Back to Top, not a homemade fixed button](https://dev.to/sherotree/make-the-agent-use-the-existing-back-to-top-not-a-homemade-fixed-button-kd3)
+- [React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)](https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7)
+- [Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route](https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 30, 2026",
     "news": [
       {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-        "source": "Dev.to JavaScript"
-      },
-      {
         "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
         "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Why Is Cloudflare Slow in India? My Site Came From France",
-        "link": "https://dev.to/vikrantsingh/why-is-cloudflare-slow-in-india-my-site-came-from-france-3m69",
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
-        "link": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+        "title": "How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)",
+        "link": "https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "Make the agent use the existing Back to Top, not a homemade fixed button",
+        "link": "https://dev.to/sherotree/make-the-agent-use-the-existing-back-to-top-not-a-homemade-fixed-button-kd3",
         "source": "Dev.to React"
       },
       {
-        "title": "Why Client-Side React SPAs Are Invisible to OAI-SearchBot and PerplexityBot (SSR Fix)",
-        "link": "https://dev.to/riaj53/why-client-side-react-spas-are-invisible-to-oai-searchbot-and-perplexitybot-ssr-fix-2hee",
+        "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
+        "link": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
         "source": "Dev.to React"
       },
       {
-        "title": "How I Stop Duplicate LLM Requests From Double-Charging Users - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-stop-duplicate-llm-requests-from-double-charging-users-by-gopi-gugan-ik3",
+        "title": "Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route",
+        "link": "https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be",
         "source": "Dev.to React"
       },
       {
