@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
-- [How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)](https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o)
+- [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
+- [Navigating the Mess: Code Is Not Text](https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08)
+- [Building a Local Full-Text Indexer in IndexedDB for Paginated Web Archives](https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8)
 
 #### Dev.to React
 
-- [One React Native UI library for Android, iOS, web, desktop, TV and Wear OS](https://dev.to/deounix/one-react-native-ui-library-for-android-ios-web-desktop-tv-and-wear-os-3ice)
-- [How I Cancel LLM Requests When Users Walk Away Instead of Paying for Tokens Nobody Reads - By Gopi Gugan](https://dev.to/gopigugan/how-i-cancel-llm-requests-when-users-walk-away-instead-of-paying-for-tokens-nobody-reads-by-gopi-gfo)
-- [The admin page redirected me. The Next.js Server Action deleted the invoice anyway.](https://dev.to/sumago/the-admin-page-redirected-me-the-nextjs-server-action-deleted-the-invoice-anyway-233h)
+- [Bring Your Own Design System: Custom Catalogs and Bidirectional State in A2UI](https://dev.to/playfulprogramming/bring-your-own-design-system-custom-catalogs-and-bidirectional-state-in-a2ui-33be)
+- [2026, checked in: I archived the year I graduated, shipped, and started over](https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97)
+- [How I got a GSAP-heavy React portfolio back to 60fps](https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "December 31, 2026",
     "news": [
       {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+        "link": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
-        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "title": "Navigating the Mess: Code Is Not Text",
+        "link": "https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)",
-        "link": "https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o",
+        "title": "Building a Local Full-Text Indexer in IndexedDB for Paginated Web Archives",
+        "link": "https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "One React Native UI library for Android, iOS, web, desktop, TV and Wear OS",
-        "link": "https://dev.to/deounix/one-react-native-ui-library-for-android-ios-web-desktop-tv-and-wear-os-3ice",
+        "title": "Bring Your Own Design System: Custom Catalogs and Bidirectional State in A2UI",
+        "link": "https://dev.to/playfulprogramming/bring-your-own-design-system-custom-catalogs-and-bidirectional-state-in-a2ui-33be",
         "source": "Dev.to React"
       },
       {
-        "title": "How I Cancel LLM Requests When Users Walk Away Instead of Paying for Tokens Nobody Reads - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-cancel-llm-requests-when-users-walk-away-instead-of-paying-for-tokens-nobody-reads-by-gopi-gfo",
+        "title": "2026, checked in: I archived the year I graduated, shipped, and started over",
+        "link": "https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97",
         "source": "Dev.to React"
       },
       {
-        "title": "The admin page redirected me. The Next.js Server Action deleted the invoice anyway.",
-        "link": "https://dev.to/sumago/the-admin-page-redirected-me-the-nextjs-server-action-deleted-the-invoice-anyway-233h",
+        "title": "How I got a GSAP-heavy React portfolio back to 60fps",
+        "link": "https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2",
         "source": "Dev.to React"
       },
       {
