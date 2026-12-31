@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 30, 2026)
+### Today's Updates (December 31, 2026)
+
+#### Dev.to JavaScript
+
+- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
+- [How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)](https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o)
+
+#### Dev.to React
+
+- [One React Native UI library for Android, iOS, web, desktop, TV and Wear OS](https://dev.to/deounix/one-react-native-ui-library-for-android-ios-web-desktop-tv-and-wear-os-3ice)
+- [How I Cancel LLM Requests When Users Walk Away Instead of Paying for Tokens Nobody Reads - By Gopi Gugan](https://dev.to/gopigugan/how-i-cancel-llm-requests-when-users-walk-away-instead-of-paying-for-tokens-nobody-reads-by-gopi-gfo)
+- [The admin page redirected me. The Next.js Server Action deleted the invoice anyway.](https://dev.to/sumago/the-admin-page-redirected-me-the-nextjs-server-action-deleted-the-invoice-anyway-233h)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 30, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 29, 2026)
+### 2 Days Ago (December 29, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
 - [TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day](https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh)
 - [TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation](https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 28, 2026)
-
-#### Dev.to JavaScript
-
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [Billy Debug needs testers: will you play it with me?](https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6)
-- [“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome](https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7)
-
-#### Dev.to React
-
-- [Why do my tables collapse into one column? Strict CSP vs inline styles in React](https://dev.to/sunpietro/why-do-my-tables-collapse-into-one-column-strict-csp-vs-inline-styles-in-react-1d6o)
-- [Twelve tokens hidden in a page that has to work without them: a hunt layer that can't break its own guide](https://dev.to/noterbrew/twelve-tokens-hidden-in-a-page-that-has-to-work-without-them-a-hunt-layer-that-cant-break-its-own-156a)
-- [From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)](https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2026-12-31",
+    "formattedDate": "December 31, 2026",
+    "news": [
+      {
+        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)",
+        "link": "https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "One React Native UI library for Android, iOS, web, desktop, TV and Wear OS",
+        "link": "https://dev.to/deounix/one-react-native-ui-library-for-android-ios-web-desktop-tv-and-wear-os-3ice",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How I Cancel LLM Requests When Users Walk Away Instead of Paying for Tokens Nobody Reads - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-cancel-llm-requests-when-users-walk-away-instead-of-paying-for-tokens-nobody-reads-by-gopi-gfo",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "The admin page redirected me. The Next.js Server Action deleted the invoice anyway.",
+        "link": "https://dev.to/sumago/the-admin-page-redirected-me-the-nextjs-server-action-deleted-the-invoice-anyway-233h",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-30",
     "formattedDate": "December 30, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation",
         "link": "https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-28",
-    "formattedDate": "December 28, 2026",
-    "news": [
-      {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Billy Debug needs testers: will you play it with me?",
-        "link": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
-        "link": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Why do my tables collapse into one column? Strict CSP vs inline styles in React",
-        "link": "https://dev.to/sunpietro/why-do-my-tables-collapse-into-one-column-strict-csp-vs-inline-styles-in-react-1d6o",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Twelve tokens hidden in a page that has to work without them: a hunt layer that can't break its own guide",
-        "link": "https://dev.to/noterbrew/twelve-tokens-hidden-in-a-page-that-has-to-work-without-them-a-hunt-layer-that-cant-break-its-own-156a",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "From Orbital SAR to Through-Wall Radar Inside a Browser Tab (Three.js + Web Workers)",
-        "link": "https://dev.to/abdelhakim_baalla/from-orbital-sar-to-through-wall-radar-inside-a-browser-tab-threejs-web-workers-3fob",
         "source": "Dev.to React"
       },
       {
