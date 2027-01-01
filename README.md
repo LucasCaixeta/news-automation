@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (December 31, 2026)
+### Today's Updates (January 1, 2027)
+
+#### Dev.to JavaScript
+
+- [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
+- [I turned my 2026 into a crime scene](https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5)
+- [I built an app to control my laptop from my phone. The phone won't say which key I pressed.](https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb)
+
+#### Dev.to React
+
+- [What Building With LLMs Taught Me in 2026 - By Gopi Gugan](https://dev.to/gopigugan/what-building-with-llms-taught-me-in-2026-by-gopi-gugan-2okm)
+- [From Radix UI to Base UI: Why We Chose a New Foundation for Dory](https://dev.to/dory-nemo/from-radix-ui-to-base-ui-why-we-chose-a-new-foundation-for-dory-4bmf)
+- [2026, checked in: I archived the year I graduated, shipped, and started over](https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (December 31, 2026)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 30, 2026)
+### 2 Days Ago (December 30, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Make the agent use the existing Back to Top, not a homemade fixed button](https://dev.to/sherotree/make-the-agent-use-the-existing-back-to-top-not-a-homemade-fixed-button-kd3)
 - [React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)](https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7)
 - [Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route](https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 29, 2026)
-
-#### Dev.to JavaScript
-
-- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [Where is my bus, and do I need to hurry?](https://dev.to/remdore/where-is-my-bus-and-do-i-need-to-hurry-1oh4)
-
-#### Dev.to React
-
-- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
-- [TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day](https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh)
-- [TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation](https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2027-01-01",
+    "formattedDate": "January 1, 2027",
+    "news": [
+      {
+        "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+        "link": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I turned my 2026 into a crime scene",
+        "link": "https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "I built an app to control my laptop from my phone. The phone won't say which key I pressed.",
+        "link": "https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "What Building With LLMs Taught Me in 2026 - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/what-building-with-llms-taught-me-in-2026-by-gopi-gugan-2okm",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "From Radix UI to Base UI: Why We Chose a New Foundation for Dory",
+        "link": "https://dev.to/dory-nemo/from-radix-ui-to-base-ui-why-we-chose-a-new-foundation-for-dory-4bmf",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "2026, checked in: I archived the year I graduated, shipped, and started over",
+        "link": "https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2026-12-31",
     "formattedDate": "December 31, 2026",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route",
         "link": "https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-29",
-    "formattedDate": "December 29, 2026",
-    "news": [
-      {
-        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
-        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Where is my bus, and do I need to hurry?",
-        "link": "https://dev.to/remdore/where-is-my-bus-and-do-i-need-to-hurry-1oh4",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
-        "link": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day",
-        "link": "https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation",
-        "link": "https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56",
         "source": "Dev.to React"
       },
       {
