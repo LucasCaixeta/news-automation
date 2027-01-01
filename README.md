@@ -11,14 +11,14 @@ This repository contains an automated newsletter that updates daily with the lat
 #### Dev.to JavaScript
 
 - [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
-- [I turned my 2026 into a crime scene](https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5)
-- [I built an app to control my laptop from my phone. The phone won't say which key I pressed.](https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb)
+- [I added a "Pause Log" button to my debug overlay, because I couldn't read my own logs](https://dev.to/csm-armoured-adventures/i-added-a-pause-log-button-to-my-debug-overlay-because-i-couldnt-read-my-own-logs-1gbi)
+- [Canvas changes your semi-transparent pixels, so I wrote a PNG encoder](https://dev.to/christopher-dutra/canvas-changes-your-semi-transparent-pixels-so-i-wrote-a-png-encoder-elh)
 
 #### Dev.to React
 
-- [What Building With LLMs Taught Me in 2026 - By Gopi Gugan](https://dev.to/gopigugan/what-building-with-llms-taught-me-in-2026-by-gopi-gugan-2okm)
-- [From Radix UI to Base UI: Why We Chose a New Foundation for Dory](https://dev.to/dory-nemo/from-radix-ui-to-base-ui-why-we-chose-a-new-foundation-for-dory-4bmf)
-- [2026, checked in: I archived the year I graduated, shipped, and started over](https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97)
+- [The upload died at 62%. Refreshing the page did not start it over.](https://dev.to/ursolom/the-upload-died-at-62-refreshing-the-page-did-not-start-it-over-2m1g)
+- [How to blow up a whole page with a footer year](https://dev.to/tenty/how-to-blow-up-a-whole-page-with-a-footer-year-36fj)
+- [Adding AI to My Fullstack Stack in 2027: A Practical Roadmap for Developers](https://dev.to/rigole/adding-ai-to-my-fullstack-stack-in-2027-a-practical-roadmap-for-developers-4pm9)
 
 #### React Blog
 
@@ -94,28 +94,28 @@ Contributions to improve the newsletter format or sources are welcome!
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I turned my 2026 into a crime scene",
-        "link": "https://dev.to/missteaaa/i-turned-my-2026-into-a-crime-scene-7l5",
+        "title": "I added a \"Pause Log\" button to my debug overlay, because I couldn't read my own logs",
+        "link": "https://dev.to/csm-armoured-adventures/i-added-a-pause-log-button-to-my-debug-overlay-because-i-couldnt-read-my-own-logs-1gbi",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "I built an app to control my laptop from my phone. The phone won't say which key I pressed.",
-        "link": "https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb",
+        "title": "Canvas changes your semi-transparent pixels, so I wrote a PNG encoder",
+        "link": "https://dev.to/christopher-dutra/canvas-changes-your-semi-transparent-pixels-so-i-wrote-a-png-encoder-elh",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "What Building With LLMs Taught Me in 2026 - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/what-building-with-llms-taught-me-in-2026-by-gopi-gugan-2okm",
+        "title": "The upload died at 62%. Refreshing the page did not start it over.",
+        "link": "https://dev.to/ursolom/the-upload-died-at-62-refreshing-the-page-did-not-start-it-over-2m1g",
         "source": "Dev.to React"
       },
       {
-        "title": "From Radix UI to Base UI: Why We Chose a New Foundation for Dory",
-        "link": "https://dev.to/dory-nemo/from-radix-ui-to-base-ui-why-we-chose-a-new-foundation-for-dory-4bmf",
+        "title": "How to blow up a whole page with a footer year",
+        "link": "https://dev.to/tenty/how-to-blow-up-a-whole-page-with-a-footer-year-36fj",
         "source": "Dev.to React"
       },
       {
-        "title": "2026, checked in: I archived the year I graduated, shipped, and started over",
-        "link": "https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97",
+        "title": "Adding AI to My Fullstack Stack in 2027: A Practical Roadmap for Developers",
+        "link": "https://dev.to/rigole/adding-ai-to-my-fullstack-stack-in-2027-a-practical-roadmap-for-developers-4pm9",
         "source": "Dev.to React"
       },
       {
