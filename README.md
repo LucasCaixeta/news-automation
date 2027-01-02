@@ -10,15 +10,15 @@ This repository contains an automated newsletter that updates daily with the lat
 
 #### Dev.to JavaScript
 
-- [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
-- [How to Spot Altered Bank Receipts, AI Photos, Hidden PDF Prompts, and Invisible Text Traps Locally in Your Browser](https://dev.to/smartkamel/how-to-spot-altered-bank-receipts-ai-photos-hidden-pdf-prompts-and-invisible-text-traps-locally-3b3e)
-- [My Three.js game fits in one HTML file. Two thirds of it is music.](https://dev.to/rupertgermann/my-threejs-game-fits-in-one-html-file-two-thirds-of-it-is-music-42g3)
+- [Make any 3D model fly together from its pieces, in three.js](https://dev.to/sebyx07/make-any-3d-model-fly-together-from-its-pieces-in-threejs-2nni)
+- [ISO Week Numbers Explained: Week 1, Week 53, Year Boundaries and Code](https://dev.to/pulkitgovrani/iso-week-numbers-explained-week-1-week-53-year-boundaries-and-code-2361)
+- [I Tested 20 Photos, PDFs, and Hidden Text Traps Against Local Forensics: What Passed and Three Blind Spots](https://dev.to/smartkamel/i-tested-20-photos-pdfs-and-hidden-text-traps-against-local-forensics-what-passed-and-three-248k)
 
 #### Dev.to React
 
-- [New-Year-Archive: Built a WebGL Brushstroke Exhibition Wall for my top 10 repos in 2026](https://dev.to/dexter0013/new-year-archive-built-a-webgl-brushstroke-exhibition-wall-for-my-top-10-repos-in-2026-163p)
-- [I'm 19 and got tired of pop-ups just to resize a photo — so I built a zero-ad, offline-first PWA](https://dev.to/shubhampethani/im-19-and-got-tired-of-pop-ups-just-to-resize-a-photo-so-i-built-a-zero-ad-offline-first-pwa-6oo)
-- [How I Extract Structured Data From PDFs and Screenshots With a Vision Model - By Gopi Gugan](https://dev.to/gopigugan/how-i-extract-structured-data-from-pdfs-and-screenshots-with-a-vision-model-by-gopi-gugan-g23)
+- [SEO for a side project without a CMS: 94 pages in 8 languages from Markdown, and the tests that keep them honest](https://dev.to/pawfer/seo-for-a-side-project-without-a-cms-94-pages-in-8-languages-from-markdown-and-the-tests-that-2njj)
+- [Multi-Currency Price Switcher in Next.js App Router Without Breaking ISR or Hydration](https://dev.to/aleksandrastafev/multi-currency-price-switcher-in-nextjs-app-router-without-breaking-isr-or-hydration-1ne9)
+- [I gave a small model only the props for 52 React components. All 52 examples type-checked first try — for $0.41](https://dev.to/jzdkg/i-gave-a-small-model-only-the-props-for-52-react-components-all-52-examples-type-checked-first-try-1fk3)
 
 #### React Blog
 
@@ -89,33 +89,33 @@ Contributions to improve the newsletter format or sources are welcome!
     "formattedDate": "January 2, 2027",
     "news": [
       {
-        "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
-        "link": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+        "title": "Make any 3D model fly together from its pieces, in three.js",
+        "link": "https://dev.to/sebyx07/make-any-3d-model-fly-together-from-its-pieces-in-threejs-2nni",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "How to Spot Altered Bank Receipts, AI Photos, Hidden PDF Prompts, and Invisible Text Traps Locally in Your Browser",
-        "link": "https://dev.to/smartkamel/how-to-spot-altered-bank-receipts-ai-photos-hidden-pdf-prompts-and-invisible-text-traps-locally-3b3e",
+        "title": "ISO Week Numbers Explained: Week 1, Week 53, Year Boundaries and Code",
+        "link": "https://dev.to/pulkitgovrani/iso-week-numbers-explained-week-1-week-53-year-boundaries-and-code-2361",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "My Three.js game fits in one HTML file. Two thirds of it is music.",
-        "link": "https://dev.to/rupertgermann/my-threejs-game-fits-in-one-html-file-two-thirds-of-it-is-music-42g3",
+        "title": "I Tested 20 Photos, PDFs, and Hidden Text Traps Against Local Forensics: What Passed and Three Blind Spots",
+        "link": "https://dev.to/smartkamel/i-tested-20-photos-pdfs-and-hidden-text-traps-against-local-forensics-what-passed-and-three-248k",
         "source": "Dev.to JavaScript"
       },
       {
-        "title": "New-Year-Archive: Built a WebGL Brushstroke Exhibition Wall for my top 10 repos in 2026",
-        "link": "https://dev.to/dexter0013/new-year-archive-built-a-webgl-brushstroke-exhibition-wall-for-my-top-10-repos-in-2026-163p",
+        "title": "SEO for a side project without a CMS: 94 pages in 8 languages from Markdown, and the tests that keep them honest",
+        "link": "https://dev.to/pawfer/seo-for-a-side-project-without-a-cms-94-pages-in-8-languages-from-markdown-and-the-tests-that-2njj",
         "source": "Dev.to React"
       },
       {
-        "title": "I'm 19 and got tired of pop-ups just to resize a photo — so I built a zero-ad, offline-first PWA",
-        "link": "https://dev.to/shubhampethani/im-19-and-got-tired-of-pop-ups-just-to-resize-a-photo-so-i-built-a-zero-ad-offline-first-pwa-6oo",
+        "title": "Multi-Currency Price Switcher in Next.js App Router Without Breaking ISR or Hydration",
+        "link": "https://dev.to/aleksandrastafev/multi-currency-price-switcher-in-nextjs-app-router-without-breaking-isr-or-hydration-1ne9",
         "source": "Dev.to React"
       },
       {
-        "title": "How I Extract Structured Data From PDFs and Screenshots With a Vision Model - By Gopi Gugan",
-        "link": "https://dev.to/gopigugan/how-i-extract-structured-data-from-pdfs-and-screenshots-with-a-vision-model-by-gopi-gugan-g23",
+        "title": "I gave a small model only the props for 52 React components. All 52 examples type-checked first try — for $0.41",
+        "link": "https://dev.to/jzdkg/i-gave-a-small-model-only-the-props-for-52-react-components-all-52-examples-type-checked-first-try-1fk3",
         "source": "Dev.to React"
       },
       {
