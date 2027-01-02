@@ -6,7 +6,26 @@ This repository contains an automated newsletter that updates daily with the lat
 
 *This section is automatically updated with the latest JavaScript and React news.*
 
-### Today's Updates (January 1, 2027)
+### Today's Updates (January 2, 2027)
+
+#### Dev.to JavaScript
+
+- [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
+- [How to Spot Altered Bank Receipts, AI Photos, Hidden PDF Prompts, and Invisible Text Traps Locally in Your Browser](https://dev.to/smartkamel/how-to-spot-altered-bank-receipts-ai-photos-hidden-pdf-prompts-and-invisible-text-traps-locally-3b3e)
+- [My Three.js game fits in one HTML file. Two thirds of it is music.](https://dev.to/rupertgermann/my-threejs-game-fits-in-one-html-file-two-thirds-of-it-is-music-42g3)
+
+#### Dev.to React
+
+- [New-Year-Archive: Built a WebGL Brushstroke Exhibition Wall for my top 10 repos in 2026](https://dev.to/dexter0013/new-year-archive-built-a-webgl-brushstroke-exhibition-wall-for-my-top-10-repos-in-2026-163p)
+- [I'm 19 and got tired of pop-ups just to resize a photo — so I built a zero-ad, offline-first PWA](https://dev.to/shubhampethani/im-19-and-got-tired-of-pop-ups-just-to-resize-a-photo-so-i-built-a-zero-ad-offline-first-pwa-6oo)
+- [How I Extract Structured Data From PDFs and Screenshots With a Vision Model - By Gopi Gugan](https://dev.to/gopigugan/how-i-extract-structured-data-from-pdfs-and-screenshots-with-a-vision-model-by-gopi-gugan-g23)
+
+#### React Blog
+
+- [Blog](https://react.dev/blog)
+- [@react.dev](https://bsky.app/profile/react.dev)
+
+### Yesterday's Updates (January 1, 2027)
 
 #### Dev.to JavaScript
 
@@ -25,7 +44,7 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Blog](https://react.dev/blog)
 - [@react.dev](https://bsky.app/profile/react.dev)
 
-### Yesterday's Updates (December 31, 2026)
+### 2 Days Ago (December 31, 2026)
 
 #### Dev.to JavaScript
 
@@ -38,25 +57,6 @@ This repository contains an automated newsletter that updates daily with the lat
 - [Bring Your Own Design System: Custom Catalogs and Bidirectional State in A2UI](https://dev.to/playfulprogramming/bring-your-own-design-system-custom-catalogs-and-bidirectional-state-in-a2ui-33be)
 - [2026, checked in: I archived the year I graduated, shipped, and started over](https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97)
 - [How I got a GSAP-heavy React portfolio back to 60fps](https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2)
-
-#### React Blog
-
-- [Blog](https://react.dev/blog)
-- [@react.dev](https://bsky.app/profile/react.dev)
-
-### 2 Days Ago (December 30, 2026)
-
-#### Dev.to JavaScript
-
-- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d)
-- [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- [How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)](https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o)
-
-#### Dev.to React
-
-- [Make the agent use the existing Back to Top, not a homemade fixed button](https://dev.to/sherotree/make-the-agent-use-the-existing-back-to-top-not-a-homemade-fixed-button-kd3)
-- [React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)](https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7)
-- [Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route](https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be)
 
 #### React Blog
 
@@ -84,6 +84,52 @@ Contributions to improve the newsletter format or sources are welcome!
 
 <!-- NEWS_DATA_START -->
 [
+  {
+    "date": "2027-01-02",
+    "formattedDate": "January 2, 2027",
+    "news": [
+      {
+        "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+        "link": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "How to Spot Altered Bank Receipts, AI Photos, Hidden PDF Prompts, and Invisible Text Traps Locally in Your Browser",
+        "link": "https://dev.to/smartkamel/how-to-spot-altered-bank-receipts-ai-photos-hidden-pdf-prompts-and-invisible-text-traps-locally-3b3e",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "My Three.js game fits in one HTML file. Two thirds of it is music.",
+        "link": "https://dev.to/rupertgermann/my-threejs-game-fits-in-one-html-file-two-thirds-of-it-is-music-42g3",
+        "source": "Dev.to JavaScript"
+      },
+      {
+        "title": "New-Year-Archive: Built a WebGL Brushstroke Exhibition Wall for my top 10 repos in 2026",
+        "link": "https://dev.to/dexter0013/new-year-archive-built-a-webgl-brushstroke-exhibition-wall-for-my-top-10-repos-in-2026-163p",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "I'm 19 and got tired of pop-ups just to resize a photo — so I built a zero-ad, offline-first PWA",
+        "link": "https://dev.to/shubhampethani/im-19-and-got-tired-of-pop-ups-just-to-resize-a-photo-so-i-built-a-zero-ad-offline-first-pwa-6oo",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "How I Extract Structured Data From PDFs and Screenshots With a Vision Model - By Gopi Gugan",
+        "link": "https://dev.to/gopigugan/how-i-extract-structured-data-from-pdfs-and-screenshots-with-a-vision-model-by-gopi-gugan-g23",
+        "source": "Dev.to React"
+      },
+      {
+        "title": "Blog",
+        "link": "https://react.dev/blog",
+        "source": "React Blog"
+      },
+      {
+        "title": "@react.dev",
+        "link": "https://bsky.app/profile/react.dev",
+        "source": "React Blog"
+      }
+    ]
+  },
   {
     "date": "2027-01-01",
     "formattedDate": "January 1, 2027",
@@ -162,52 +208,6 @@ Contributions to improve the newsletter format or sources are welcome!
       {
         "title": "How I got a GSAP-heavy React portfolio back to 60fps",
         "link": "https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Blog",
-        "link": "https://react.dev/blog",
-        "source": "React Blog"
-      },
-      {
-        "title": "@react.dev",
-        "link": "https://bsky.app/profile/react.dev",
-        "source": "React Blog"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-30",
-    "formattedDate": "December 30, 2026",
-    "news": [
-      {
-        "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
-        "link": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-        "link": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "How I Rebuilt Fuse.js in Rust (58 Faster Search, 20 Less V8 Heap, 79 KB WASM)",
-        "link": "https://dev.to/rajat128/how-i-rebuilt-fusejs-in-rust-58x-faster-search-20x-less-v8-heap-79-kb-wasm-2d3o",
-        "source": "Dev.to JavaScript"
-      },
-      {
-        "title": "Make the agent use the existing Back to Top, not a homemade fixed button",
-        "link": "https://dev.to/sherotree/make-the-agent-use-the-existing-back-to-top-not-a-homemade-fixed-button-kd3",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
-        "link": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
-        "source": "Dev.to React"
-      },
-      {
-        "title": "Our root loading.tsx hid the page text without JavaScript. Deleting it broke another route",
-        "link": "https://dev.to/sahilsblend90/our-root-loadingtsx-hid-the-page-text-without-javascript-deleting-it-broke-another-route-37be",
         "source": "Dev.to React"
       },
       {
